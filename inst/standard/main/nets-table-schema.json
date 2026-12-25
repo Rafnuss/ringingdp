@@ -20,14 +20,14 @@
       "name": "net_id",
       "description": "Identifier of the net position, unique across sites. Use a value without commas or spaces, such as the site and net code joined by a colon. Refer to it in `sessions.net_ids` and `captures.net_id`.",
       "type": "string",
-      "example": "L17:N04",
+      "example": "mwamba-plot-28:N04",
       "constraints": { "required": true, "unique": true, "pattern": "^[^,\\s]+$" }
     },
     {
       "name": "site_id",
       "description": "Site of the net; links to `sites`.",
       "type": "string",
-      "example": "L17",
+      "example": "mwamba-plot-28",
       "constraints": { "required": true, "pattern": "^.*\\S.*$" }
     },
     {

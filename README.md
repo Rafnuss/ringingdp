@@ -46,6 +46,6 @@ translate_code("3", "age", from = "afring") # immature
 
 ## Versions of the standard
 
-The package holds a copy of the standard, so it works without a connection. New packages follow the latest release, `v0.1.0-beta`. Use `create_ringingdp("main")` for the unreleased changes, such as the `measurements` table. `validate_ringingdp()` applies the rules of the version that a package declares.
+The package holds a copy of the standard, so it works without a connection. New packages follow the latest release, `v0.2.0-beta`. Use `create_ringingdp("main")` for changes that are not released yet, if there are any. `validate_ringingdp()` applies the rules of the version that a package declares.
 
 Some rules need the JSON extension of DuckDB, downloaded once, the first time you validate. Without a connection, these rules are listed as not checked.

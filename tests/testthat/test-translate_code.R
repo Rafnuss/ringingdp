@@ -31,6 +31,23 @@ test_that("values are translated back to a code when only one matches exactly", 
   expect_equal(result$code, NA_character_)
 })
 
+test_that("codes that share their values are only candidates", {
+  birds <- data.frame(vitality = "alive", released = TRUE)
+  expect_warning(
+    result <- translate_code(birds, "condition", "ringingdp", "euring_2020"),
+    class = "ringingdp_warning_no_exact_code"
+  )
+  expect_equal(result$code, NA_character_)
+  expect_true(all(c("7", "8") %in% strsplit(result$candidates, ",")[[1]]))
+})
+
+test_that("codes of the ringing schemes are translated both ways", {
+  result <- translate_code(c("GPN", "GBT"), "ringing_scheme", "euring_2020")
+  expect_equal(result$ring_scheme, c("eastern_african_ringing", "british_irish_ringing"))
+  back <- translate_code(result, "ringing_scheme", "ringingdp", "euring_2020")
+  expect_equal(back$code, c("GPN", "GBT"))
+})
+
 test_that("every table translates to values and never back to a wrong code", {
   folder <- standard_path(latest_release, "translations")
   for (file in list.files(folder, "\\.csv$", recursive = TRUE)) {

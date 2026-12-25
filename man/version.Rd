@@ -11,7 +11,7 @@ version(x)
 \code{\link[=create_ringingdp]{create_ringingdp()}}.}
 }
 \value{
-Ringing DP version, such as \code{"v0.1.0-beta"}, or \code{NA} if the package declares none.
+Ringing DP version, such as \code{"v0.2.0-beta"}, or \code{NA} if the package declares none.
 }
 \description{
 Gets the version of the \href{https://raphaelnussbaumer.com/Ringing-DP/}{Ringing DP standard} that a

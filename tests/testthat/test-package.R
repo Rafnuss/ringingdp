@@ -1,7 +1,7 @@
 test_that("create_ringingdp() follows the latest release by default", {
   x <- create_ringingdp(title = "Test")
   expect_s3_class(x, c("ringingdp", "datapackage"), exact = FALSE)
-  expect_equal(version(x), "v0.1.0-beta")
+  expect_equal(version(x), "v0.2.0-beta")
   expect_equal(version(create_ringingdp("main")), "main")
   expect_equal(x$title, "Test")
   expect_error(create_ringingdp("v9"), class = "rlang_error")
@@ -74,6 +74,7 @@ test_that("accessors explain what is missing", {
   expect_error(sites(x) <- "a", class = "ringingdp_error_value_invalid")
   expect_error(sites(list()), class = "rlang_error")
   # The measurements table came after v0.1.0-beta
+  x <- create_ringingdp("v0.1.0-beta")
   expect_error(measurements(x) <- data.frame(), class = "ringingdp_error_unknown_table")
 })
 

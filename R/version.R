@@ -4,7 +4,7 @@
 #' package follows, as declared in `x$"$schema"`.
 #'
 #' @inheritParams print.ringingdp
-#' @returns Ringing DP version, such as `"v0.1.0-beta"`, or `NA` if the package declares none.
+#' @returns Ringing DP version, such as `"v0.2.0-beta"`, or `NA` if the package declares none.
 #' @family misc functions
 #' @export
 #' @examples

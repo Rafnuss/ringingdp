@@ -12,12 +12,12 @@
       "properties": {
         "$schema": {
           "title": "Profile",
-          "description": "URL of the Ringing DP profile providing the version information. Use a short Git ref in the URL path (a version tag such as `v0.1.0-beta`; `main` only to test unreleased changes). URLs using `refs/tags` are also accepted. See [Data Package specification](https://datapackage.org/standard/data-package/#dollar-schema).",
+          "description": "URL of the Ringing DP profile providing the version information. Use a short Git ref in the URL path (a version tag such as `v0.2.0-beta`; `main` only to test unreleased changes). URLs using `refs/tags` are also accepted. See [Data Package specification](https://datapackage.org/standard/data-package/#dollar-schema).",
           "type": "string",
           "format": "uri",
           "pattern": "^https://raw\\.githubusercontent\\.com/Rafnuss/Ringing-DP/(?:(?:v\\d+\\.\\d+(?:\\.\\d+)?(?:-beta(?:\\.\\d+)?)?)|dev|main|(?:refs/tags/(?:v\\d+\\.\\d+(?:\\.\\d+)?(?:-beta(?:\\.\\d+)?)?|dev)))/ringing-dp-profile\\.json$",
           "examples": [
-            "{\n  \"$schema\": \"https://raw.githubusercontent.com/Rafnuss/Ringing-DP/v0.1.0-beta/ringing-dp-profile.json\"\n}\n"
+            "{\n  \"$schema\": \"https://raw.githubusercontent.com/Rafnuss/Ringing-DP/v0.2.0-beta/ringing-dp-profile.json\"\n}\n"
           ]
         },
         "resources": {

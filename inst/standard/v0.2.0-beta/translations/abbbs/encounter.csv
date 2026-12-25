@@ -1,0 +1,6 @@
+code,encounter_type,ring_action,vitality,match,note
+,marking,added,alive,exact,Blank Retrap field: banding record. A replacement band (status 55) gives ring_action = replaced (status.csv).
+R,recapture,present,alive,exact,Retrap of the bander's own band. vitality and ring_action are overridden by Status when it says otherwise (status.csv).
+S,recapture,present,alive,exact,Same-day retrap of the bander's own band; flag it if needed.
+C,recapture,present,alive,close,"Control: a bander catches a bird with someone else's band; a recapture in captures, or in reports when outside the dataset's sessions. Could also be a resighting; Status gives the fate."
+D,found,present,dead,close,Dead bird carrying your band (an ABBBS recovery); a report. ring_action follows Status (e.g. 05 = band removed).

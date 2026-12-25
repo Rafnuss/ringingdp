@@ -17,7 +17,7 @@
       "name": "site_id",
       "description": "Site of the session; links to `sites`.",
       "type": "string",
-      "example": "L28",
+      "example": "mwamba-plot-28",
       "dwc": "locationID",
       "dwc_rule": "optionally also `parentEventID` = a site- or project-level event",
       "constraints": { "required": true, "pattern": "^.*\\S.*$" }
@@ -114,7 +114,7 @@
       "name": "net_ids",
       "description": "List each open net once, using comma-separated IDs without spaces. All listed nets must belong to this site and remain open throughout the session. Omit the count and supply a total length only if individual lengths cannot be derived.",
       "type": "string",
-      "example": "L17:1,L17:3,L17:4",
+      "example": "mwamba-plot-28:1,mwamba-plot-28:3,mwamba-plot-28:4",
       "links_to": {
         "resource": "nets",
         "field": "net_id",

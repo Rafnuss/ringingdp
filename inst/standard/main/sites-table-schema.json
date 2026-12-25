@@ -11,7 +11,7 @@
       "name": "site_id",
       "description": "Unique identifier of the site, used as `site_id` in `sessions`, `nets` and `reports`. A short code or name that stays stable between years, e.g. the station or plot code.",
       "type": "string",
-      "example": "L28",
+      "example": "mwamba-plot-28",
       "constraints": { "required": true, "unique": true, "pattern": "^.*\\S.*$" },
       "dwc": "locationID"
     },

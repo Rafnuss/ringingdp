@@ -1,0 +1,8 @@
+code,manipulation,released,match,note
+0,,true,exact,Good.
+5,held_captive,true,close,Kept for an experiment before release.
+6,rehabilitated,true,exact,
+7,hand_reared,true,close,Artificially reared (most documents) or captive-bred (RSEA 2016); captive_bred when that is known.
+8,translocated,true,exact,Released away from the capture place.
+9,cleaned,true,exact,Oiled and cleaned.
+10,sampled,true,exact,Blood sample taken.

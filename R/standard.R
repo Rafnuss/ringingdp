@@ -2,8 +2,8 @@
 # These files are made by data-raw/sync_standard.R. The package defines no rule of its own.
 
 # From oldest to newest release, then the main branch
-supported_versions <- c("v0.1.0-beta", "main")
-latest_release <- "v0.1.0-beta"
+supported_versions <- c("v0.1.0-beta", "v0.2.0-beta", "main")
+latest_release <- "v0.2.0-beta"
 repository_url <- "https://raw.githubusercontent.com/Rafnuss/Ringing-DP"
 
 standard_path <- function(version, ...) {

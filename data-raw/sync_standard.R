@@ -3,7 +3,7 @@
 #
 # After a release of Ringing DP, add its tag to `versions` here and to
 # `supported_versions` in R/standard.R. Never edit the copies by hand.
-versions <- c("v0.1.0-beta", "main")
+versions <- c("v0.1.0-beta", "v0.2.0-beta", "main")
 
 for (version in versions) {
   folder <- tempfile()

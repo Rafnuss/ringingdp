@@ -1,0 +1,11 @@
+code,sex_method,match,note
+A,behaviour,exact,
+B,brood_patch,exact,
+C,cloacal_protuberance,exact,
+D,dna,exact,
+E,internal,close,
+L,internal,close,"Laparoscopy."
+P,plumage,exact,
+S,size,exact,
+T,internal,close,"Post-mortem dissection."
+U,,exact,"Method unknown."

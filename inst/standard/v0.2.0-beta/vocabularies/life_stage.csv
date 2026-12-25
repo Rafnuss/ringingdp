@@ -1,0 +1,8 @@
+value,label,definition
+pullus,pullus,Nestling or chick unable to fly freely.
+juvenile,juvenile,Free-flying bird still mostly in juvenile plumage.
+immature,immature,Bird past juvenile plumage but not yet in adult plumage.
+subadult,subadult,Bird nearly in adult plumage (more than 95 % adult feathers).
+adult,adult,Bird in definitive adult plumage.
+full_grown,full-grown,Able to fly freely; plumage stage not recorded.
+unknown,unknown,Not recorded or not determinable.

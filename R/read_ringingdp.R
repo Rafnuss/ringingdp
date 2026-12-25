@@ -18,7 +18,7 @@
 #' @export
 #' @examples
 #' file <- system.file(
-#'   "standard", "v0.1.0-beta", "example", "datapackage.json",
+#'   "standard", "v0.2.0-beta", "example", "datapackage.json",
 #'   package = "ringingdp"
 #' )
 #' x <- read_ringingdp(file)

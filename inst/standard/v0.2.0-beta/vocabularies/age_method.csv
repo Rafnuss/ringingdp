@@ -1,0 +1,6 @@
+value,label,definition
+plumage,plumage,Plumage or moult limits.
+skull,skull ossification,Skull pneumatisation.
+eye_colour,iris colour,Iris or other bare-part colour.
+known_age,known age,Ringed as a pullus or of known age from an earlier capture.
+other,other,Any other criterion.

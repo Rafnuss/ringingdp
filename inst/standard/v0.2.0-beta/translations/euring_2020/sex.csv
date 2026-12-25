@@ -1,0 +1,4 @@
+code,sex,sex_certainty,match,note
+U,unknown,,exact,
+M,male,,exact,"EURING has no probable sex; mentioned vs concluded sex are separate fields."
+F,female,,exact,

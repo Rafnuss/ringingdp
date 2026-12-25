@@ -6,6 +6,6 @@ code,vitality,released,match,note
 4,alive,true,close,"Found sick or wounded and released."
 5,alive,false,close,"Found sick or wounded, not released."
 6,alive,false,close,"Taken into captivity."
-7,alive,true,exact,"Released by someone other than a ringer."
-8,alive,true,exact,"Released by a ringer."
+7,alive,true,broad,"Released by someone other than a ringer."
+8,alive,true,broad,"Released by a ringer."
 9,alive,,close,"Fate unknown."

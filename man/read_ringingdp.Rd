@@ -28,7 +28,7 @@ Tables that are not part of the standard are not loaded. Read them with
 }
 \examples{
 file <- system.file(
-  "standard", "v0.1.0-beta", "example", "datapackage.json",
+  "standard", "v0.2.0-beta", "example", "datapackage.json",
   package = "ringingdp"
 )
 x <- read_ringingdp(file)

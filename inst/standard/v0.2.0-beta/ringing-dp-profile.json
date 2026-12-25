@@ -1,0 +1,174 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Ringing Data Package",
+  "description": "Scheme-neutral data exchange format for bird-ringing (banding) data. Values are words from Ringing DP vocabularies; each scheme's own codes can be kept verbatim and are translated with published translation tables (EURING, AFRING/RSEA, SAFRING, North America, ...). Designed to be published to GBIF as Darwin Core.",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "https://datapackage.org/profiles/2.0/datapackage.json"
+    },
+    {
+      "required": ["$schema", "resources"],
+      "properties": {
+        "$schema": {
+          "title": "Profile",
+          "description": "URL of the Ringing DP profile providing the version information. Use a short Git ref in the URL path (a version tag such as `v0.2.0-beta`; `main` only to test unreleased changes). URLs using `refs/tags` are also accepted. See [Data Package specification](https://datapackage.org/standard/data-package/#dollar-schema).",
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://raw\\.githubusercontent\\.com/Rafnuss/Ringing-DP/(?:(?:v\\d+\\.\\d+(?:\\.\\d+)?(?:-beta(?:\\.\\d+)?)?)|dev|main|(?:refs/tags/(?:v\\d+\\.\\d+(?:\\.\\d+)?(?:-beta(?:\\.\\d+)?)?|dev)))/ringing-dp-profile\\.json$",
+          "examples": [
+            "{\n  \"$schema\": \"https://raw.githubusercontent.com/Rafnuss/Ringing-DP/v0.2.0-beta/ringing-dp-profile.json\"\n}\n"
+          ]
+        },
+        "resources": {
+          "title": "Data Resources",
+          "description": "Include `sessions`, `reports` or both. Captures require sessions. Measurements require captures. Sessions and nets require sites. Reports can stand alone unless they reference sites. Each standard resource may appear once. Other resource names are available for project tables.",
+          "type": "array",
+          "minItems": 1,
+          "allOf": [
+            { "contains": { "properties": { "name": { "enum": ["sessions", "reports"] } }, "required": ["name"] } },
+            {
+              "if": { "contains": { "properties": { "name": { "const": "captures" } } } },
+              "then": { "contains": { "properties": { "name": { "const": "sessions" } } } }
+            },
+            {
+              "if": { "contains": { "properties": { "name": { "const": "measurements" } } } },
+              "then": { "contains": { "properties": { "name": { "const": "captures" } } } }
+            },
+            {
+              "if": { "contains": { "properties": { "name": { "enum": ["sessions", "nets"] } } } },
+              "then": { "contains": { "properties": { "name": { "const": "sites" } } } }
+            },
+            {
+              "contains": { "properties": { "name": { "const": "sites" } }, "required": ["name"] },
+              "minContains": 0,
+              "maxContains": 1
+            },
+            {
+              "contains": { "properties": { "name": { "const": "sessions" } }, "required": ["name"] },
+              "minContains": 0,
+              "maxContains": 1
+            },
+            {
+              "contains": { "properties": { "name": { "const": "captures" } }, "required": ["name"] },
+              "minContains": 0,
+              "maxContains": 1
+            },
+            {
+              "contains": { "properties": { "name": { "const": "reports" } }, "required": ["name"] },
+              "minContains": 0,
+              "maxContains": 1
+            },
+            {
+              "contains": { "properties": { "name": { "const": "taxa" } }, "required": ["name"] },
+              "minContains": 0,
+              "maxContains": 1
+            },
+            {
+              "contains": { "properties": { "name": { "const": "nets" } }, "required": ["name"] },
+              "minContains": 0,
+              "maxContains": 1
+            },
+            {
+              "contains": { "properties": { "name": { "const": "ringers" } }, "required": ["name"] },
+              "minContains": 0,
+              "maxContains": 1
+            },
+            {
+              "contains": { "properties": { "name": { "const": "measurements" } }, "required": ["name"] },
+              "minContains": 0,
+              "maxContains": 1
+            }
+          ],
+          "items": {
+            "type": "object",
+            "required": ["name"],
+            "allOf": [
+              {
+                "if": {
+                  "required": ["name"],
+                  "properties": {
+                    "name": { "enum": ["sites", "sessions", "captures", "reports", "taxa", "nets", "ringers", "measurements"] }
+                  }
+                },
+                "then": {
+                  "required": ["$schema", "name", "path", "type", "schema"],
+                  "oneOf": [
+                    { "properties": { "name": { "const": "sites" }, "schema": { "pattern": "/sites-table-schema\\.json$" } } },
+                    { "properties": { "name": { "const": "sessions" }, "schema": { "pattern": "/sessions-table-schema\\.json$" } } },
+                    { "properties": { "name": { "const": "captures" }, "schema": { "pattern": "/captures-table-schema\\.json$" } } },
+                    { "properties": { "name": { "const": "reports" }, "schema": { "pattern": "/reports-table-schema\\.json$" } } },
+                    { "properties": { "name": { "const": "taxa" }, "schema": { "pattern": "/taxa-table-schema\\.json$" } } },
+                    { "properties": { "name": { "const": "nets" }, "schema": { "pattern": "/nets-table-schema\\.json$" } } },
+                    { "properties": { "name": { "const": "ringers" }, "schema": { "pattern": "/ringers-table-schema\\.json$" } } },
+                    { "properties": { "name": { "const": "measurements" }, "schema": { "pattern": "/measurements-table-schema\\.json$" } } }
+                  ],
+                  "properties": {
+                    "name": {
+                      "type": "string",
+                      "description": "Identifier of the resource. See [Data Package specification](https://datapackage.org/standard/data-resource/#name).",
+                      "enum": ["sites", "sessions", "captures", "reports", "taxa", "nets", "ringers", "measurements"]
+                    },
+                    "type": {
+                      "type": "string",
+                      "description": "Type of the resource. Only `table` is allowed. See [Data Package specification](https://datapackage.org/standard/data-resource/#type).",
+                      "enum": ["table"]
+                    },
+                    "path": {
+                      "description": "Path or URL to a CSV resource file (`.csv`) or a zipped CSV file (`.csv.gz`, `.csv.zip`, `.zip`). See [Data Package specification](https://datapackage.org/standard/data-resource/#path).",
+                      "type": "string",
+                      "pattern": "^.+\\.(csv|csv\\.gz|csv\\.zip|zip)(\\?.*)?(#.*)?$"
+                    },
+                    "$schema": {
+                      "type": "string",
+                      "description": "Profile of the resource descriptor, which must be the Data Package v2 data resource profile. See [Data Package specification](https://datapackage.org/standard/data-resource/#dollar-schema).",
+                      "const": "https://datapackage.org/profiles/2.0/dataresource.json"
+                    },
+                    "schema": {
+                      "description": "Table Schema of the resource, either the URL of the matching Ringing DP Table Schema for this resource or an inline Table Schema that retains the standard fields and constraints. See [Data Package specification](https://datapackage.org/standard/data-resource/#schema).",
+                      "type": ["string", "object"],
+                      "oneOf": [
+                        {
+                          "type": "string",
+                          "format": "uri",
+                          "pattern": "^https://raw\\.githubusercontent\\.com/Rafnuss/Ringing-DP/(?:(?:v\\d+\\.\\d+(?:\\.\\d+)?(?:-beta(?:\\.\\d+)?)?)|dev|main|(?:refs/tags/(?:v\\d+\\.\\d+(?:\\.\\d+)?(?:-beta(?:\\.\\d+)?)?|dev)))/[a-z]+-table-schema\\.json$"
+                        },
+                        {
+                          "type": "object",
+                          "required": ["fields"],
+                          "properties": { "fields": { "type": "array", "minItems": 1, "items": { "type": "object", "required": ["name"], "properties": { "name": { "type": "string", "minLength": 1 } } } } }
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "required": ["name"],
+                  "properties": {
+                    "name": { "not": { "enum": ["sites", "sessions", "captures", "reports", "taxa", "nets", "ringers", "measurements"] } }
+                  }
+                },
+                "then": {
+                  "required": ["name", "path"],
+                  "properties": {
+                    "name": {
+                      "minLength": 1,
+                      "description": "Identifier of a custom resource. Must not reuse a reserved Ringing DP resource name.",
+                      "type": "string"
+                    },
+                    "path": {
+                      "description": "Path or URL to the custom resource file.",
+                      "type": "string", "minLength": 1
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

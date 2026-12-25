@@ -125,7 +125,7 @@
       "name": "site_id",
       "description": "Link to a site for its coordinates and uncertainty. When empty, give the report's own coordinates and uncertainty.",
       "type": "string",
-      "example": "L17",
+      "example": "mwamba-plot-28",
       "dwc": "locationID",
       "dwc_rule": "when the report is at a site; its coordinates then come from `sites`",
       "links_to": {

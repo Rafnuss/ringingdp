@@ -1,5 +1,5 @@
 {
-  "$schema": "https://raw.githubusercontent.com/Rafnuss/Ringing-DP/v0.1.0-beta/ringing-dp-profile.json",
+  "$schema": "https://raw.githubusercontent.com/Rafnuss/Ringing-DP/v0.2.0-beta/ringing-dp-profile.json",
   "title": "Synthetic package that fills every Ringing DP field",
   "description": "Invented records for tests. No real bird, ringer or place.",
   "licenses": [
@@ -18,56 +18,56 @@
       "name": "sites",
       "path": "sites.csv",
       "type": "table",
-      "schema": "https://raw.githubusercontent.com/Rafnuss/Ringing-DP/v0.1.0-beta/sites-table-schema.json"
+      "schema": "https://raw.githubusercontent.com/Rafnuss/Ringing-DP/v0.2.0-beta/sites-table-schema.json"
     },
     {
       "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
       "name": "sessions",
       "path": "sessions.csv",
       "type": "table",
-      "schema": "https://raw.githubusercontent.com/Rafnuss/Ringing-DP/v0.1.0-beta/sessions-table-schema.json"
+      "schema": "https://raw.githubusercontent.com/Rafnuss/Ringing-DP/v0.2.0-beta/sessions-table-schema.json"
     },
     {
       "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
       "name": "nets",
       "path": "nets.csv",
       "type": "table",
-      "schema": "https://raw.githubusercontent.com/Rafnuss/Ringing-DP/v0.1.0-beta/nets-table-schema.json"
+      "schema": "https://raw.githubusercontent.com/Rafnuss/Ringing-DP/v0.2.0-beta/nets-table-schema.json"
     },
     {
       "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
       "name": "captures",
       "path": "captures.csv",
       "type": "table",
-      "schema": "https://raw.githubusercontent.com/Rafnuss/Ringing-DP/v0.1.0-beta/captures-table-schema.json"
+      "schema": "https://raw.githubusercontent.com/Rafnuss/Ringing-DP/v0.2.0-beta/captures-table-schema.json"
     },
     {
       "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
       "name": "reports",
       "path": "reports.csv",
       "type": "table",
-      "schema": "https://raw.githubusercontent.com/Rafnuss/Ringing-DP/v0.1.0-beta/reports-table-schema.json"
+      "schema": "https://raw.githubusercontent.com/Rafnuss/Ringing-DP/v0.2.0-beta/reports-table-schema.json"
     },
     {
       "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
       "name": "taxa",
       "path": "taxa.csv",
       "type": "table",
-      "schema": "https://raw.githubusercontent.com/Rafnuss/Ringing-DP/v0.1.0-beta/taxa-table-schema.json"
+      "schema": "https://raw.githubusercontent.com/Rafnuss/Ringing-DP/v0.2.0-beta/taxa-table-schema.json"
     },
     {
       "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
       "name": "ringers",
       "path": "ringers.csv",
       "type": "table",
-      "schema": "https://raw.githubusercontent.com/Rafnuss/Ringing-DP/v0.1.0-beta/ringers-table-schema.json"
+      "schema": "https://raw.githubusercontent.com/Rafnuss/Ringing-DP/v0.2.0-beta/ringers-table-schema.json"
     },
     {
       "$schema": "https://datapackage.org/profiles/2.0/dataresource.json",
       "name": "measurements",
       "path": "measurements.csv",
       "type": "table",
-      "schema": "https://raw.githubusercontent.com/Rafnuss/Ringing-DP/v0.1.0-beta/measurements-table-schema.json"
+      "schema": "https://raw.githubusercontent.com/Rafnuss/Ringing-DP/v0.2.0-beta/measurements-table-schema.json"
     }
   ]
 }

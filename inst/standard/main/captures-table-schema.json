@@ -550,7 +550,7 @@
       "name": "net_id",
       "description": "Net (or trap) in which the bird was caught: a `net_id` of `nets` when that table is present, otherwise a local net identifier. Use IDs without spaces or commas.",
       "type": "string",
-      "example": "L17:N04",
+      "example": "mwamba-plot-28:N04",
       "links_to": {
         "resource": "nets",
         "field": "net_id"

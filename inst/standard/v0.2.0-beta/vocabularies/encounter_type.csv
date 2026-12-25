@@ -1,0 +1,5 @@
+value,label,definition
+marking,marking,"The bird is ringed (or otherwise marked) for the first time. In captures, or in reports for a bird ringed outside the dataset."
+recapture,recapture,"A ringed bird caught and handled again by a ringer, whoever ringed it (includes what ABBBS and older SAFRING call a control, and the retrap)."
+resighting,resighting,"A ringed bird identified alive from its marks without being caught (colour rings, flags or ring number read in the field or on a photograph). Only in reports."
+found,found,"A ringed bird found, picked up, caught or killed by someone who was not ringing it: dead, sick, injured, shot, trapped or taken by a predator. Only in reports. Called a recovery by most schemes."

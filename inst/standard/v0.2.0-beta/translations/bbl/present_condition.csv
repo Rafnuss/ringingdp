@@ -1,0 +1,16 @@
+code,vitality,released,ring_action,match,note
+00,unknown,,unknown,exact,Bird unknown; band unknown.
+01,unknown,,present,exact,Bird unknown; band left on.
+02,unknown,,removed,exact,Bird unknown; band removed.
+03,dead,false,unknown,exact,Dead; band unknown.
+04,dead,false,present,exact,Dead; band left on.
+05,dead,false,removed,exact,Dead; band removed.
+06,alive,true,unknown,exact,"Alive, released; band unknown."
+07,alive,true,present,exact,"Alive, released; band left on. Set on recaptures released alive."
+08,alive,true,removed,exact,"Alive, released; band removed."
+09,alive,false,unknown,exact,"Alive, in captivity; band unknown."
+10,alive,false,present,exact,"Alive, in captivity; band left on."
+11,alive,false,removed,exact,"Alive, in captivity; band removed."
+12,alive,,unknown,exact,"Alive, fate unknown; band unknown."
+13,alive,,present,exact,"Alive, fate unknown; band left on."
+14,alive,,removed,exact,"Alive, fate unknown; band removed."

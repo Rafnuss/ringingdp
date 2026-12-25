@@ -1,0 +1,8 @@
+code,vitality,released,ring_action,manipulation,match,note
+00,unknown,,unknown,,exact,"Status of bird and band unknown. Also used for lost, defective or destroyed bands (method 44/45), which are not captures."
+05,dead,false,removed,,close,Dead and band removed. Ringing DP's removed means the bird was released without the ring; here the bird is dead.
+10,dead,false,present,rehabilitated,close,"Rehabilitation attempted but the bird died, band left on. Ringing DP's rehabilitated means taken into care and released, so the failed attempt is only kept in the note and verbatim_condition."
+13,alive,true,,,exact,"Released alive with the band. ring_action comes from the Retrap code (encounter.csv): added for a banding record, present for a retrap or recovery."
+14,alive,true,removed,,close,"Released alive and the band (or colour mark) was replaced due to wear: the retrap record of the old band (Flightlines 33, 2018). The new band has its own banding record with status 55; the old band number is in the RW column."
+37,alive,true,,,close,"Released alive carrying two or more numbered bands (Flightlines 33, 2018). ring_action comes from the Retrap code; the other band number is in the OB column. Ringing DP has no field for a second metal band."
+55,alive,true,replaced,,exact,"Released alive carrying a replacement band or colour mark: the banding record of the new band (Flightlines 33, 2018; older replacements were re-coded from 13). previous_ring_number comes from the RE column."

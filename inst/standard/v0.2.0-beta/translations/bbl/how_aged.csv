@@ -1,0 +1,27 @@
+code,age_method,match,note
+AM,known_age,close,Auxiliary marker on bird: aged from the marking history of a bird with markers but no federal band (unverified wording).
+BO,other,close,Behaviour; no behaviour word in age_method.
+BP,other,close,Brood patch; no brood-patch word in age_method.
+BU,other,close,Bursa of Fabricius; no bursa word in age_method.
+CA,other,related,"Calendar: AHY between 1 January and fledging time; the age follows from the date, not from the bird."
+CC,other,broad,Combination of characters; which ones is lost.
+CL,other,close,Cloaca or cloacal protuberance.
+EG,other,close,Egg in oviduct.
+EY,eye_colour,exact,Eye colour.
+FB,plumage,close,Fault bars.
+FF,plumage,close,Flight feathers: wear or colour.
+IC,,none,Inconclusive or conflicting characters: no method.
+LP,plumage,close,Molt limit present.
+MB,eye_colour,broad,"Mouth or bill (lining, gape, colour): a bare part, but not the iris."
+MR,plumage,close,Actively molting remiges.
+NA,,none,Not attempted.
+NF,other,close,"Recently fledged, incapable of powered flight."
+NL,plumage,close,No molt limit.
+NN,other,close,Nestling in nest or downy young.
+OT,other,exact,Other.
+PC,plumage,close,Primary covert shape or wear.
+PL,plumage,exact,Body plumage.
+RC,known_age,exact,Recaptured bird with a federal band: age from the banding history.
+SK,skull,exact,Skull pneumatization.
+TL,other,close,Tail length; no size word in age_method.
+TS,plumage,close,Tail feather shape or wear.

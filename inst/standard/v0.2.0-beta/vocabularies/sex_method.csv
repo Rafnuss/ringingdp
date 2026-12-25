@@ -1,0 +1,10 @@
+value,label,definition
+plumage,plumage,Plumage difference.
+size,size,Measurements or size.
+brood_patch,brood patch,Brood patch (females of some species).
+cloacal_protuberance,cloacal protuberance,Cloacal protuberance (males of some species).
+behaviour,behaviour,Behaviour or song.
+dna,DNA,Molecular sexing.
+internal,internal examination,"Cloacal examination, laparoscopy or dissection."
+known_sex,known sex,Sex known from an earlier capture.
+other,other,Any other criterion.
