@@ -1,0 +1,11 @@
+code,encounter_type,ring_action,vitality,match,note
+0,,,,none,"Ring issued: a ring-stock record, not an encounter of a bird. On a bird it was probably meant as 1."
+1,marking,added,alive,exact,
+2,recapture,present,alive,close,RSEA 2016 uses 2 for resightings too: set encounter_type = resighting when the bird was not caught. SAFRING/AFRING use 4 for resightings.
+3,found,present,alive,close,"Caught again by someone who is not a ringer: a finding reported by the public, alive unless the remarks say otherwise."
+4,resighting,present,alive,exact,Resighting (visual or photograph) without catching the bird.
+D,,,,none,"Destroyed ring: a ring-stock record, not an encounter of a bird."
+L,,,,none,"Lost ring: a ring-stock record, not an encounter of a bird."
+S,recapture,present,alive,broad,"""Sick"" describes the bird, not the encounter; keep the code verbatim."
+X,found,present,unknown,close,"Found more than 2 km from the ringing site, or found dead anywhere (an AFRING recovery): a report, vitality from the condition or remarks. A live bird caught by a ringer is a recapture instead."
+R,marking,added,alive,broad,Rehabilitated and released; set manipulation = rehabilitated. Use recapture and present if the bird already had a ring. How R differs from S and condition 6 is an open question (afring-codes issue 23).

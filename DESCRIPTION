@@ -1,0 +1,36 @@
+Package: ringingdp
+Title: Read, Write and Validate Ringing Data Packages
+Version: 0.0.0.9000
+Authors@R:
+    person("Raphaël", "Nussbaumer", , "rafnuss@gmail.com", role = c("aut", "cre"),
+           comment = c(ORCID = "0000-0002-8185-1020"))
+Description: Create, read, write and validate bird-ringing (banding) data that
+    follow the Ringing Data Package ('Ringing DP') standard
+    (<https://raphaelnussbaumer.com/Ringing-DP/>), and translate the codes of
+    ringing schemes, such as EURING and AFRING, into the values of the standard
+    and back.
+License: MIT + file LICENSE
+URL: https://github.com/Rafnuss/ringingdp
+BugReports: https://github.com/Rafnuss/ringingdp/issues
+Depends:
+    R (>= 4.1.0)
+Imports:
+    cli,
+    DBI,
+    duckdb,
+    frictionless (>= 2.0.0),
+    jsonlite,
+    readr,
+    rlang,
+    tibble,
+    tools,
+    utils
+Suggests:
+    testthat (>= 3.0.0),
+    withr
+Config/testthat/edition: 3
+Config/testthat/parallel: true
+Encoding: UTF-8
+Language: en-GB
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.1.0

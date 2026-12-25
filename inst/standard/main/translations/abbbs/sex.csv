@@ -1,0 +1,5 @@
+code,sex,sex_certainty,match,note
+,unknown,,exact,Blank: read as unknown (CODD 1.8).
+M,male,certain,exact,ABBBS has no probable-sex code; certain is assumed (unverified).
+F,female,certain,exact,ABBBS has no probable-sex code; certain is assumed (unverified).
+U,unknown,,exact,

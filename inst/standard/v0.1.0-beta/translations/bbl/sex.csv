@@ -1,0 +1,11 @@
+code,sex,sex_method,match,note
+0,unknown,,exact,Unknown.
+4,male,,exact,Male.
+5,female,,exact,Female.
+6,male,known_sex,close,"Male, sexed upon recapture (overlaps with how sexed RC)."
+7,female,known_sex,close,"Female, sexed upon recapture (overlaps with how sexed RC)."
+U,unknown,,exact,Alpha code of 0: Unknown.
+M,male,,exact,Alpha code of 4: Male.
+F,female,,exact,Alpha code of 5: Female.
+m,male,known_sex,close,"Alpha code of 6: Male, sexed upon recapture (overlaps with how sexed RC)."
+f,female,known_sex,close,"Alpha code of 7: Female, sexed upon recapture (overlaps with how sexed RC)."

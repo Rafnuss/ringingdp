@@ -1,0 +1,81 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+  "name": "sites",
+  "title": "Sites",
+  "description": "One row per ringing station, plot or other sampling location. Give a representative point and its uncertainty. A GeoJSON footprint is optional. Sessions and nets reference this table, as do reports that use a site ID. Maps to a Darwin Core Location.",
+  "missingValues": [""],
+  "primaryKey": ["site_id"],
+  "fieldsMatch": "partial",
+  "fields": [
+    {
+      "name": "site_id",
+      "description": "Unique identifier of the site, used as `site_id` in `sessions`, `nets` and `reports`. A short code or name that stays stable between years, e.g. the station or plot code.",
+      "type": "string",
+      "example": "L28",
+      "constraints": { "required": true, "unique": true, "pattern": "^.*\\S.*$" },
+      "dwc": "locationID"
+    },
+    {
+      "name": "locality",
+      "description": "Name of the place as a person would write it on a map or in a report, e.g. the station, the reserve and the nearest town. Give it as precisely as is safe to publish: for sensitive sites use a coarser name (the municipality, not the nest).",
+      "type": "string",
+      "example": "Mwamba, Watamu",
+      "dwc": "locality",
+      "constraints": { "required": true, "pattern": "^.*\\S.*$" }
+    },
+    {
+      "name": "latitude",
+      "description": "Latitude in decimal degrees (WGS 84). Use a representative point inside any supplied footprint.",
+      "type": "number",
+      "example": "-3.37",
+      "constraints": { "minimum": -90, "maximum": 90, "required": true },
+      "dwc": "decimalLatitude",
+      "dwc_rule": "with `geodeticDatum` = `EPSG:4326`"
+    },
+    {
+      "name": "longitude",
+      "description": "Longitude in decimal degrees (WGS 84). Use a representative point inside any supplied footprint.",
+      "type": "number",
+      "example": "39.99",
+      "constraints": { "minimum": -180, "maximum": 180, "required": true },
+      "dwc": "decimalLongitude"
+    },
+    {
+      "name": "coordinate_uncertainty",
+      "description": "Radius in metres around the coordinate pair that encompasses the plausible location. For an area, cover its full extent.",
+      "type": "number",
+      "example": "1300",
+      "constraints": { "minimum": 1, "required": true },
+      "dwc": "coordinateUncertaintyInMeters"
+    },
+    {
+      "name": "geometry",
+      "description": "Optional GeoJSON Polygon or MultiPolygon for the site footprint (WGS 84, longitude first). The required point and uncertainty describe this location even when a footprint is supplied.",
+      "type": "geojson",
+      "example": "{\"type\":\"Polygon\",\"coordinates\":[[[39.98333,-3.38333],[40.0,-3.38333],[40.0,-3.36667],[39.98333,-3.36667],[39.98333,-3.38333]]]}",
+      "dwc": "footprintWKT",
+      "dwc_rule": "converted from GeoJSON to WKT"
+    },
+    {
+      "name": "elevation",
+      "description": "Elevation of the site in metres above sea level (of the representative point, or the mean of the area).",
+      "type": "number",
+      "example": "15",
+      "dwc": "minimumElevationInMeters",
+      "dwc_rule": "also `maximumElevationInMeters`"
+    },
+    {
+      "name": "habitat",
+      "description": "Main habitat at the site, free text, e.g. `coastal scrub`, `reedbed`, `mixed forest`.",
+      "type": "string",
+      "example": "coastal scrub",
+      "dwc": "habitat"
+    },
+    {
+      "name": "site_remarks",
+      "description": "Comments on the site: access, history of the station, how the coordinates were obtained, why they are coarsened.",
+      "type": "string",
+      "dwc": "locationRemarks"
+    }
+  ]
+}

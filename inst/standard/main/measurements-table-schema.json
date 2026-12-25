@@ -1,0 +1,63 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+  "name": "measurements",
+  "title": "Measurements",
+  "description": "Optional table for measurements that have no standard field in `captures`. One row per value. Use it for values that are rarely recorded, repeated, or need their own method or unit.",
+  "missingValues": [""],
+  "fieldsMatch": "partial",
+  "foreignKeys": [
+    {
+      "fields": ["capture_id"],
+      "reference": {
+        "resource": "captures",
+        "fields": ["capture_id"]
+      }
+    }
+  ],
+  "fields": [
+    {
+      "name": "capture_id",
+      "description": "Capture at which the value was recorded; links to `captures`.",
+      "type": "string",
+      "example": "C1024",
+      "constraints": { "required": true, "pattern": "^.*\\S.*$" },
+      "dwc": "occurrenceID"
+    },
+    {
+      "name": "measurement_type",
+      "description": "What was measured or scored, as a snake_case word. Use the name of the [Extensions page](/Ringing-DP/extensions/) where it exists. Do not use the name of a column of `captures`.",
+      "type": "string",
+      "example": "bill_depth",
+      "constraints": { "required": true, "pattern": "^[a-z][a-z0-9_]*$" },
+      "dwc": "measurementType"
+    },
+    {
+      "name": "value",
+      "description": "Number, score or text.",
+      "type": "string",
+      "example": "4.6",
+      "constraints": { "required": true, "pattern": "^.*\\S.*$" },
+      "dwc": "measurementValue"
+    },
+    {
+      "name": "unit",
+      "description": "Unit of the value, e.g. `mm`, `g` or `%`. Leave empty for text and scores.",
+      "type": "string",
+      "example": "mm",
+      "dwc": "measurementUnit"
+    },
+    {
+      "name": "method",
+      "description": "How the value was measured, or the scale of a score.",
+      "type": "string",
+      "example": "at the distal edge of the nostrils",
+      "dwc": "measurementMethod"
+    },
+    {
+      "name": "measurement_remarks",
+      "description": "Comments on the value.",
+      "type": "string",
+      "dwc": "measurementRemarks"
+    }
+  ]
+}

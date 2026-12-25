@@ -1,0 +1,12 @@
+value,label,definition
+colour_ring,colour ring,Colour ring or darvic.
+flag,leg flag,Leg flag.
+wing_tag,wing tag,Wing tag or patagial tag.
+nasal_saddle,nasal saddle,Nasal saddle or nasal disc.
+collar,neck collar,Neck collar.
+dye,dye,Dye or paint on the plumage.
+radio,radio transmitter,VHF radio transmitter.
+gps,GPS or satellite tag,GPS logger or satellite transmitter.
+geolocator,geolocator,Light-level or multi-sensor geolocator.
+pit_tag,PIT tag,Passive integrated transponder.
+other,other,Any other mark.

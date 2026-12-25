@@ -1,0 +1,11 @@
+value,label,definition
+ringer_capture,caught by a ringer,Caught and handled by a ringer.
+field_reading,mark read in the field,Mark read in the field without catching the bird.
+found_dead,found dead,Found dead; cause unknown.
+shot,shot or hunted,Shot or otherwise hunted.
+predator,taken by a predator,Killed by a predator (including domestic cats).
+collision,collision,"Collision with a road vehicle, window, wire or other structure."
+trapped,trapped or caught deliberately,"Caught by someone other than a ringer (e.g. trapped, poisoned, fishing gear)."
+sick_or_injured,sick or injured,Found sick or injured.
+other,other,Any other circumstance.
+unknown,unknown,Not known.

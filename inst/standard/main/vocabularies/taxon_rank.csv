@@ -1,0 +1,7 @@
+value,label,definition
+species,species,Species.
+subspecies,subspecies,Subspecies or group.
+genus,genus,Genus (identification to genus only).
+family,family,Family.
+hybrid,hybrid,Hybrid.
+spuh,unidentified pair or group,Identified only to a group of species (e.g. Reed/Marsh Warbler).

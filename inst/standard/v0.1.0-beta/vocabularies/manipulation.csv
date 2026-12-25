@@ -1,0 +1,11 @@
+value,label,definition
+hand_reared,hand-reared,Hand-reared.
+captive_bred,captive-bred,Bred in captivity.
+rehabilitated,rehabilitated,Taken into care and released.
+held_captive,held captive,Kept captive for more than 24 hours (e.g. for an experiment).
+translocated,translocated,Released away from where it was caught.
+sampled,sampled,"Blood, feather or other sample taken."
+cleaned,oiled and cleaned,Oiled and cleaned.
+experiment,experiment,Manipulated for an experiment.
+ringing_accident,ringing accident,Injured or killed during capture or ringing.
+euthanised,euthanised,Humanely destroyed.

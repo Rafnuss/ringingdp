@@ -1,0 +1,7 @@
+value,label,definition
+constant_effort,constant effort,Constant-effort ringing (e.g. CES): same nets and hours on a fixed schedule.
+maps,MAPS,Monitoring Avian Productivity and Survivorship protocol.
+standardised,standardised,Standardised ringing (fixed nets and hours) not belonging to a named programme.
+targeted,targeted,Catching aimed at particular species or individuals.
+nest,nest ringing,Ringing of pulli or adults at nests.
+opportunistic,opportunistic,No fixed protocol.

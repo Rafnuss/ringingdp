@@ -1,0 +1,44 @@
+code,marks,manipulation,catching_method,match,note
+--,,ringing_accident,,close,Banding mortality (with status -).
+00,,,,exact,Federal band only.
+01,colour_ring,,,exact,Colour leg bands.
+02,collar,,,exact,Neck collar.
+03,other,,,broad,Reward band: no reward-band word in marks.
+04,other,,,broad,Control band (unverified: band of the control group in reward-band studies).
+06,other,,,broad,"Miscellaneous metal band with address (a second, non-federal metal band)."
+07,,,,none,Double-banded: two federal bands. Ringing DP has one ring number per capture; the second band is lost.
+08,dye,,,close,"Temporary marker (dye, imping, tape): imped feathers and tape would be other."
+09,,,,none,Flight feathers clipped: no word for feather clipping.
+10,other,,,broad,Flight feathers clipped plus a marker; the marker type comes from the auxiliary marker fields.
+11,,experiment,,broad,Laparotomy: no surgery word in manipulation.
+12,,experiment,,broad,Laparotomy plus a marker; the marker type comes from the auxiliary marker fields.
+14,,sampled,,exact,Mouth swab.
+15,,sampled,,close,Mouth swab plus a marker; the marker type comes from the auxiliary marker fields.
+16,,sampled,,exact,Tracheal swab.
+17,,sampled,,close,Tracheal swab plus a marker; the marker type comes from the auxiliary marker fields.
+18,,sampled,,exact,Blood sample.
+19,,sampled,,close,Blood sample plus a marker; the marker type comes from the auxiliary marker fields.
+20,,experiment,,broad,Fostered or cross-fostered: no fostering word in manipulation.
+21,,experiment,,broad,Fostered or cross-fostered plus a marker; the marker type comes from the auxiliary marker fields.
+25,,,,broad,Two or more marker types; the marker type comes from the auxiliary marker fields.
+29,other,,,broad,Miscellaneous metal band plus a marker; the marker type comes from the auxiliary marker fields.
+30,,,,broad,Double-banded plus a marker; the marker type comes from the auxiliary marker fields; the second federal band is lost.
+33,,,nest,broad,"From an artificial nest structure (nest box, platform): the structure type is lost."
+34,,,nest,broad,From an artificial nest structure plus a marker; the marker type comes from the auxiliary marker fields.
+39,wing_tag,,,close,"Wing, patagial, head or back tag: head and back tags are other."
+40,,cleaned,,broad,Oiled: whether the bird was cleaned is not stated (unverified).
+41,,cleaned,,broad,Oiled plus a marker; the marker type comes from the auxiliary marker fields; cleaning not stated (unverified).
+51,nasal_saddle,,,exact,Nasal saddle or disc.
+59,other,,,close,Web or toe tag: no web-tag word in marks.
+69,flag,,,exact,Leg flag.
+70,,,dazzling,close,Spotlighted.
+71,,,dazzling,close,Spotlighted plus a marker; the marker type comes from the auxiliary marker fields.
+75,pit_tag,,,exact,PIT tag.
+80,gps,,,exact,"Satellite, cell or GPS transmitter."
+81,radio,,,exact,Radio transmitter.
+85,,,,broad,Miscellaneous combination: content only in remarks.
+87,,,other,close,Drugs or tranquilizers used for capture (unverified: could also be an experiment).
+88,,,other,close,Drugs or tranquilizers plus a marker; the marker type comes from the auxiliary marker fields.
+89,radio,,,broad,Transmitter (obsolete): radio or satellite.
+90,geolocator,,,close,"Data logger, incl. geolocator: other loggers (e.g. accelerometers) are also coded 90."
+99,,,,none,None (meaning versus 00 unverified).

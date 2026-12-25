@@ -1,0 +1,21 @@
+code,life_stage,calendar_year,calendar_year_exact,age_years_min,age_years_max,match,note
+0,unknown,,,,,exact,
+1,pullus,1,true,,,exact,
+2,juvenile,,,,,exact,Juvenile plumage; the calendar year is not implied in the tropics.
+3,immature,,,,,exact,
+4,adult,,,,,exact,
+5,full_grown,,,0,0.5,close,"Age since hatching, 0 to ½ year (workbook: 0–6 months). life_stage full_grown is assumed: whether pulli can get code 5 is unverified. The calendar year depends on the date."
+6,full_grown,,,0.5,1,exact,½ to 1 year (workbook: 7–12 months).
+7,full_grown,,,1,2,exact,1 to 2 years.
+8,full_grown,,,2,3,exact,2 to 3 years.
+9,full_grown,,,3,,exact,Older (manual); 3+ years (workbook).
+10,subadult,,,,,exact,Also used for a known second-year Palaearctic migrant.
+11,immature,,,,,close,"Distinct immature plumage, 1st; the plumage number stays in verbatim_age."
+12,immature,,,,,close,"Distinct immature plumage, 2nd."
+13,immature,,,,,close,"Distinct immature plumage, 3rd."
+14,immature,,,,,close,"Distinct immature plumage, 4th."
+15,immature,,,,,close,"Distinct immature plumage, 5th."
+16,immature,,,,,close,"Distinct immature plumage, 6th."
+17,immature,,,,,close,"Distinct immature plumage, 7th."
+18,immature,,,,,close,"Distinct immature plumage, 8th."
+19,immature,,,,,close,"Distinct immature plumage, 9th."

@@ -1,0 +1,11 @@
+code,vitality,released,match,note
+0,unknown,,exact,
+1,dead,false,close,"Dead; time of death unknown."
+2,dead,false,close,"Freshly dead."
+3,dead,false,close,"Not freshly dead."
+4,alive,true,close,"Found sick or wounded and released."
+5,alive,false,close,"Found sick or wounded, not released."
+6,alive,false,close,"Taken into captivity."
+7,alive,true,exact,"Released by someone other than a ringer."
+8,alive,true,exact,"Released by a ringer."
+9,alive,,close,"Fate unknown."

@@ -1,0 +1,12 @@
+code,manipulation,match,note
+N,,exact,"Not manipulated."
+H,hand_reared,exact,
+K,experiment,broad,"Fledging provoked."
+C,held_captive,exact,
+F,translocated,close,"Transported more than 10 km from the coordinates."
+T,translocated,close,"Transported more than 10 km to the coordinates."
+M,experiment,close,"Injection, biopsy, tag fitted…: may also be sampled."
+R,ringing_accident,exact,
+E,euthanised,exact,
+P,,none,"Poor condition when caught: no Ringing DP value; keep verbatim."
+U,,exact,"Unknown."

@@ -1,0 +1,7 @@
+code,marks,ring_action,match,note
+CB,colour_ring,,exact,Colour-banding details (field 15 onwards). The combination goes to colour_marks; no fixed notation (unverified).
+LF,flag,,exact,Leg-flagging details (field 15 onwards). The flag colours and code go to colour_marks.
+RW,,removed,close,"This band was replaced with band number ... (on the retrap record of the old band, status 14). The new number links to the next capture, whose previous_ring_number is this band."
+RE,,replaced,exact,"This band replaces band number ... (on the banding record of the new band, status 55). The value goes to previous_ring_number."
+OB,,,none,This animal also carries band number ... (status 37). Ringing DP has no field for a second metal band; link both bands with the same bird_id.
+AD,,,none,"Free-text circumstances of a lost or destroyed band (Flightlines 33, 2018). Goes to capture_remarks."

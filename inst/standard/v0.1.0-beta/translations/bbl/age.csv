@@ -1,0 +1,19 @@
+code,life_stage,calendar_year,calendar_year_exact,match,note
+0,unknown,,,close,U: Unknown: a flying bird of unknown age (defined for birds banded after the breeding season and before 1 January); full_grown would also fit.
+4,pullus,1,true,close,L: Local: nestling or young incapable of sustained flight.
+2,full_grown,1,true,exact,HY: Hatching year.
+1,full_grown,2,false,exact,AHY: After hatching year.
+5,full_grown,2,true,exact,SY: Second year.
+6,full_grown,3,false,exact,ASY: After second year.
+7,full_grown,3,true,exact,TY: Third year.
+8,full_grown,4,false,exact,ATY: After third year; older known ages are also coded ATY (with a note).
+3,juvenile,1,true,close,"J: Juvenile (obsolete, old records); mostly equivalent to L, so pullus may fit better."
+U,unknown,,,close,Alpha code of 0: Unknown: a flying bird of unknown age (defined for birds banded after the breeding season and before 1 January); full_grown would also fit.
+L,pullus,1,true,close,Alpha code of 4: Local: nestling or young incapable of sustained flight.
+HY,full_grown,1,true,exact,Alpha code of 2: Hatching year.
+AHY,full_grown,2,false,exact,Alpha code of 1: After hatching year.
+SY,full_grown,2,true,exact,Alpha code of 5: Second year.
+ASY,full_grown,3,false,exact,Alpha code of 6: After second year.
+TY,full_grown,3,true,exact,Alpha code of 7: Third year.
+ATY,full_grown,4,false,exact,Alpha code of 8: After third year; older known ages are also coded ATY (with a note).
+J,juvenile,1,true,close,"Alpha code of 3: Juvenile (obsolete, old records); mostly equivalent to L, so pullus may fit better."

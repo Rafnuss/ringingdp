@@ -1,0 +1,63 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+  "name": "taxa",
+  "title": "Taxa",
+  "description": "Optional lookup table for the Avibase concepts used in captures and reports. It can store names and ranks from a versioned checklist as well as local names or codes. Exported names follow the selected checklist or the values supplied here.",
+  "fields": [
+    {
+      "name": "avibase_id",
+      "description": "Avibase taxon concept ID (e.g. from the `taxon concept ID` column of the eBird/Clements checklist).",
+      "type": "string",
+      "example": "avibase-0E3C2C61",
+      "constraints": { "required": true, "unique": true, "pattern": "^avibase-[0-9A-F]{8}$" },
+      "dwc": "taxonConceptID"
+    },
+    {
+      "name": "scientific_name",
+      "description": "Scientific name of this concept in the versioned checklist named in `checklist`. When omitted, resolve the name using the checklist selected for export.",
+      "type": "string",
+      "example": "Pycnonotus barbatus",
+      "dwc": "scientificName"
+    },
+    {
+      "name": "taxon_code",
+      "description": "The dataset's own code for the taxon (a local or project species code).",
+      "type": "string",
+      "example": "BULB1"
+    },
+    {
+      "name": "vernacular_name",
+      "description": "Common name from the checklist or the dataset's own wording.",
+      "type": "string",
+      "example": "Common Bulbul",
+      "dwc": "vernacularName"
+    },
+    {
+      "name": "taxon_rank",
+      "description": "Rank of the taxon.",
+      "type": "string",
+      "example": "species",
+      "vocabulary": "taxon_rank",
+      "dwc": "taxonRank",
+      "constraints": { "enum": ["species", "subspecies", "genus", "family", "hybrid", "spuh"] },
+      "categories": [
+        { "value": "species", "label": "species" },
+        { "value": "subspecies", "label": "subspecies" },
+        { "value": "genus", "label": "genus" },
+        { "value": "family", "label": "family" },
+        { "value": "hybrid", "label": "hybrid" },
+        { "value": "spuh", "label": "unidentified pair or group" }
+      ]
+    },
+    {
+      "name": "checklist",
+      "description": "Checklist and version `scientific_name` follows.",
+      "type": "string",
+      "example": "eBird/Clements v2025",
+      "dwc": "nameAccordingTo"
+    }
+  ],
+  "missingValues": [""],
+  "primaryKey": ["avibase_id"],
+  "fieldsMatch": "partial"
+}

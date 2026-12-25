@@ -1,0 +1,6 @@
+code,sex,sex_certainty,match,note
+0,unknown,,exact,
+1,male,certain,exact,
+2,female,certain,exact,
+3,male,probable,exact,
+4,female,probable,exact,

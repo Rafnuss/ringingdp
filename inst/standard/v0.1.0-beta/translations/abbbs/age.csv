@@ -1,0 +1,13 @@
+code,life_stage,age_years_min,age_years_max,match,note
+,unknown,,,exact,Blank age: read as unknown (CODD 1.8).
+U,unknown,,,exact,
+P,pullus,0,1,exact,Pullus.
+1,full_grown,0,1,close,First year or immature (CODD 1.8). Read as the first year of life since hatching; whether long-lived species with immature plumage older than one year also get 1 is unverified. Juvenile and immature plumage are not told apart.
+1+,full_grown,0,,close,"CODD 1.8 says 'at least 1 year old' in the field definition but '1st year or older' in its example 4. Read as in the first year of life or older (consistent with 1, 2 and 2+); age_years_min = 1 if the field definition is meant (unverified). Often used for adults of unknown age."
+2,full_grown,1,2,exact,In the second year of life (CODD 1.8).
+2+,full_grown,1,,close,"Second year of life or older. Not in CODD 1.8; used in Corella recovery round-ups and published analyses. Higher codes (3, 3+ ...) are in the ABBM and are unverified."
+R,pullus,,,close,Runner: chick out of the nest but unable to fly. Pre-1984 schedule code (WA wader banding reports); replaced by the 'new' age codes on 30 June 1984. Unverified whether old records keep it in the database.
+J,juvenile,,,exact,Juvenile. Pre-1984 schedule code (WA wader banding reports); replaced by the 'new' age codes on 30 June 1984. Unverified whether old records keep it in the database.
+I,immature,,,exact,Immature. Pre-1984 schedule code (WA wader banding reports); replaced by the 'new' age codes on 30 June 1984. Unverified whether old records keep it in the database.
+A,adult,,,exact,Adult. Pre-1984 schedule code (WA wader banding reports); replaced by the 'new' age codes on 30 June 1984. Unverified whether old records keep it in the database.
+F/F,full_grown,,,exact,Free-flying. Pre-1984 schedule code (WA wader banding reports); replaced by the 'new' age codes on 30 June 1984. Unverified whether old records keep it in the database.

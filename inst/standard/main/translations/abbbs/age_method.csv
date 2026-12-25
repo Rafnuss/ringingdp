@@ -1,0 +1,9 @@
+code,age_method,match,note
+,,exact,Blank: how aged unknown (CODD 1.8).
+U,,exact,Unknown.
+P,plumage,exact,Plumage pattern.
+O,other,close,"Other characteristics such as abdomen condition, gape flange and palate."
+K,known_age,exact,"Known age for retraps, from the original banding data."
+M,other,related,Listed only in the CODD 1.8 summary (example PM) without a definition; probably measurements (unverified).
+PO,plumage,broad,"Plumage and other characteristics. Up to two codes can be combined; Ringing DP keeps one method, so the second is lost (kept in verbatim_age)."
+PM,plumage,broad,"Plumage and M (probably measurements, unverified). Up to two codes can be combined; Ringing DP keeps one method, so the second is lost (kept in verbatim_age)."

@@ -1,0 +1,19 @@
+code,sex_method,match,note
+BO,behaviour,exact,Behaviour.
+BP,brood_patch,exact,Brood patch (females).
+CC,other,broad,Combination of characters; which ones is lost.
+CL,cloacal_protuberance,close,Cloaca: may also be a cloacal examination (internal).
+DN,dna,exact,DNA.
+EG,other,close,Egg in oviduct (palpation); internal would also fit (unverified).
+EY,other,close,Eye colour; no bare-part word in sex_method.
+FF,plumage,close,Flight feathers.
+FS,plumage,close,Feather shape.
+IC,,none,Inconclusive; only with sex U.
+LL,internal,exact,Laparotomy or laparoscopy.
+MB,other,close,Mouth or bill (colour or shape).
+NA,,none,Not attempted; only with sex U.
+OT,other,exact,Other.
+PL,plumage,exact,Body plumage.
+RC,known_sex,exact,Sexed upon recapture (see also sex codes 6 and 7).
+TL,size,close,Tail length.
+WL,size,close,Wing length.

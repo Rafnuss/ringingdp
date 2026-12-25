@@ -1,0 +1,116 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+  "missingValues": [""],
+  "fieldsMatch": "partial",
+  "name": "ringers",
+  "title": "Ringers",
+  "description": "Optional directory of the people or groups referenced by `ringer_id`. Each row has a stable `ringer_id`. Names, initials, identifiers and contact details are optional. Keep private contact details in the working copy and omit them from public packages. Dataset credit stays in the package `contributors`.",
+  "primaryKey": ["ringer_id"],
+  "fields": [
+    {
+      "name": "ringer_id",
+      "description": "Package-local identifier for one person or ringing group, used in `sessions.ringer_id`, `captures.ringer_id` and `reports.ringer_id`. Reuse it when the same person or group works across sites, projects, schemes or permits.",
+      "type": "string",
+      "example": "R01",
+      "constraints": { "required": true, "unique": true, "pattern": "^.*\\S.*$" }
+    },
+    {
+      "name": "name",
+      "description": "Name as the person or group wants it displayed. Use this alone for a single name, a full name in its preferred order, or a group name. Publish personal names only with consent.",
+      "type": "string",
+      "example": "Watamu ringing group",
+      "dwc": "recordedBy",
+      "dwc_rule": "Prefer this display name. If absent, use the available name parts in the preferred order, or initials with the family name where appropriate. Otherwise use the ringer code. Publish personal names or initials only with consent."
+    },
+    {
+      "name": "initials",
+      "description": "Ringer initials as entered on the ringing sheet or in the source database. Preserve the original spelling and punctuation. Initials need not be unique.",
+      "type": "string",
+      "example": "A.J."
+    },
+    {
+      "name": "given_name",
+      "description": "Given name or names, when supplied separately. Preserve spelling, spaces and accents.",
+      "type": "string",
+      "example": "Alex Jamie"
+    },
+    {
+      "name": "family_name",
+      "description": "Family name or surname, when supplied separately. Keep any particles or compound names together.",
+      "type": "string",
+      "example": "de Vries"
+    },
+    {
+      "name": "affiliation",
+      "description": "Ringing group, institution or other organization with which the ringer is affiliated.",
+      "type": "string",
+      "example": "Watamu ringing group"
+    },
+    {
+      "name": "ringer_scheme",
+      "description": "Scheme that assigned this ringer's `scheme_ringer_id`. Use a value from the Ringing DP ringing_scheme vocabulary.",
+      "type": "string",
+      "example": "southern_african_ringing",
+      "vocabulary": "ringing_scheme",
+      "constraints": {
+        "enum": ["australian_banding", "new_zealand_banding", "southern_african_ringing", "british_irish_ringing", "eastern_african_ringing", "north_american_banding"]
+      },
+      "categories": [
+        { "value": "australian_banding", "label": "ABBBS" },
+        { "value": "new_zealand_banding", "label": "New Zealand National Bird Banding Scheme" },
+        { "value": "southern_african_ringing", "label": "SAFRING" },
+        { "value": "british_irish_ringing", "label": "BTO" },
+        { "value": "eastern_african_ringing", "label": "RSEA" },
+        { "value": "north_american_banding", "label": "North American Bird Banding Program" }
+      ]
+    },
+    {
+      "name": "scheme_ringer_id",
+      "description": "Identifier assigned to the person or group by the ringing scheme, such as a SAFRING ringer number or a Bandit sub-bander ID. Keep it as text, including leading zeros. Record the scheme in `ringer_scheme` when known. For several scheme identifiers, see the scheme_identifiers column example in the extension guide.",
+      "type": "string",
+      "example": "007"
+    },
+    {
+      "name": "permit_number",
+      "description": "Optional directory reference to a banding permit, licence or authority associated with this person or group. Keep it as text and give the issuing body in `permit_issuer` when known. A master or station permit can be shared. To record the authorization for particular work, link the permit to the project or session.",
+      "type": "string",
+      "example": "01234"
+    },
+    {
+      "name": "permit_issuer",
+      "description": "Organization or authority that issued the permit, licence or authority number in `permit_number`.",
+      "type": "string",
+      "example": "USGS Bird Banding Laboratory"
+    },
+    {
+      "name": "email",
+      "description": "Preferred contact email for correspondence about ringing records.",
+      "type": "string",
+      "example": "ringing@example.org",
+      "format": "email"
+    },
+    {
+      "name": "phone",
+      "description": "Preferred contact phone number, kept as text. Include the international dialing code when known.",
+      "type": "string"
+    },
+    {
+      "name": "postal_address",
+      "description": "Mailing address in local order, including postal code and country where applicable. A single CSV cell can contain commas or quoted line breaks.",
+      "type": "string"
+    },
+    {
+      "name": "orcid",
+      "description": "ORCID of the ringer, as a URL.",
+      "type": "string",
+      "example": "https://orcid.org/0000-0002-1825-0097",
+      "constraints": { "pattern": "^https://orcid\\.org/\\d{4}-\\d{4}-\\d{4}-\\d{3}[\\dX]$" },
+      "dwc": "recordedByID"
+    },
+    {
+      "name": "ringer_remarks",
+      "description": "Comments on the ringer.",
+      "type": "string"
+    }
+  ]
+}

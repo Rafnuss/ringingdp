@@ -1,0 +1,21 @@
+code,catching_method,match,note
+-,not_caught,exact,
+A,trap,close,"Actively triggered trap."
+B,trap,close,"Automatically triggered trap."
+C,cannon_net,exact,
+D,dazzling,exact,
+F,other,close,"Caught in flight (e.g. flick net)."
+G,other,close,"Nets under water."
+H,hand,exact,
+L,clap_net,exact,
+M,mist_net,exact,
+N,nest,exact,
+O,other,exact,
+P,other,close,"Phut net."
+R,round_up,exact,
+S,snare,exact,
+T,trap,close,"Helgoland trap or duck decoy."
+U,other,close,"Dutch net."
+V,hand,broad,"Roosting in a cavity."
+W,trap,close,"Walk-in trap."
+Z,unknown,exact,

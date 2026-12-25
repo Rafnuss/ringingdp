@@ -1,0 +1,3 @@
+ringer_id,name,initials,given_name,family_name,affiliation,ringer_scheme,scheme_ringer_id,permit_number,permit_issuer,email,phone,postal_address,orcid,ringer_remarks
+P1,Test Ringer,TR,Test,Ringer,Test Station,british_irish_ringing,0001,T-1,Test office,ringer@example.org,000,Test street 1,https://orcid.org/0000-0000-0000-0000,Not a real person
+P2,,,,,,,,,,,,,,

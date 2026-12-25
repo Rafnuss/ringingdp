@@ -1,0 +1,8 @@
+code,catching_method,circumstances,match,note
+01,unknown,,close,"Probably trapped, device unspecified (CODD 1.8 example 3, a retrap). Whether a ringer or someone else trapped the bird is not coded."
+03,mist_net,ringer_capture,exact,Trapped in a mist-net.
+04,,,none,"Used in CODD 1.8 example 4 (a banding record at a co-op site, 'caught') without a meaning; meaning unverified."
+08,hand,ringer_capture,close,"Trapped by hand or with a hand-held net; Ringing DP has no hand-net value, so hand-held nets become hand."
+25,not_caught,sick_or_injured,close,"Found sick or injured. catching_method not_caught assumes the bird was picked up, not trapped (unverified)."
+44,,,none,"Band lost (band record without a bird: species 0, status 00). Ringing DP has no record type for lost bands; such rows are not captures."
+45,,,none,"Band destroyed, damaged or defective (band record without a bird: species 0, status 00). Ringing DP has no record type for destroyed bands; such rows are not captures."

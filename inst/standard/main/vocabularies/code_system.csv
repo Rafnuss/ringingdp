@@ -1,0 +1,7 @@
+value,label,definition
+afring,AFRING codes,"Codes of the African ringing schemes (SAFRING and RSEA), one meaning per code, as defined in afring-codes (github.com/Rafnuss/afring-codes)."
+euring_2020,EURING 2020,EURING Exchange Code 2020.
+bbl,North American BBL,USGS Bird Banding Laboratory / Canadian Bird Banding Office codes.
+maps,MAPS,IBP MAPS manual codes.
+abbbs,ABBBS,Australian Bird and Bat Banding Scheme codes.
+nz_falcon,New Zealand FALCON,New Zealand National Bird Banding Scheme codes.

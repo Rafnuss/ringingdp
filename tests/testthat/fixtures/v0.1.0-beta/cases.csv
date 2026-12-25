@@ -1,0 +1,66 @@
+case,table,row,field,value,expected
+missing required value,sites,3,latitude,,schema
+unknown vocabulary value,captures,3,ring_action,glued,schema
+wrong type,captures,3,mass,heavy,schema
+duplicate key,captures,3,capture_id,C1,schema
+time without offset,sessions,2,start_datetime,2020-05-02T05:00:00,schema
+missing required column,sites,1,locality,place,schema
+unknown session,captures,3,session_id,S9,schema
+unknown taxon,captures,5,avibase_id,avibase-00000000,link
+unknown net in session,sessions,2,net_ids,"N1,N2,N9",link
+unknown ringer,reports,2,ringer_id,P9,link
+extra column,captures,1,wing,my_wing,
+point geometry,sites,3,geometry,"{""type"":""Point"",""coordinates"":[8.1,47.1]}",site-geometry-type
+report without uncertainty,reports,3,coordinate_uncertainty,,report-location-missing
+report with site and locality,reports,2,locality,Test reedbed,report-location-twice
+report at the equator,reports,3,latitude,0,
+report at the equator,reports,3,longitude,0,
+pole without longitude,nets,3,start_longitude,,net-pole-incomplete
+only the second pole,nets,2,start_latitude,,net-first-pole-missing
+only the second pole,nets,2,start_longitude,,net-first-pole-missing
+identical poles,nets,2,end_latitude,47.0,net-poles-identical
+visit period without programme,sessions,2,protocol,standardised,session-visit-period-protocol
+net listed twice,sessions,2,net_ids,"N1,N2,N2",session-net-repeated
+session net at another site,sessions,2,net_ids,"N1,N2,N3",session-net-other-site
+net count and list,sessions,2,net_count,2,session-net-count-redundant
+derivable net length,sessions,2,net_length,23,session-net-length-redundant
+net length not derivable,nets,3,length,,
+net length not derivable,sessions,2,net_length,23,
+capture net at another site,captures,3,net_id,N3,capture-net-other-site
+fat without scale,captures,2,fat_scale,,fat-scale-missing
+fat above scale,captures,2,fat_score,9,fat-score-range
+muscle without scale,captures,2,muscle_scale,,muscle-scale-missing
+muscle above scale,captures,2,muscle_score,4,muscle-score-range
+brood-patch without scale,captures,2,brood_patch_scale,,brood-patch-scale-missing
+brood-patch above scale,captures,2,brood_patch,3,brood-patch-score-range
+fat on another scale,captures,2,fat_scale,other,
+fat on another scale,captures,2,fat_score,12,
+capture codes without system,captures,2,code_system,,code-system-missing
+report codes without system,reports,2,code_system,,code-system-missing
+exactness without calendar year,captures,3,calendar_year,,calendar-year-missing
+report exactness without calendar year,reports,2,calendar_year,,calendar-year-missing
+capture ages reversed,captures,13,age_years_min,2,age-years-reversed
+report ages reversed,reports,3,age_years_min,2,age-years-reversed
+session on 30 February,sessions,5,start_datetime,2020-02-30,session-date-invalid
+capture on 31 June,captures,14,datetime,2020-06-31,capture-date-invalid
+report on 29 February 2019,reports,4,datetime,2019-02-29,report-date-invalid
+interval ending on 31 April,reports,3,datetime,2021-01/2021-04-31,report-date-invalid
+session ends before start,sessions,5,end_datetime,2020-07-31,session-end-before-start
+session times compared in UTC,sessions,5,start_datetime,2020-08-01T10:00:00+01:00,session-end-before-start
+session times compared in UTC,sessions,5,end_datetime,2020-08-01T10:30:00+02:00,session-end-before-start
+interval reversed,reports,3,datetime,2021-03/2021-01,report-end-before-start
+interval of mixed precision,reports,3,datetime,2021-03-10/2021-03,
+capture before session,captures,3,datetime,2020-05-02T04:00:00+02:00,capture-outside-session
+capture after session,captures,3,datetime,2020-05-03,capture-outside-session
+capture long after open-ended session,captures,14,datetime,2020-06-03,capture-outside-session
+capture the night after open-ended session,captures,14,datetime,2020-06-02,
+retrap of another taxon,captures,12,avibase_id,avibase-3846F8A8,bird-several-taxa
+report of another taxon,reports,2,avibase_id,avibase-3846F8A8,bird-several-taxa
+ring on two birds,captures,4,ring_number,T001,ring-several-birds
+report ring on another bird,reports,2,bird_id,british_irish_ringing:X,ring-several-birds
+bird marked twice,captures,12,encounter_type,marking,bird-marked-twice
+bird marked in both tables,reports,3,encounter_type,marking,bird-marked-twice
+mass typed without decimal,captures,3,mass,117,mass-outlier
+mass exactly half the median,captures,12,mass,6.2,
+no licence,package,,licenses,,package-licenses-missing
+no contributors,package,,contributors,,package-contributors-missing

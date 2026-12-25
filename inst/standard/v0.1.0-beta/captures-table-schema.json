@@ -1,0 +1,675 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+  "name": "captures",
+  "title": "Captures",
+  "description": "Table with captures: one row per bird caught and handled during a session of the dataset, ringed (`marking`) or recaptured (`recapture`). Encounters outside the sessions (resightings, birds found, reports from other ringers or schemes) go to `reports`. Maps to a Darwin Core Occurrence of the session's Event; measurements and scores go to Extended MeasurementOrFact.",
+  "fields": [
+    {
+      "name": "capture_id",
+      "description": "Unique identifier of the capture. Keep it stable between versions of the dataset.",
+      "type": "string",
+      "example": "C41796",
+      "constraints": { "required": true, "unique": true, "pattern": "^.*\\S.*$" },
+      "dwc": "occurrenceID",
+      "dwc_rule": "stable and globally unique, e.g. `ark:capture:41796`; never reused or renumbered between versions"
+    },
+    {
+      "name": "session_id",
+      "description": "Session in which the bird was caught; links to `sessions`. Every capture belongs to a session; a bird encountered outside the sessions of the dataset goes to `reports`.",
+      "type": "string",
+      "example": "S818",
+      "dwc": "eventID",
+      "dwc_rule": "the core id",
+      "constraints": { "required": true, "pattern": "^.*\\S.*$" }
+    },
+    {
+      "name": "bird_id",
+      "description": "Identifier of the individual bird, the same on every encounter, also after a ring change. By default the Ringing DP scheme value and the first ring number, joined by a colon.",
+      "type": "string",
+      "example": "eastern_african_ringing:K58415",
+      "constraints": { "required": true, "pattern": "^\\S+$" },
+      "dwc": "organismID",
+      "dwc_rule": "Use the stable `bird_id` across captures, reports and ring changes. Preserve previously assigned IDs."
+    },
+    {
+      "name": "ring_scheme",
+      "description": "Scheme that issued the ring in `ring_number`, using a supported value from the Ringing DP ringing_scheme vocabulary.",
+      "type": "string",
+      "example": "eastern_african_ringing",
+      "constraints": {
+        "required": true,
+        "enum": ["australian_banding", "new_zealand_banding", "southern_african_ringing", "british_irish_ringing", "eastern_african_ringing", "north_american_banding"]
+      },
+      "dwc": "eMoF: ring number (MVB000022)",
+      "dwc_rule": "scheme and number in one value, e.g. `eastern_african_ringing K58415`, when they differ from `organismID`",
+      "vocabulary": "ringing_scheme",
+      "categories": [
+        { "value": "australian_banding", "label": "ABBBS" },
+        { "value": "new_zealand_banding", "label": "New Zealand National Bird Banding Scheme" },
+        { "value": "southern_african_ringing", "label": "SAFRING" },
+        { "value": "british_irish_ringing", "label": "BTO" },
+        { "value": "eastern_african_ringing", "label": "RSEA" },
+        { "value": "north_american_banding", "label": "North American Bird Banding Program" }
+      ]
+    },
+    {
+      "name": "ring_number",
+      "description": "Ring number as engraved, without spaces, dots or dashes.",
+      "type": "string",
+      "example": "K58415",
+      "constraints": { "required": true, "pattern": "^[A-Z0-9]+$" },
+      "dwc": "eMoF: ring number (MVB000022)",
+      "dwc_rule": "see `ring_scheme`"
+    },
+    {
+      "name": "ring_action",
+      "description": "What happened to the ring at this capture.",
+      "type": "string",
+      "example": "added",
+      "constraints": { "required": true, "enum": ["added", "present", "replaced", "removed", "unknown"] },
+      "vocabulary": "ring_action",
+      "categories": [
+        { "value": "added", "label": "ring added" },
+        { "value": "present", "label": "ring present" },
+        { "value": "replaced", "label": "ring replaced" },
+        { "value": "removed", "label": "ring removed" },
+        { "value": "unknown", "label": "unknown" }
+      ],
+      "dwc": "eMoF: ring action"
+    },
+    {
+      "name": "previous_ring_scheme",
+      "description": "Scheme that issued the ring in `previous_ring_number`, using the same vocabulary as `ring_scheme`. Record it when known, even if both rings came from the same scheme. An empty cell leaves the previous issuer unspecified.",
+      "type": "string",
+      "example": "eastern_african_ringing",
+      "vocabulary": "ringing_scheme",
+      "constraints": {
+        "enum": ["australian_banding", "new_zealand_banding", "southern_african_ringing", "british_irish_ringing", "eastern_african_ringing", "north_american_banding"]
+      },
+      "categories": [
+        { "value": "australian_banding", "label": "ABBBS" },
+        { "value": "new_zealand_banding", "label": "New Zealand National Bird Banding Scheme" },
+        { "value": "southern_african_ringing", "label": "SAFRING" },
+        { "value": "british_irish_ringing", "label": "BTO" },
+        { "value": "eastern_african_ringing", "label": "RSEA" },
+        { "value": "north_american_banding", "label": "North American Bird Banding Program" }
+      ]
+    },
+    {
+      "name": "previous_ring_number",
+      "description": "Number of the ring that was replaced or removed. Record its issuer in `previous_ring_scheme` when known.",
+      "type": "string",
+      "constraints": { "pattern": "^[A-Z0-9]+$" },
+      "dwc": "eMoF: previous ring number"
+    },
+    {
+      "name": "encounter_type",
+      "description": "Kind of capture: `marking` (the bird is ringed for the first time) or `recapture` (the bird already had a ring, put on by this dataset or by anyone else).",
+      "type": "string",
+      "example": "marking",
+      "constraints": { "required": true, "enum": ["marking", "recapture"] },
+      "vocabulary": "encounter_type",
+      "categories": [
+        { "value": "marking", "label": "marking" },
+        { "value": "recapture", "label": "recapture" }
+      ],
+      "vocabulary_subset": ["marking", "recapture"],
+      "dwc": "eMoF: encounter type",
+      "dwc_rule": "label also in `occurrenceRemarks`"
+    },
+    {
+      "name": "datetime",
+      "description": "When the bird was caught, or the time of the net round. Empty means the session start. ISO 8601 date, or date and time with its offset from UTC (`2019-05-06T07:30:00+03:00`); a time without an offset is not allowed.",
+      "type": "string",
+      "example": "2019-05-06T07:30:00+03:00",
+      "constraints": {
+        "pattern": "^\\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01])(T([01]\\d|2[0-3]):[0-5]\\d(:[0-5]\\d)?(Z|[+-]((0\\d|1[0-3]):[0-5]\\d|14:00)))?$"
+      },
+      "dwc": "eventDate",
+      "dwc_rule": "ISO 8601 with offset"
+    },
+    {
+      "name": "avibase_id",
+      "description": "Avibase taxon concept of the bird. Resolve names and ranks using a versioned checklist or the optional `taxa` table. Leave empty when no concept can be assigned confidently.",
+      "type": "string",
+      "example": "avibase-0E3C2C61",
+      "constraints": { "pattern": "^avibase-[0-9A-F]{8}$" },
+      "links_to": {
+        "resource": "taxa",
+        "field": "avibase_id"
+      },
+      "dwc": "taxonConceptID",
+      "dwc_rule": "`avibase-XXXXXXXX`; `scientificName`, `vernacularName`, `taxonRank`, `kingdom`, `class` and `family` are always exported too, from `taxa` or looked up in the checklist"
+    },
+    {
+      "name": "vitality",
+      "description": "Whether the bird was alive or dead.",
+      "type": "string",
+      "example": "alive",
+      "vocabulary": "vitality",
+      "dwc": "vitality",
+      "constraints": { "enum": ["alive", "dead", "unknown"] },
+      "categories": [
+        { "value": "alive", "label": "alive" },
+        { "value": "dead", "label": "dead" },
+        { "value": "unknown", "label": "unknown" }
+      ]
+    },
+    {
+      "name": "released",
+      "description": "Whether the bird was released alive after the capture.",
+      "type": "boolean",
+      "example": "true",
+      "dwc": "eMoF: released"
+    },
+    {
+      "name": "manipulation",
+      "description": "What was done to the bird beyond ringing and measuring, or its origin. Several values separated by commas.",
+      "type": "string",
+      "example": "sampled",
+      "vocabulary": "manipulation",
+      "multiple": true,
+      "constraints": {
+        "pattern": "^(hand_reared|captive_bred|rehabilitated|held_captive|translocated|sampled|cleaned|experiment|ringing_accident|euthanised)(,(hand_reared|captive_bred|rehabilitated|held_captive|translocated|sampled|cleaned|experiment|ringing_accident|euthanised))*$"
+      },
+      "dwc": "eMoF: manipulation"
+    },
+    {
+      "name": "life_stage",
+      "description": "Life stage, from development and plumage. Filled from plumage age systems (RSEA, SAFRING 1–4) and from the pullus code of calendar-year systems; `full_grown` when only \"able to fly\" is known.",
+      "type": "string",
+      "example": "adult",
+      "vocabulary": "life_stage",
+      "dwc": "lifeStage",
+      "dwc_rule": "never derived from a calendar year",
+      "constraints": { "enum": ["pullus", "juvenile", "immature", "subadult", "adult", "full_grown", "unknown"] },
+      "categories": [
+        { "value": "pullus", "label": "pullus" },
+        { "value": "juvenile", "label": "juvenile" },
+        { "value": "immature", "label": "immature" },
+        { "value": "subadult", "label": "subadult" },
+        { "value": "adult", "label": "adult" },
+        { "value": "full_grown", "label": "full-grown" },
+        { "value": "unknown", "label": "unknown" }
+      ]
+    },
+    {
+      "name": "calendar_year",
+      "description": "Calendar year of life: 1 = hatched this calendar year, 2 = hatched last calendar year, … Filled from calendar-year systems (EURING, North America).",
+      "type": "integer",
+      "example": "2",
+      "constraints": { "minimum": 1 },
+      "dwc": "eMoF: age",
+      "dwc_rule": "method from `age_method`"
+    },
+    {
+      "name": "calendar_year_exact",
+      "description": "`true` if the bird is in exactly `calendar_year`; `false` if it is in that year or older (e.g. EURING 4, BBL AHY).",
+      "type": "boolean",
+      "example": "false",
+      "dwc": "eMoF: age",
+      "dwc_rule": "with `calendar_year`"
+    },
+    {
+      "name": "age_years_min",
+      "description": "Minimum age in years since hatching, when the scheme records age in years (ABBBS, New Zealand, SAFRING 5–9).",
+      "type": "number",
+      "example": "1",
+      "constraints": { "minimum": 0 },
+      "dwc": "eMoF: age",
+      "dwc_rule": "method from `age_method`"
+    },
+    {
+      "name": "age_years_max",
+      "description": "Maximum age in years since hatching; empty when open-ended (e.g. ABBBS `2+`).",
+      "type": "number",
+      "example": "2",
+      "constraints": { "minimum": 0 },
+      "dwc": "eMoF: age",
+      "dwc_rule": "method from `age_method`"
+    },
+    {
+      "name": "moult_cycle",
+      "description": "Moult-cycle code of the Wolfe-Ryder-Pyle system (\"molt cycle\"), e.g. `FCF`, `SCB`, `DCB`, as used by MAPS.",
+      "type": "string",
+      "example": "DCB",
+      "constraints": { "pattern": "^[A-Z0-9]{2,4}$" },
+      "dwc": "eMoF: age",
+      "dwc_rule": "method from `age_method`"
+    },
+    {
+      "name": "age_method",
+      "description": "How the age was determined.",
+      "type": "string",
+      "example": "plumage",
+      "vocabulary": "age_method",
+      "constraints": { "enum": ["plumage", "skull", "eye_colour", "known_age", "other"] },
+      "categories": [
+        { "value": "plumage", "label": "plumage" },
+        { "value": "skull", "label": "skull ossification" },
+        { "value": "eye_colour", "label": "iris colour" },
+        { "value": "known_age", "label": "known age" },
+        { "value": "other", "label": "other" }
+      ],
+      "dwc": "eMoF: measurementMethod of age"
+    },
+    {
+      "name": "sex",
+      "description": "Sex of the bird. Empty when not recorded.",
+      "type": "string",
+      "example": "female",
+      "vocabulary": "sex",
+      "dwc": "sex",
+      "dwc_rule": "`Male`, `Female`; `Indeterminate` when examined and not determined; empty when not recorded",
+      "constraints": { "enum": ["male", "female", "unknown"] },
+      "categories": [
+        { "value": "male", "label": "male" },
+        { "value": "female", "label": "female" },
+        { "value": "unknown", "label": "unknown" }
+      ]
+    },
+    {
+      "name": "sex_certainty",
+      "description": "Certainty of the sex.",
+      "type": "string",
+      "example": "certain",
+      "vocabulary": "sex_certainty",
+      "constraints": { "enum": ["certain", "probable"] },
+      "categories": [
+        { "value": "certain", "label": "certain" },
+        { "value": "probable", "label": "probable" }
+      ],
+      "dwc": "eMoF: measurementMethod of sex"
+    },
+    {
+      "name": "sex_method",
+      "description": "How the sex was determined.",
+      "type": "string",
+      "example": "brood_patch",
+      "vocabulary": "sex_method",
+      "constraints": {
+        "enum": ["plumage", "size", "brood_patch", "cloacal_protuberance", "behaviour", "dna", "internal", "known_sex", "other"]
+      },
+      "categories": [
+        { "value": "plumage", "label": "plumage" },
+        { "value": "size", "label": "size" },
+        { "value": "brood_patch", "label": "brood patch" },
+        { "value": "cloacal_protuberance", "label": "cloacal protuberance" },
+        { "value": "behaviour", "label": "behaviour" },
+        { "value": "dna", "label": "DNA" },
+        { "value": "internal", "label": "internal examination" },
+        { "value": "known_sex", "label": "known sex" },
+        { "value": "other", "label": "other" }
+      ],
+      "dwc": "eMoF: measurementMethod of sex"
+    },
+    {
+      "name": "wing",
+      "description": "Wing length in mm.",
+      "type": "number",
+      "example": "64.5",
+      "constraints": { "minimum": 0 },
+      "dwc": "eMoF: wing length (P01 SPWLXX01)"
+    },
+    {
+      "name": "wing_method",
+      "description": "How the wing was measured.",
+      "type": "string",
+      "example": "maximum_chord",
+      "vocabulary": "wing_method",
+      "constraints": { "enum": ["maximum_chord", "natural_chord", "unknown"] },
+      "categories": [
+        { "value": "maximum_chord", "label": "maximum chord" },
+        { "value": "natural_chord", "label": "natural chord" },
+        { "value": "unknown", "label": "unknown" }
+      ],
+      "dwc": "eMoF: measurementMethod of wing length"
+    },
+    {
+      "name": "p8",
+      "description": "Length of the 8th primary (numbered descendantly) in mm.",
+      "type": "number",
+      "example": "48",
+      "constraints": { "minimum": 0 },
+      "dwc": "eMoF: eighth primary length, mm"
+    },
+    {
+      "name": "tarsus",
+      "description": "Tarsus length in mm.",
+      "type": "number",
+      "example": "21.3",
+      "constraints": { "minimum": 0 },
+      "dwc": "eMoF: tarsus length (P01 SPTLXX01)"
+    },
+    {
+      "name": "tarsus_method",
+      "description": "How the tarsus was measured.",
+      "type": "string",
+      "example": "maximum",
+      "vocabulary": "tarsus_method",
+      "constraints": { "enum": ["maximum", "minimum", "with_toe", "notch_to_folded_foot", "esf", "unknown"] },
+      "categories": [
+        { "value": "maximum", "label": "maximum" },
+        { "value": "minimum", "label": "minimum" },
+        { "value": "with_toe", "label": "tarsus and toe" },
+        { "value": "notch_to_folded_foot", "label": "notch to folded foot" },
+        { "value": "esf", "label": "ESF" },
+        { "value": "unknown", "label": "unknown" }
+      ],
+      "dwc": "eMoF: measurementMethod of tarsus length"
+    },
+    {
+      "name": "bill",
+      "description": "Bill length in mm.",
+      "type": "number",
+      "example": "13.1",
+      "constraints": { "minimum": 0 },
+      "dwc": "eMoF: bill length (P01 SPCLXX01)"
+    },
+    {
+      "name": "bill_method",
+      "description": "How the bill was measured.",
+      "type": "string",
+      "example": "to_skull",
+      "vocabulary": "bill_method",
+      "constraints": {
+        "enum": ["to_skull", "to_feathers", "to_nostril", "to_nostril_proximal", "to_cere", "to_gape", "unknown"]
+      },
+      "categories": [
+        { "value": "to_skull", "label": "to skull" },
+        { "value": "to_feathers", "label": "to feathers" },
+        { "value": "to_nostril", "label": "to nostril" },
+        { "value": "to_nostril_proximal", "label": "to proximal nostril" },
+        { "value": "to_cere", "label": "to cere" },
+        { "value": "to_gape", "label": "to gape" },
+        { "value": "unknown", "label": "unknown" }
+      ],
+      "dwc": "eMoF: measurementMethod of bill length"
+    },
+    {
+      "name": "head",
+      "description": "Head and bill length in mm.",
+      "type": "number",
+      "example": "32.4",
+      "constraints": { "minimum": 0 },
+      "dwc": "eMoF: head length (P01 SPHLXX01)"
+    },
+    {
+      "name": "tail",
+      "description": "Tail length in mm.",
+      "type": "number",
+      "example": "55",
+      "constraints": { "minimum": 0 },
+      "dwc": "eMoF: tail length (P01 TAILEN01)"
+    },
+    {
+      "name": "mass",
+      "description": "Body mass in g.",
+      "type": "number",
+      "example": "19.6",
+      "constraints": { "minimum": 0 },
+      "dwc": "eMoF: body mass (P01 SPWGXX01)"
+    },
+    {
+      "name": "fat_score",
+      "description": "Fat score on the scale given in `fat_scale`.",
+      "type": "number",
+      "example": "2",
+      "constraints": { "minimum": 0 },
+      "dwc": "eMoF: fat score",
+      "dwc_rule": "method from `fat_scale`"
+    },
+    {
+      "name": "fat_scale",
+      "description": "Scale of `fat_score`.",
+      "type": "string",
+      "example": "kaiser_1993",
+      "vocabulary": "fat_scale",
+      "constraints": { "enum": ["kaiser_1993", "euring_bwg", "euring_esf", "euring_baltic", "maps", "ngulia", "other"] },
+      "categories": [
+        { "value": "kaiser_1993", "label": "Kaiser 1993 (0–8)" },
+        { "value": "euring_bwg", "label": "EURING B (BWG)" },
+        { "value": "euring_esf", "label": "EURING E (ESF)" },
+        { "value": "euring_baltic", "label": "EURING P (Operation Baltic)" },
+        { "value": "maps", "label": "MAPS (0–7)" },
+        { "value": "ngulia", "label": "Ngulia (0–4)" },
+        { "value": "other", "label": "other" }
+      ],
+      "dwc": "eMoF: measurementMethod of fat score"
+    },
+    {
+      "name": "muscle_score",
+      "description": "Pectoral muscle score on the scale given in `muscle_scale`.",
+      "type": "number",
+      "example": "2",
+      "constraints": { "minimum": 0 },
+      "dwc": "eMoF: pectoral muscle score",
+      "dwc_rule": "method from `muscle_scale`"
+    },
+    {
+      "name": "muscle_scale",
+      "description": "Scale of `muscle_score`.",
+      "type": "string",
+      "example": "euring",
+      "vocabulary": "muscle_scale",
+      "constraints": { "enum": ["euring", "other"] },
+      "categories": [
+        { "value": "euring", "label": "EURING (0–3)" },
+        { "value": "other", "label": "other" }
+      ],
+      "dwc": "eMoF: measurementMethod of pectoral muscle score"
+    },
+    {
+      "name": "brood_patch",
+      "description": "Brood patch score on the scale given in `brood_patch_scale`.",
+      "type": "integer",
+      "example": "2",
+      "constraints": { "minimum": 0 },
+      "dwc": "reproductiveCondition",
+      "dwc_rule": "e.g. \"brood patch 2\"; the score also as eMoF `brood patch score`, method from `brood_patch_scale`"
+    },
+    {
+      "name": "brood_patch_scale",
+      "description": "Scale of `brood_patch`.",
+      "type": "string",
+      "example": "rsea",
+      "vocabulary": "brood_patch_scale",
+      "constraints": { "enum": ["rsea", "maps", "euring", "other"] },
+      "categories": [
+        { "value": "rsea", "label": "RSEA (0–2)" },
+        { "value": "maps", "label": "MAPS (0–5)" },
+        { "value": "euring", "label": "EURING" },
+        { "value": "other", "label": "other" }
+      ],
+      "dwc": "eMoF: measurementMethod of brood patch score"
+    },
+    {
+      "name": "primary_moult",
+      "description": "Primary moult score: one digit (0 old … 5 new) per primary, innermost first. Ten digits; nine-primaried species may give nine.",
+      "type": "string",
+      "example": "5555432100",
+      "constraints": { "pattern": "^[0-5]{9,10}$" },
+      "dwc": "eMoF: primary moult score",
+      "dwc_rule": "kept as a string, e.g. `5555432100`"
+    },
+    {
+      "name": "secondary_moult",
+      "description": "Secondary moult score, one digit (0–5) per feather, outermost first.",
+      "type": "string",
+      "constraints": { "pattern": "^[0-5]+$" },
+      "dwc": "eMoF: secondary moult score"
+    },
+    {
+      "name": "tertial_moult",
+      "description": "Tertial moult score, one digit (0–5) per feather.",
+      "type": "string",
+      "constraints": { "pattern": "^[0-5]+$" },
+      "dwc": "eMoF: tertial moult score"
+    },
+    {
+      "name": "tail_moult",
+      "description": "Tail moult score, one digit (0–5) per feather, or `9` for moulting without a score.",
+      "type": "string",
+      "constraints": { "pattern": "^([0-5]+|9)$" },
+      "dwc": "eMoF: tail moult score"
+    },
+    {
+      "name": "body_moult",
+      "description": "Body moult as written by the scheme (e.g. RSEA three digits for head, body and wing coverts).",
+      "type": "string",
+      "constraints": { "pattern": "^[0-9]+$" },
+      "dwc": "eMoF: body moult"
+    },
+    {
+      "name": "catching_method",
+      "description": "Catching method, when different from the session's.",
+      "type": "string",
+      "example": "mist_net",
+      "vocabulary": "catching_method",
+      "dwc": "samplingProtocol",
+      "dwc_rule": "only when it differs from the session's",
+      "constraints": {
+        "enum": ["mist_net", "trap", "clap_net", "cannon_net", "hand", "nest", "dazzling", "round_up", "snare", "other", "unknown"]
+      },
+      "categories": [
+        { "value": "mist_net", "label": "mist net" },
+        { "value": "trap", "label": "trap" },
+        { "value": "clap_net", "label": "clap net" },
+        { "value": "cannon_net", "label": "cannon or rocket net" },
+        { "value": "hand", "label": "by hand" },
+        { "value": "nest", "label": "on the nest" },
+        { "value": "dazzling", "label": "dazzling" },
+        { "value": "round_up", "label": "round-up" },
+        { "value": "snare", "label": "snare" },
+        { "value": "other", "label": "other" },
+        { "value": "unknown", "label": "unknown" }
+      ],
+      "vocabulary_subset": ["mist_net", "trap", "clap_net", "cannon_net", "hand", "nest", "dazzling", "round_up", "snare", "other", "unknown"]
+    },
+    {
+      "name": "net_id",
+      "description": "Net (or trap) in which the bird was caught: a `net_id` of `nets` when that table is present, otherwise a local net identifier. Use IDs without spaces or commas.",
+      "type": "string",
+      "example": "L17:N04",
+      "links_to": {
+        "resource": "nets",
+        "field": "net_id"
+      },
+      "dwc": "eMoF: net",
+      "constraints": { "pattern": "^[^,\\s]+$" }
+    },
+    {
+      "name": "marks",
+      "description": "Marks other than the metal ring present on the bird after the capture. Several values separated by commas.",
+      "type": "string",
+      "example": "colour_ring",
+      "vocabulary": "marks",
+      "multiple": true,
+      "constraints": {
+        "pattern": "^(colour_ring|flag|wing_tag|nasal_saddle|collar|dye|radio|gps|geolocator|pit_tag|other)(,(colour_ring|flag|wing_tag|nasal_saddle|collar|dye|radio|gps|geolocator|pit_tag|other))*$"
+      },
+      "dwc": "eMoF: marks"
+    },
+    {
+      "name": "colour_marks",
+      "description": "Colour-mark combination as written by the ringer.",
+      "type": "string",
+      "example": "R/W#-",
+      "dwc": "eMoF: colour-mark combination (MVB000341)"
+    },
+    {
+      "name": "tag_id",
+      "description": "Identifier of the physical tracking device fitted or retrieved at this capture. A device can be reused in several deployments.",
+      "type": "string",
+      "dwc": "ResourceRelationship",
+      "dwc_rule": "Link to the corresponding deployment in GeoLocator DP or Movebank when it can be identified from the device, bird and encounter date. Use `tagged with` or `tag retrieved` as the relationship."
+    },
+    {
+      "name": "ringer_id",
+      "description": "Ringer who handled the bird: a `ringer_id` of `ringers` when that table is present, otherwise a code, permit number or ORCID. Personal names belong in `ringers`, and only with consent.",
+      "type": "string",
+      "example": "R01",
+      "dwc": "recordedBy",
+      "dwc_rule": "`recordedByID` = ORCID from `ringers`; personal names only with the ringers' consent, otherwise the code or group",
+      "links_to": {
+        "resource": "ringers",
+        "field": "ringer_id"
+      }
+    },
+    {
+      "name": "code_system",
+      "description": "Code system of the `verbatim_*` columns.",
+      "type": "string",
+      "example": "afring",
+      "vocabulary": "code_system",
+      "constraints": { "enum": ["afring", "euring_2020", "bbl", "maps", "abbbs", "nz_falcon"] },
+      "categories": [
+        { "value": "afring", "label": "AFRING codes" },
+        { "value": "euring_2020", "label": "EURING 2020" },
+        { "value": "bbl", "label": "North American BBL" },
+        { "value": "maps", "label": "MAPS" },
+        { "value": "abbbs", "label": "ABBBS" },
+        { "value": "nz_falcon", "label": "New Zealand FALCON" }
+      ],
+      "dwc": "eMoF: measurementMethod of the verbatim codes"
+    },
+    {
+      "name": "verbatim_encounter",
+      "description": "Encounter code (e.g. EURING *Circumstances*, AFRING *Code*) as in the source.",
+      "type": "string",
+      "example": "1",
+      "dwc": "eMoF: encounter type",
+      "dwc_rule": "verbatim code; method = `code_system`"
+    },
+    {
+      "name": "verbatim_age",
+      "description": "Age code as in the source.",
+      "type": "string",
+      "example": "4",
+      "dwc": "eMoF: age",
+      "dwc_rule": "verbatim code; method = `code_system`"
+    },
+    {
+      "name": "verbatim_sex",
+      "description": "Sex code as in the source.",
+      "type": "string",
+      "example": "2",
+      "dwc": "eMoF: sex",
+      "dwc_rule": "verbatim code; method = `code_system`"
+    },
+    {
+      "name": "verbatim_condition",
+      "description": "Condition or status code as in the source.",
+      "type": "string",
+      "example": "0",
+      "dwc": "eMoF: condition",
+      "dwc_rule": "verbatim code; method = `code_system`"
+    },
+    {
+      "name": "verbatim_marks",
+      "description": "Marks code as in the source.",
+      "type": "string",
+      "example": "0",
+      "dwc": "eMoF: marks",
+      "dwc_rule": "verbatim code; method = `code_system`"
+    },
+    {
+      "name": "capture_remarks",
+      "description": "Comments on the capture.",
+      "type": "string",
+      "dwc": "occurrenceRemarks"
+    }
+  ],
+  "missingValues": [""],
+  "primaryKey": ["capture_id"],
+  "foreignKeys": [
+    {
+      "fields": ["session_id"],
+      "reference": {
+        "resource": "sessions",
+        "fields": ["session_id"]
+      }
+    }
+  ],
+  "fieldsMatch": "partial"
+}

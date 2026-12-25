@@ -1,0 +1,9 @@
+code,sex_method,match,note
+,,exact,Blank: how sexed unknown (CODD 1.8).
+U,,exact,Unknown.
+B,brood_patch,exact,Brood patch.
+P,plumage,exact,Plumage.
+O,other,close,Other characteristics; listed in the CODD 1.8 summary without a definition (unverified).
+M,size,close,Listed in the CODD 1.8 summary without a definition; probably measurements (unverified).
+BP,brood_patch,broad,"Brood patch and plumage. Up to two codes can be combined; Ringing DP keeps one method, so the second is lost (kept in verbatim_sex)."
+PO,plumage,broad,"Plumage and other characteristics. Up to two codes can be combined; Ringing DP keeps one method, so the second is lost (kept in verbatim_sex)."

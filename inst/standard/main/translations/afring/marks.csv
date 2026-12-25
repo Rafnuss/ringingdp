@@ -1,0 +1,13 @@
+code,marks,match,note
+0,,exact,Metal ring only.
+1,colour_ring,close,Colour rings or flags; flag when colour_marks says so.
+2,wing_tag,exact,
+3,nasal_saddle,exact,
+4,collar,exact,
+5,other,broad,"Harness: the device (GPS, geolocator, radio) is usually known from remarks."
+6,dye,exact,
+7,"dye,colour_ring",exact,
+8,radio,close,Radio or transponder.
+9,gps,exact,Satellite transmitter.
+10,colour_ring,close,Canadian: colour ring with an inscription (engraved code); the inscription goes in colour_marks or tag_id.
+11,geolocator,exact,

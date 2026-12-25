@@ -1,0 +1,5 @@
+session_id,site_id,project_id,permit_id,start_datetime,end_datetime,protocol,visit_period,catching_method,net_ids,net_count,net_length,sound_lure,ringer_id,weather,session_remarks
+S1,L1,CES,T-1,2020-05-02T05:00:00+02:00,2020-05-02T11:00:00+02:00,constant_effort,1,mist_net,"N1,N2",,,none,P1,dry,Nets listed
+S2,L2,,,2020-07-10T20:00:00+02:00,2020-07-11T02:00:00+02:00,opportunistic,,mist_net,,2,21,,P2,,"Night session, totals only"
+S3,L2,,,2020-06-01,,nest,,,,,,,,,
+S4,L1,,,2020-08-01,2020-08-01,,,,,,,,,,No bird caught

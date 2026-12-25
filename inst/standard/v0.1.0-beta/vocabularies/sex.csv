@@ -1,0 +1,4 @@
+value,label,definition
+male,male,Male (Darwin Core sex: male).
+female,female,Female (Darwin Core sex: female).
+unknown,unknown,Examined but not determined.

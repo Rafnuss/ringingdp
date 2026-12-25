@@ -1,0 +1,10 @@
+code,ring_action,match,note
+0,,none,"No metal ring."
+1,added,close,"Added, position unknown."
+2,added,exact,"Added on the tarsus."
+3,added,exact,"Added above the tarsus."
+4,present,exact,
+5,replaced,exact,
+6,removed,exact,
+7,added,close,"Added where a ring was already present (two rings)."
+9,unknown,exact,

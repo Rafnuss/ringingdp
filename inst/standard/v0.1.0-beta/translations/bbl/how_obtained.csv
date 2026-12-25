@@ -1,0 +1,45 @@
+code,encounter_type,vitality,circumstances,catching_method,manipulation,match,note
+00,found,dead,found_dead,not_caught,,exact,Found dead.
+01,found,,shot,,,exact,Shot; vitality from present condition.
+02,found,,other,,,close,Starvation; no starvation word in circumstances.
+03,found,,sick_or_injured,,,close,Injury.
+04,found,,trapped,trap,,close,"Traps or snares, not banding traps (snare would also fit)."
+10,recapture,dead,ringer_capture,,ringing_accident,exact,"Banding mortality (trap, holding, handling)."
+12,found,,predator,,,exact,Cat.
+13,found,,collision,,,exact,Struck a stationary object.
+15,found,,other,,,close,Weather.
+16,found,,trapped,,,close,"Collected or captured for a scientific study, not banding: collected birds are usually killed."
+17,found,,other,,,close,Drowned.
+21,found,,other,,,close,In a building or enclosure.
+23,found,,other,,,close,Oil or tar: no oiling word in circumstances.
+24,found,,other,,,close,Fell from nest.
+26,found,,trapped,,,close,Fishing gear.
+27,found,,collision,,,exact,Train.
+28,found,,trapped,hand,,close,Caught by hand.
+29,resighting,alive,field_reading,not_caught,,exact,Auxiliary marker (not the federal band) read or photographed while the bird was free.
+30,found,dead,found_dead,not_caught,,close,Died in nest.
+33,,,other,,,broad,Caught or seen at nest: caught or resighted is not known.
+36,found,,sick_or_injured,,,close,Exhaustion.
+39,found,,collision,,,exact,Aircraft.
+42,found,,collision,,,close,Farm machinery.
+44,found,,other,,,close,Control operations (method not given).
+50,found,dead,found_dead,not_caught,,close,Band found with skeleton only. Not for age or survival analyses.
+52,resighting,alive,field_reading,not_caught,,exact,Federal band read or photographed while the bird was free.
+53,recapture,alive,ringer_capture,,,broad,"Captured for scientific purposes (not collected), status changed: the change is in bird status (unverified who captures)."
+54,found,,collision,,,exact,"Wires, towers or ceilometers."
+56,found,,unknown,,,exact,"""Obtained"", no details. Not for age or survival analyses."
+57,found,,other,,,close,Other entanglement.
+58,resighting,,field_reading,not_caught,,close,"Located by electronic sensors (e.g. telemetry, PIT reader; unverified): no electronic-detection word."
+59,found,alive,trapped,hand,,close,Uninjured bird caught by hand.
+60,found,,collision,,,exact,Motor vehicle or road.
+61,found,,sick_or_injured,,,close,Disease.
+62,found,,trapped,,,broad,Poisoning: the circumstances vocabulary puts poisoning under trapped.
+63,found,,collision,,,exact,Wind turbine.
+64,found,,predator,,,exact,Predator other than cat.
+66,recapture,alive,ringer_capture,,,exact,Trapped and released during banding operations: the BBL recapture.
+70,,,,,,none,"Band purchased, traded or received: no bird encounter. Not for age or survival analyses."
+71,,,field_reading,not_caught,,broad,"Social media, web or photo: may show a dead bird (unverified)."
+72,,,other,,,broad,Educational activity (unverified meaning).
+91,found,,other,,,close,Illegally taken: shot or trapped is lost.
+97,found,,other,,,exact,Miscellaneous.
+98,,,,,,none,Band or number only (incl. metal detecting): no bird encounter. Not for age or survival analyses.

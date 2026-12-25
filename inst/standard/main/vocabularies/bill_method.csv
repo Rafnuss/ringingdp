@@ -1,0 +1,8 @@
+value,label,definition
+to_skull,to skull,From the tip to the skull.
+to_feathers,to feathers,From the tip to the feathering.
+to_nostril,to nostril,From the tip to the distal edge of the nostril.
+to_nostril_proximal,to proximal nostril,From the tip to the proximal edge of the nostril (e.g. sunbirds).
+to_cere,to cere,From the tip to the cere.
+to_gape,to gape,From the tip to the rear end of the gape.
+unknown,unknown,Not recorded.

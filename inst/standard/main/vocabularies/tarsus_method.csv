@@ -1,0 +1,7 @@
+value,label,definition
+maximum,maximum,From the notch behind the folded knee to the folded foot.
+minimum,minimum,From the knee notch to the last complete scale (Svensson 1992).
+with_toe,tarsus and toe,From behind the folded knee to the end of the extended middle toe (base of claw).
+notch_to_folded_foot,notch to folded foot,From the knee notch to the folded foot (RSEA method 4).
+esf,ESF,Foot bent at 90 degrees (ESF; recommended by SAFRING).
+unknown,unknown,Not recorded.

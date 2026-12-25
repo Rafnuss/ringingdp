@@ -1,0 +1,4 @@
+net_id,site_id,net_code,start_latitude,start_longitude,end_latitude,end_longitude,length,height,shelves,mesh_size,net_remarks
+N1,L1,1,47,8,47.0001,8,,2.5,5,16,Two poles
+N2,L1,2,47.0002,8,,,12,,,,
+N3,L2,1,,,,,9,,,,

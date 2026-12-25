@@ -1,0 +1,13 @@
+value,label,definition
+mist_net,mist net,Static mist net.
+trap,trap,"Any trap (walk-in, Helgoland, funnel, nest-box trap, spring trap...)."
+clap_net,clap net,Clap or bow net.
+cannon_net,cannon or rocket net,Cannon net or rocket net.
+hand,by hand,Caught by hand (including pulli in the nest).
+nest,on the nest,Adult caught on the nest.
+dazzling,dazzling,Spotlighting or dazzling at night.
+round_up,round-up,Round-up of flightless birds.
+snare,snare,"Noose carpet, bal-chatri or other snare."
+other,other,Any other method.
+not_caught,not caught,"The bird was not caught (a resighting, or a bird found dead). Only in reports."
+unknown,unknown,Not recorded.

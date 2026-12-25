@@ -1,0 +1,4 @@
+value,label,definition
+alive,alive,The bird was alive (Darwin Core vitality: alive).
+dead,dead,The bird was dead (Darwin Core vitality: dead).
+unknown,unknown,Not known whether the bird was alive (Darwin Core vitality: uncertain).

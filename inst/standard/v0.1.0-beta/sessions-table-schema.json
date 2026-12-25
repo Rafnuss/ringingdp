@@ -1,0 +1,192 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
+  "name": "sessions",
+  "title": "Sessions",
+  "description": "Table with ringing sessions: one period of catching by a ringer or ringing team at one site with a constant set of nets or traps, usually one morning or night. A session carries the time window and the effort; a day on which nets were moved or added is several sessions. Maps to a Darwin Core Event (`eventType` SiteVisit).",
+  "fields": [
+    {
+      "name": "session_id",
+      "description": "Unique identifier of the session. Keep it stable between versions of the dataset.",
+      "type": "string",
+      "example": "S818",
+      "constraints": { "required": true, "unique": true, "pattern": "^.*\\S.*$" },
+      "dwc": "eventID",
+      "dwc_rule": "prefixed with a dataset namespace so it is globally unique, e.g. `ark:session:818`"
+    },
+    {
+      "name": "site_id",
+      "description": "Site of the session; links to `sites`.",
+      "type": "string",
+      "example": "L28",
+      "dwc": "locationID",
+      "dwc_rule": "optionally also `parentEventID` = a site- or project-level event",
+      "constraints": { "required": true, "pattern": "^.*\\S.*$" }
+    },
+    {
+      "name": "project_id",
+      "description": "Package-local identifier of the project under which the session was conducted. A project can span sites, and a site can host sessions from several projects. Leave empty when project membership is unknown or is only described in package metadata.",
+      "type": "string",
+      "example": "CES-WATAMU"
+    },
+    {
+      "name": "permit_id",
+      "description": "Identifier in an optional permits resource when one permit covers the session and the authorization needs to be recorded at session level, for example when there is no project record. For several permits, see the permits column example in the extension guide.",
+      "type": "string",
+      "example": "P01"
+    },
+    {
+      "name": "start_datetime",
+      "description": "When the nets were opened or catching started. ISO 8601: a date (`2019-05-06`), or a date and time with its offset from UTC (`2019-05-06T06:00:00+03:00`). A time without an offset is not allowed.",
+      "type": "string",
+      "example": "2019-05-06T06:00:00+03:00",
+      "constraints": {
+        "required": true,
+        "pattern": "^\\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01])(T([01]\\d|2[0-3]):[0-5]\\d(:[0-5]\\d)?(Z|[+-]((0\\d|1[0-3]):[0-5]\\d|14:00)))?$"
+      },
+      "dwc": "eventDate",
+      "dwc_rule": "ISO 8601 interval `start/end`, e.g. `2019-05-06T06:00+03:00/2019-05-06T12:15+03:00`; the start alone when there is no end"
+    },
+    {
+      "name": "end_datetime",
+      "description": "When the nets were closed or catching ended; may be on the next day for a night session. ISO 8601: a date (`2019-05-06`), or a date and time with its offset from UTC (`2019-05-06T06:00:00+03:00`). A time without an offset is not allowed.",
+      "type": "string",
+      "example": "2019-05-06T12:15:00+03:00",
+      "constraints": {
+        "pattern": "^\\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01])(T([01]\\d|2[0-3]):[0-5]\\d(:[0-5]\\d)?(Z|[+-]((0\\d|1[0-3]):[0-5]\\d|14:00)))?$"
+      },
+      "dwc": "eventDate",
+      "dwc_rule": "see `start_datetime`"
+    },
+    {
+      "name": "protocol",
+      "description": "Ringing protocol followed (`opportunistic` when none).",
+      "type": "string",
+      "example": "standardised",
+      "vocabulary": "protocol",
+      "dwc": "samplingProtocol",
+      "dwc_rule": "labels of `protocol`, `visit_period`, `catching_method` and `sound_lure` joined, e.g. \"constant effort, visit 4; mist net; sound lure: Acrocephalus scirpaceus\"",
+      "constraints": { "enum": ["constant_effort", "maps", "standardised", "targeted", "nest", "opportunistic"] },
+      "categories": [
+        { "value": "constant_effort", "label": "constant effort" },
+        { "value": "maps", "label": "MAPS" },
+        { "value": "standardised", "label": "standardised" },
+        { "value": "targeted", "label": "targeted" },
+        { "value": "nest", "label": "nest ringing" },
+        { "value": "opportunistic", "label": "opportunistic" }
+      ]
+    },
+    {
+      "name": "visit_period",
+      "description": "Number of the standard visit period of the programme that the session belongs to, for `protocol` `constant_effort` or `maps`: the CES visit (EuroCES 1–13, BTO 1–12) or the MAPS period (1–12), as defined by the national programme. Empty for other protocols and for additional visits outside the standard periods.",
+      "type": "integer",
+      "example": "4",
+      "constraints": { "minimum": 1 },
+      "dwc": "samplingProtocol",
+      "dwc_rule": "see `protocol`"
+    },
+    {
+      "name": "catching_method",
+      "description": "Main catching method of the session. Captures may override it.",
+      "type": "string",
+      "example": "mist_net",
+      "vocabulary": "catching_method",
+      "dwc": "samplingProtocol",
+      "dwc_rule": "see `protocol`",
+      "constraints": {
+        "enum": ["mist_net", "trap", "clap_net", "cannon_net", "hand", "nest", "dazzling", "round_up", "snare", "other", "unknown"]
+      },
+      "categories": [
+        { "value": "mist_net", "label": "mist net" },
+        { "value": "trap", "label": "trap" },
+        { "value": "clap_net", "label": "clap net" },
+        { "value": "cannon_net", "label": "cannon or rocket net" },
+        { "value": "hand", "label": "by hand" },
+        { "value": "nest", "label": "on the nest" },
+        { "value": "dazzling", "label": "dazzling" },
+        { "value": "round_up", "label": "round-up" },
+        { "value": "snare", "label": "snare" },
+        { "value": "other", "label": "other" },
+        { "value": "unknown", "label": "unknown" }
+      ],
+      "vocabulary_subset": ["mist_net", "trap", "clap_net", "cannon_net", "hand", "nest", "dazzling", "round_up", "snare", "other", "unknown"]
+    },
+    {
+      "name": "net_ids",
+      "description": "List each open net once, using comma-separated IDs without spaces. All listed nets must belong to this site and remain open throughout the session. Omit the count and supply a total length only if individual lengths cannot be derived.",
+      "type": "string",
+      "example": "L17:1,L17:3,L17:4",
+      "links_to": {
+        "resource": "nets",
+        "field": "net_id",
+        "required": true,
+        "multiple": true
+      },
+      "dwc": "sampleSizeValue",
+      "dwc_rule": "total length of the listed nets, computed from `nets`",
+      "constraints": { "pattern": "^[^,\\s]+(,[^,\\s]+)*$" }
+    },
+    {
+      "name": "net_count",
+      "description": "Number of mist nets open during the session, when `net_ids` is not given. Empty when not recorded, `0` when no net was used.",
+      "type": "integer",
+      "example": "7",
+      "constraints": { "minimum": 0 },
+      "dwc": "sampleSizeValue",
+      "dwc_rule": "only when no length is known, with `sampleSizeUnit` = `mist nets`"
+    },
+    {
+      "name": "net_length",
+      "description": "Total length in metres of the mist nets open during the session (ten 12 m nets: 120), when `net_ids` is not given or the listed nets have no length. Empty when not recorded; give it independently of `net_count`. Together with the session duration it gives net-metre-hours.",
+      "type": "number",
+      "example": "72",
+      "constraints": { "minimum": 0 },
+      "dwc": "sampleSizeValue",
+      "dwc_rule": "with `sampleSizeUnit` = `metres of mist net`"
+    },
+    {
+      "name": "sound_lure",
+      "description": "Sound lure (playback) used to attract birds during the session: the species or recordings played, free text, e.g. `Acrocephalus scirpaceus, Locustella luscinioides`. `none` when no lure was used; empty when not recorded. Catch rates of sessions with and without a lure, or with different lures, are not comparable.",
+      "type": "string",
+      "example": "none",
+      "dwc": "samplingProtocol",
+      "dwc_rule": "see `protocol`"
+    },
+    {
+      "name": "ringer_id",
+      "description": "Ringer in charge, or the ringing group: a `ringer_id` of `ringers` when that table is present, otherwise a code, permit number or ORCID. Personal names belong in `ringers`, and only with consent.",
+      "type": "string",
+      "example": "R01",
+      "dwc": "recordedBy",
+      "dwc_rule": "`recordedByID` = ORCID from `ringers`; personal names only with the ringers' consent, otherwise the code or group",
+      "links_to": {
+        "resource": "ringers",
+        "field": "ringer_id"
+      }
+    },
+    {
+      "name": "weather",
+      "description": "Weather during the session, free text.",
+      "type": "string",
+      "example": "sunny, light wind",
+      "dwc": "eco:reportedWeather"
+    },
+    {
+      "name": "session_remarks",
+      "description": "Comments on the session.",
+      "type": "string",
+      "dwc": "eventRemarks"
+    }
+  ],
+  "missingValues": [""],
+  "primaryKey": ["session_id"],
+  "fieldsMatch": "partial",
+  "foreignKeys": [
+    {
+      "fields": ["site_id"],
+      "reference": {
+        "resource": "sites",
+        "fields": ["site_id"]
+      }
+    }
+  ]
+}

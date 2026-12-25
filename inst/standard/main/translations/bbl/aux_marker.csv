@@ -1,0 +1,70 @@
+code,marks,match,note
+00,,exact,Federal metal band (no auxiliary mark).
+00B,colour_ring,close,Anodized federal metal band: the colour acts as a colour mark.
+00C,colour_ring,close,Painted federal metal band.
+00D,colour_ring,close,Tape over federal metal band.
+01,colour_ring,exact,Colour leg band.
+01A,colour_ring,exact,Plastic colour leg band.
+01B,colour_ring,exact,Anodized colour leg band.
+01C,colour_ring,exact,Painted aluminium colour leg band.
+01D,colour_ring,exact,Tape over aluminium colour leg band.
+02,collar,exact,Neck collar.
+03,other,broad,Reward band: no reward-band word in marks.
+06,other,broad,Miscellaneous metal band with inscription.
+08A,dye,exact,Breast dye or paint.
+08B,dye,exact,Tail dye or paint.
+08C,dye,exact,Wing dye or paint.
+08D,dye,exact,Head or neck dye or paint.
+08E,dye,exact,Dye or paint on several areas.
+08F,other,close,Tail streamer temporary marker.
+08G,other,close,Imped feather temporary marker.
+08H,other,close,Glued temporary marker.
+08I,other,close,Miscellaneous temporary marker.
+39A,wing_tag,exact,Patagial or wing tag.
+39B,other,close,Back tag.
+39C,other,close,Head tag.
+51A,nasal_saddle,exact,Nasal saddle.
+51B,nasal_saddle,exact,Nasal disc.
+59,other,close,Web or toe tag: no web-tag word in marks.
+69,flag,exact,Leg flag.
+75A,pit_tag,exact,"PIT tag, tail mount: the attachment is lost."
+75B,pit_tag,exact,"PIT tag, back pack (wing-loop harness): the attachment is lost."
+75C,pit_tag,exact,"PIT tag, leg attachment: the attachment is lost."
+75D,pit_tag,exact,"PIT tag, surgical implant: the attachment is lost."
+75E,pit_tag,exact,"PIT tag, subcutaneous: the attachment is lost."
+75F,pit_tag,exact,"PIT tag, neck attachment: the attachment is lost."
+75G,pit_tag,exact,"PIT tag, other attachment: the attachment is lost."
+75H,pit_tag,exact,"PIT tag, leg-loop harness: the attachment is lost."
+75J,pit_tag,exact,"PIT tag, glue to skin or feathers: the attachment is lost."
+75K,pit_tag,exact,"PIT tag, prong and suture: the attachment is lost."
+80A,gps,exact,"Satellite, cell or GPS transmitter, tail mount: the attachment is lost."
+80B,gps,exact,"Satellite, cell or GPS transmitter, back pack (wing-loop harness): the attachment is lost."
+80C,gps,exact,"Satellite, cell or GPS transmitter, leg attachment: the attachment is lost."
+80D,gps,exact,"Satellite, cell or GPS transmitter, surgical implant: the attachment is lost."
+80E,gps,exact,"Satellite, cell or GPS transmitter, subcutaneous: the attachment is lost."
+80F,gps,exact,"Satellite, cell or GPS transmitter, neck attachment: the attachment is lost."
+80G,gps,exact,"Satellite, cell or GPS transmitter, other attachment: the attachment is lost."
+80H,gps,exact,"Satellite, cell or GPS transmitter, leg-loop harness: the attachment is lost."
+80J,gps,exact,"Satellite, cell or GPS transmitter, glue to skin or feathers: the attachment is lost."
+80K,gps,exact,"Satellite, cell or GPS transmitter, prong and suture: the attachment is lost."
+81A,radio,exact,"Radio transmitter, tail mount: the attachment is lost."
+81B,radio,exact,"Radio transmitter, back pack (wing-loop harness): the attachment is lost."
+81C,radio,exact,"Radio transmitter, leg attachment: the attachment is lost."
+81D,radio,exact,"Radio transmitter, surgical implant: the attachment is lost."
+81E,radio,exact,"Radio transmitter, subcutaneous: the attachment is lost."
+81F,radio,exact,"Radio transmitter, neck attachment: the attachment is lost."
+81G,radio,exact,"Radio transmitter, other attachment: the attachment is lost."
+81H,radio,exact,"Radio transmitter, leg-loop harness: the attachment is lost."
+81J,radio,exact,"Radio transmitter, glue to skin or feathers: the attachment is lost."
+81K,radio,exact,"Radio transmitter, prong and suture: the attachment is lost."
+90A,geolocator,close,"Data logger or geolocator, tail mount: the attachment is lost; other loggers are also coded 90."
+90B,geolocator,close,"Data logger or geolocator, back pack (wing-loop harness): the attachment is lost; other loggers are also coded 90."
+90C,geolocator,close,"Data logger or geolocator, leg attachment: the attachment is lost; other loggers are also coded 90."
+90D,geolocator,close,"Data logger or geolocator, surgical implant: the attachment is lost; other loggers are also coded 90."
+90E,geolocator,close,"Data logger or geolocator, subcutaneous: the attachment is lost; other loggers are also coded 90."
+90F,geolocator,close,"Data logger or geolocator, neck attachment: the attachment is lost; other loggers are also coded 90."
+90G,geolocator,close,"Data logger or geolocator, other attachment: the attachment is lost; other loggers are also coded 90."
+90H,geolocator,close,"Data logger or geolocator, leg-loop harness: the attachment is lost; other loggers are also coded 90."
+90J,geolocator,close,"Data logger or geolocator, glue to skin or feathers: the attachment is lost; other loggers are also coded 90."
+90K,geolocator,close,"Data logger or geolocator, prong and suture: the attachment is lost; other loggers are also coded 90."
+85,other,broad,Miscellaneous marker.
