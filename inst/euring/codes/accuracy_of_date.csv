@@ -1,0 +1,11 @@
+code,label,definition,note,status,proposed_by,euring_2000plus,euring_2020
+0,exact,Exact.,,accepted,,exact,exact
+1,within 1 day,Within 1 day.,,accepted,,within 1 day,within 1 day
+2,within 3 days,Within 3 days.,,accepted,,within 3 days,within 3 days
+3,within 1 week,Within 1 week.,,accepted,,within 1 week,within 1 week
+4,within 2 weeks,Within 2 weeks.,,accepted,,within 2 weeks,within 2 weeks
+5,within 6 weeks,Within 6 weeks.,,accepted,,within 6 weeks,within 6 weeks
+6,within 3 months,Within 3 months.,,accepted,,within 3 months,within 3 months
+7,within 6 months,Within 6 months.,,accepted,,within 6 months,within 6 months
+8,within some years,Within some years.,,accepted,,within some years,within some years
+9,proxy date or accuracy unknown,The date is a proxy (2000+) or its accuracy is unknown (2020 tables).,2000+ and 2020 v201: the date is a proxy. 2020 v202 redefines 9 as accuracy unknown (issue 4).,accepted,,"date is a proxy (ring issue date, report date, bird long dead)",accuracy unknown

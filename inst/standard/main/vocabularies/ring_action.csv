@@ -3,4 +3,5 @@ added,ring added,The ring was put on at this encounter.
 present,ring present,The ring was already on the bird and left on.
 replaced,ring replaced,The ring was put on to replace an old ring (give previous_ring_number).
 removed,ring removed,The ring was removed and the bird released without it.
+none,no metal ring,"The bird carries no metal ring, only other marks (`marks`); `ring_number` is then the number the scheme gave the bird."
 unknown,unknown,Not recorded (e.g. ring read in the field or reported by the public).

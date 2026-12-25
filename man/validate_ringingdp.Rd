@@ -55,4 +55,8 @@ x <- example_dataset()
 problems <- validate_ringingdp(x)
 problems
 }
+\seealso{
+Other validation functions:
+\code{\link[=validate_euring]{validate_euring()}}
+}
 \concept{validation functions}

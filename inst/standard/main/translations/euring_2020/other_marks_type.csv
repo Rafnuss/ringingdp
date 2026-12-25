@@ -1,0 +1,13 @@
+code,marks,match,note
+B,colour_ring,broad,Leg ring or flag.
+C,collar,exact,
+D,wing_tag,exact,
+E,radio,exact,
+F,gps,close,Satellite tag.
+G,pit_tag,exact,
+H,nasal_saddle,exact,
+K,gps,close,GPS logger.
+L,geolocator,exact,
+R,other,broad,Stamped flight feathers.
+S,other,broad,Tape on ring.
+T,dye,exact,

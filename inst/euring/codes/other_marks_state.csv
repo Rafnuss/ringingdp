@@ -1,0 +1,6 @@
+code,label,definition,note,status,proposed_by,euring_2000plus,euring_2020
+B,added,Added.,,accepted,,added,added
+C,already present,Already present.,,accepted,,already present,already present
+D,removed,Removed.,,accepted,,removed,removed
+E,changed,Changed.,,accepted,,changed,changed
+-,unknown,Unknown.,,accepted,,unknown,unknown

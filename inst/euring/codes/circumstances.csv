@@ -1,0 +1,87 @@
+code,label,definition,note,status,proposed_by,euring_2000plus,euring_2020
+00,found,Found.,,accepted,,found,found
+01,bird found,Bird found.,,accepted,,bird found,bird found
+02,ring only found,Ring only found.,,accepted,,ring only found,ring only found
+03,leg and ring only found,Leg and ring only found.,,accepted,,leg and ring only found,leg and ring only found
+06,found on ship,Found on ship.,,accepted,,found on ship,found on ship
+07,attracted to domestic animals,Attracted to domestic animals.,,accepted,,attracted to domestic animals,attracted to domestic animals
+08,ringing casualty,Ringing casualty.,,accepted,,ringing casualty,ringing casualty
+09,ring caused recovery,Ring caused recovery.,,accepted,,ring caused recovery,ring caused recovery
+10,shot,Shot.,,accepted,,shot,shot
+11,found shot,Found shot.,,accepted,,found shot,found shot
+12,"crop protection, shot","Crop protection, shot.",,accepted,,"crop protection, shot","crop protection, shot"
+13,"nature conservation, shot","Nature conservation, shot.",,accepted,,"nature conservation, shot","nature conservation, shot"
+14,"public safety, shot","Public safety, shot.",,accepted,,"public safety, shot","public safety, shot"
+15,"shot for plumage, skin or science","Shot for plumage, skin or science.",,accepted,,"shot for plumage, skin or science","shot for plumage, skin or science"
+16,shot because of ring,Shot because of ring.,,accepted,,shot because of ring,shot because of ring
+19,hunted,Hunted.,,accepted,,hunted,hunted
+20,intentionally taken (including ringer captures and retraps),Intentionally taken (including ringer captures and retraps).,,accepted,,intentionally taken (including ringer captures and retraps),intentionally taken (including ringer captures and retraps)
+21,caged,Caged.,,accepted,,caged,caged
+22,crop protection,Crop protection.,,accepted,,crop protection,crop protection
+23,nature conservation,Nature conservation.,,accepted,,nature conservation,nature conservation
+24,public safety,Public safety.,,accepted,,public safety,public safety
+25,scientific investigation,Scientific investigation.,,accepted,,scientific investigation,scientific investigation
+26,taken because of ring,Taken because of ring.,,accepted,,taken because of ring,taken because of ring
+27,at nestbox or artificial site,At nestbox or artificial site.,,accepted,,at nestbox or artificial site,at nestbox or artificial site
+28,metal ring read in field,Metal ring read in field.,,accepted,,metal ring read in field,metal ring read in field
+29,colour mark record,Colour mark record.,,accepted,,colour mark record,colour mark record
+30,oil victim,Oil victim.,,accepted,,oil victim,oil victim
+31,discarded human materials,Discarded human materials.,,accepted,,discarded human materials,discarded human materials
+32,human artefact,Human artefact.,,accepted,,human artefact,human artefact
+33,nets to protect crops,Nets to protect crops.,,accepted,,nets to protect crops,nets to protect crops
+34,trap set for other species,Trap set for other species.,,accepted,,trap set for other species,trap set for other species
+35,electrocuted,Electrocuted.,,accepted,,electrocuted,electrocuted
+36,radioactivity,Radioactivity.,,accepted,,radioactivity,radioactivity
+37,"poisoned, poison identified","Poisoned, poison identified.",,accepted,,"poisoned, poison identified","poisoned, poison identified"
+38,"poisoned, poison not identified","Poisoned, poison not identified.",,accepted,,"poisoned, poison not identified","poisoned, poison not identified"
+40,road casualty,Road casualty.,,accepted,,road casualty,road casualty
+41,railway casualty,Railway casualty.,,accepted,,railway casualty,railway casualty
+42,aircraft casualty,Aircraft casualty.,,accepted,,aircraft casualty,aircraft casualty
+43,hit wires,Hit wires.,,accepted,,hit wires,hit wires
+44,hit glass,Hit glass.,,accepted,,hit glass,hit glass
+45,hit man-made structure,Hit man-made structure.,,accepted,,hit man-made structure,hit man-made structure
+46,entered building,Entered building.,,accepted,,entered building,entered building
+47,dazzled by lights,Dazzled by lights.,,accepted,,dazzled by lights,dazzled by lights
+48,active human enterprise,Active human enterprise.,,accepted,,active human enterprise,active human enterprise
+49,artificial water container,Artificial water container.,,accepted,,artificial water container,artificial water container
+50,injured,Injured.,,accepted,,injured,injured
+51,malformation,Malformation.,,accepted,,malformation,malformation
+52,fungal infection,Fungal infection.,,accepted,,fungal infection,fungal infection
+53,viral infection,Viral infection.,,accepted,,viral infection,viral infection
+54,bacterial infection,Bacterial infection.,,accepted,,bacterial infection,bacterial infection
+55,endoparasites,Endoparasites.,,accepted,,endoparasites,endoparasites
+56,botulism,Botulism.,,accepted,,botulism,botulism
+57,red tide,Red tide.,,accepted,,red tide,red tide
+58,sick,Sick.,,accepted,,sick,sick
+59,veterinary report available,Veterinary report available.,,accepted,,veterinary report available,veterinary report available
+60,taken by animal,Taken by animal.,,accepted,,taken by animal,taken by animal
+61,taken by cat,Taken by cat.,,accepted,,taken by cat,taken by cat
+62,taken by domestic animal,Taken by domestic animal.,,accepted,,taken by domestic animal,taken by domestic animal
+63,taken by wild mammal,Taken by wild mammal.,,accepted,,taken by wild mammal,taken by wild mammal
+64,taken by owl or raptor (identified),Taken by owl or raptor (identified).,,accepted,,taken by owl or raptor (identified),taken by owl or raptor (identified)
+65,taken by predatory bird,Taken by predatory bird.,,accepted,,taken by predatory bird,taken by predatory bird
+66,taken by bird,Taken by bird.,,accepted,,taken by bird,taken by bird
+67,taken by a conspecific,Taken by a conspecific.,,accepted,,taken by a conspecific,taken by a conspecific
+68,"taken by reptile, amphibian or fish","Taken by reptile, amphibian or fish.",,accepted,,"taken by reptile, amphibian or fish","taken by reptile, amphibian or fish"
+69,taken by invertebrate,Taken by invertebrate.,,accepted,,taken by invertebrate,taken by invertebrate
+70,drowned,Drowned.,,accepted,,drowned,drowned
+71,tangled in natural object,Tangled in natural object.,,accepted,,tangled in natural object,tangled in natural object
+72,in natural hole,In natural hole.,,accepted,,in natural hole,in natural hole
+73,collision with natural object,Collision with natural object.,,accepted,,collision with natural object,collision with natural object
+74,cold weather,Cold weather.,,accepted,,cold weather,cold weather
+75,hot weather,Hot weather.,,accepted,,hot weather,hot weather
+76,poor condition,Poor condition.,,accepted,,poor condition,poor condition
+77,iced in,Iced in.,,accepted,,iced in,iced in
+78,violent weather,Violent weather.,,accepted,,violent weather,violent weather
+80,identified by other means,Identified by other means.,,accepted,,identified by other means,identified by other means
+81,identified from leg rings,Identified from leg rings.,,accepted,,identified from leg rings,identified from leg rings
+82,neck rings,Neck rings.,,accepted,,neck rings,neck rings
+83,wing tags,Wing tags.,,accepted,,wing tags,wing tags
+84,radio tracking,Radio tracking.,,accepted,,radio tracking,radio tracking
+85,satellite tracking,Satellite tracking.,,accepted,,satellite tracking,satellite tracking
+86,transponder,Transponder.,,accepted,,transponder,transponder
+87,nasal tags,Nasal tags.,,accepted,,nasal tags,nasal tags
+88,stamped flight feathers,Stamped flight feathers.,,accepted,,stamped flight feathers,stamped flight feathers
+89,body painting,Body painting.,,accepted,,body painting,body painting
+91,found dead at a wind turbine,Found dead at a wind turbine.,"Added in 2012, after the first 2000+ editions.",accepted,,found dead at a wind turbine,found dead at a wind turbine
+99,unknown,Unknown.,,accepted,,unknown,unknown

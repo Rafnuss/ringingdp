@@ -34,4 +34,8 @@ file <- system.file(
 x <- read_ringingdp(file)
 x
 }
+\seealso{
+Other read functions:
+\code{\link[=read_euring]{read_euring()}}
+}
 \concept{read functions}

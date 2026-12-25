@@ -1,0 +1,11 @@
+code,label,definition,note,status,proposed_by,euring_2000plus,euring_2020
+0,unknown,Unknown.,,accepted,,unknown,unknown
+1,"dead, time of death unknown","Dead, time of death unknown.",,accepted,,"dead, time of death unknown","dead, time of death unknown"
+2,freshly dead (about a week or less),Freshly dead (about a week or less).,,accepted,,freshly dead (about a week or less),freshly dead (about a week or less)
+3,dead for more than about a week,Dead for more than about a week.,,accepted,,dead for more than about a week,dead for more than about a week
+4,"sick or injured, released","Sick or injured, released.",,accepted,,"sick or injured, released","sick or injured, released"
+5,"sick or injured, not released or fate unknown","Sick or injured, not released or fate unknown.",,accepted,,"sick or injured, not released or fate unknown","sick or injured, not released or fate unknown"
+6,"healthy, taken into captivity","Healthy, taken into captivity.",,accepted,,"healthy, taken into captivity","healthy, taken into captivity"
+7,"healthy, released","Healthy, released.",,accepted,,"healthy, released","healthy, released"
+8,"healthy, released by a ringer","Healthy, released by a ringer.",,accepted,,"healthy, released by a ringer","healthy, released by a ringer"
+9,"healthy, fate unknown","Healthy, fate unknown.",,accepted,,"healthy, fate unknown","healthy, fate unknown"

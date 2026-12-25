@@ -1,0 +1,10 @@
+code,label,definition,note,status,proposed_by,euring_2000plus,euring_2020
+0,no metal ring,No metal ring.,,accepted,,no metal ring,no metal ring
+1,"ring added, position unknown","Ring added, position unknown.",,accepted,,"ring added, position unknown","ring added, position unknown"
+2,"ring added, on tarsus","Ring added, on tarsus.",,accepted,,"ring added, on tarsus","ring added, on tarsus"
+3,"ring added, above tarsus","Ring added, above tarsus.",,accepted,,"ring added, above tarsus","ring added, above tarsus"
+4,ring already present,Ring already present.,,accepted,,ring already present,ring already present
+5,ring changed,Ring changed.,,accepted,,ring changed,ring changed
+6,"ring removed, bird released alive","Ring removed, bird released alive.",,accepted,,"ring removed, bird released alive","ring removed, bird released alive"
+7,ring added although one was already present,Ring added although one was already present.,,accepted,,ring added although one was already present,ring added although one was already present
+9,no information,No information.,Added in 2020 v202 (13 Nov 2024); not in v201 or 2000+ (issue 5).,accepted,,,no information

@@ -1,0 +1,194 @@
+example_file <- function() system.file("euring", "example.psv", package = "ringingdp")
+
+# Read the first capture of the example with some fields changed
+read_changed <- function(..., line = 1, read = read_euring) {
+  changes <- list(...)
+  records <- readr::read_lines(example_file())
+  cells <- strsplit(paste0(records[line], "|."), "|", fixed = TRUE)[[1]][1:64]
+  cells[match(names(changes), euring_fields()$column)] <- as.character(unlist(changes))
+  file <- withr::local_tempfile(lines = enc2utf8(paste(cells, collapse = "|")))
+  read(file)
+}
+
+source_records <- function(x) {
+  x$resources[[match("euring", frictionless::resource_names(x))]]$data
+}
+
+test_that("read_euring() gives a valid package", {
+  skip_without_json()
+  expect_warning(
+    x <- read_euring(
+      example_file(),
+      tz = "Europe/Warsaw",
+      title = "Test",
+      licenses = list(list(name = "CC0-1.0")),
+      contributors = list(list(title = "Test"))
+    ),
+    class = "ringingdp_warning_left_out"
+  )
+  expect_equal(nrow(validate_ringingdp(x, quiet = TRUE)), 0)
+  # Every record is a row, or has a reason
+  source <- source_records(x)
+  expect_equal(nrow(source), 14)
+  expect_setequal(na.omit(source$id), c(captures(x)$capture_id, reports(x)$report_id))
+  expect_equal(is.na(source$id), !is.na(source$left_out))
+})
+
+test_that("the original records are written and read back", {
+  directory <- withr::local_tempdir()
+  x <- suppressWarnings(read_euring(example_file()))
+  write_ringingdp(x, directory)
+  y <- read_ringingdp(file.path(directory, "datapackage.json"))
+  source <- suppressMessages(frictionless::read_resource(y, "euring"))
+  expect_equal(as.data.frame(source), as.data.frame(source_records(x)), ignore_attr = TRUE)
+})
+
+test_that("birds handled by a ringer are captures, the others reports", {
+  # Field reading of a metal ring
+  x <- read_changed(circumstances = "28", condition = "7", metal_ring_information = "4",
+    other_marks_information = "ZZ", catching_method = "-", elapsed_time = "00010")
+  expect_equal(reports(x)$encounter_type, "resighting")
+  # Caught by someone else
+  x <- read_changed(condition = "7", metal_ring_information = "4", other_marks_information = "ZZ",
+    elapsed_time = "00010")
+  expect_equal(reports(x)$encounter_type, "found")
+  expect_equal(reports(x)$circumstances, "trapped")
+  # Ringed, then caught again
+  expect_equal(captures(read_changed())$encounter_type, "marking")
+  x <- read_changed(metal_ring_information = "4", other_marks_information = "BC",
+    elapsed_time = "00010")
+  expect_equal(captures(x)$encounter_type, "recapture")
+  # Found, without details
+  x <- read_changed(circumstances = "01", condition = "2", metal_ring_information = "4",
+    other_marks_information = "ZZ", catching_method = "-", elapsed_time = "00010")
+  expect_equal(reports(x)$circumstances, "found_dead")
+})
+
+test_that("a pullus without a catching method was taken by hand", {
+  x <- read_changed(age_mentioned = "1", age_concluded = "1", status = "-", catching_method = "-",
+    brood_size = "54", pullus_age = "09")
+  expect_equal(captures(x)$catching_method, "hand")
+  expect_equal(captures(x)$life_stage, "pullus")
+  values <- setNames(measurements(x)$value, measurements(x)$measurement_type)
+  expect_equal(values[["brood_size"]], "4")
+  expect_equal(values[["pullus_age"]], "9")
+})
+
+test_that("a bird without a metal ring keeps the number of the scheme", {
+  x <- read_changed(primary_identification_method = "B0", identification_number = "NMR0000012",
+    metal_ring_information = "0")
+  expect_equal(captures(x)$ring_action, "none")
+  expect_equal(captures(x)$ring_number, "NMR0000012")
+})
+
+test_that("primary moult is adapted to the standard", {
+  moult <- function(value) {
+    captures(read_changed(primary_moult = value, primary_score = ""))$primary_moult
+  }
+  expect_equal(moult("555543210X"), "555543210")
+  expect_equal(moult("55VV432100"), "5500432100")
+})
+
+test_that("times need a time zone", {
+  time <- function(..., tz = NULL) {
+    captures(read_changed(..., read = \(file) read_euring(file, tz = tz)))$datetime
+  }
+  expect_equal(time(date = "01072020", time = "0730"), "2020-07-01")
+  expect_equal(time(date = "01072020", time = "0730", tz = "Europe/Warsaw"), "2020-07-01T07:30:00+02:00")
+  expect_equal(
+    time(date = "01072020", time = "0730", tz = \(lat, lon) rep("Africa/Nairobi", length(lat))),
+    "2020-07-01T07:30:00+03:00"
+  )
+  expect_equal(time(date = "01072020", time = "07--", tz = "Europe/Warsaw"), "2020-07-01")
+  # Skipped by summer time
+  expect_equal(time(date = "29032020", time = "0230", tz = "Europe/Warsaw"), "2020-03-29")
+  expect_error(time(time = "0730", tz = "nowhere"), class = "ringingdp_error_time_zone")
+})
+
+test_that("an uncertain date is an interval in reports and a remark in captures", {
+  x <- read_changed(accuracy_of_date = "3", date = "10072020", remarks = "")
+  expect_equal(captures(x)$datetime, "2020-07-10")
+  expect_equal(captures(x)$capture_remarks, "Date: accurate to 1 week.")
+  x <- read_changed(accuracy_of_date = "3", date = "10072020", circumstances = "01",
+    condition = "2", metal_ring_information = "4", other_marks_information = "ZZ",
+    catching_method = "-")
+  expect_equal(reports(x)$datetime, "2020-07-03/2020-07-17")
+})
+
+test_that("both systems of coordinates are read", {
+  x <- read_changed(geographical_coordinates = "-013000-0003000")
+  expect_equal(c(sites(x)$latitude, sites(x)$longitude), c(-1.5, -0.5))
+  x <- read_changed(geographical_coordinates = strrep(".", 15), latitude = "52.48", longitude = "-0.15",
+    accuracy_of_coordinates = "D")
+  expect_equal(c(sites(x)$latitude, sites(x)$longitude), c(52.48, -0.15))
+  expect_equal(sites(x)$coordinate_uncertainty, 50)
+})
+
+test_that("records that cannot be a row are kept with the reason", {
+  reason <- function(...) {
+    expect_warning(x <- read_changed(...), class = "ringingdp_warning_left_out")
+    source_records(x)$left_out
+  }
+  expect_match(reason(identification_number = "DN...1-88-"), "Ring number")
+  expect_match(reason(species_concluded = "99999", species_mentioned = "99999"), "no bird")
+  expect_match(suppressWarnings(reason(date = "31062020")), "date")
+  expect_match(reason(accuracy_of_coordinates = "Z"), "Accuracy")
+  x <- read_changed(accuracy_of_coordinates = "Z", read = \(file) read_euring(file, place_radius = 5e4))
+  expect_equal(sites(x)$coordinate_uncertainty, 50000)
+})
+
+test_that("a species code without a concept can be given one", {
+  expect_warning(
+    x <- read_changed(species_concluded = "11390", species_mentioned = "11390"),
+    class = "ringingdp_warning_species"
+  )
+  expect_equal(captures(x)$avibase_id, NA_character_)
+  x <- read_changed(
+    species_concluded = "11390",
+    species_mentioned = "11390",
+    read = \(file) read_euring(file, species = c("11390" = "avibase-01234567"))
+  )
+  expect_equal(captures(x)$avibase_id, "avibase-01234567")
+})
+
+test_that("records of 2000+ have 60 fields, other files are refused", {
+  records <- readr::read_lines(example_file())[1]
+  old <- paste(strsplit(records, "|", fixed = TRUE)[[1]][1:59], collapse = "|")
+  file <- withr::local_tempfile(lines = enc2utf8(paste0(old, "|")))
+  expect_equal(nrow(captures(read_euring(file))), 1)
+  file <- withr::local_tempfile(lines = "a,b,c")
+  expect_error(read_euring(file), class = "ringingdp_error_not_euring")
+})
+
+test_that("a header is not a record", {
+  records <- c(paste(euring_fields()$name, collapse = "|"), readr::read_lines(example_file()))
+  file <- withr::local_tempfile(lines = enc2utf8(records))
+  expect_equal(suppressWarnings(source_records(read_euring(file)))$row, as.character(2:15))
+})
+
+test_that("validate_euring() finds the mistakes of a record", {
+  problems <- function(...) {
+    found <- read_changed(..., read = \(file) validate_euring(file, quiet = TRUE))
+    paste(found$level, unique(found$field))
+  }
+  expect_equal(nrow(validate_euring(example_file(), quiet = TRUE)), 0)
+  expect_equal(problems(species_concluded = "12519"), "error species_concluded")
+  expect_equal(problems(date = "31062020"), "error date")
+  expect_equal(problems(sex_mentioned = "m"), "error sex_mentioned")
+  expect_equal(problems(circumstances = "04"), "error circumstances")
+  expect_equal(problems(identification_number = "AA2264...."), "error identification_number")
+  expect_equal(problems(brood_size = "04"), "error brood_size")
+  expect_equal(problems(metal_ring_information = "0"), "error metal_ring_information")
+  expect_equal(problems(bill_length = "12", bill_method = ""), "error bill_method")
+  expect_equal(problems(primary_moult = "5555000000", primary_score = "10"), "error primary_score")
+  expect_equal(problems(circumstances = "28"), "warning catching_method")
+  expect_equal(problems(latitude = "52.48", longitude = "16.94"), "error geographical_coordinates")
+  expect_equal(problems(other_marks_information = "XB"), "error other_marks_information")
+})
+
+test_that("the unreleased translation tables go both ways", {
+  result <- translate_code("PLG", "ringing_scheme", "euring_2020", version = "main")
+  expect_equal(result$ring_scheme, "poland_gdansk")
+  back <- translate_code(result, "ringing_scheme", "ringingdp", "euring_2020", version = "main")
+  expect_equal(back$code, "PLG")
+})

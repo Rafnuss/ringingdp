@@ -1,0 +1,12 @@
+code,label,definition,note,status,proposed_by,euring_2000plus,euring_2020
+H,hand-reared,Hand-reared.,,accepted,,hand-reared,hand-reared
+K,fledging provoked,Fledging provoked.,,accepted,,fledging provoked,fledging provoked
+C,captive more than 24 hours,Kept in captivity for more than 24 hours; the date is the release date.,,accepted,,captive more than 24 hours,captive more than 24 hours
+F,transported from,Transported more than 10 km from the coordinates.,,accepted,,transported from,transported from
+T,transported to,Transported more than 10 km to the coordinates.,,accepted,,transported to,transported to
+M,manipulated,"Manipulated (injection, biopsy, tag...).",,accepted,,manipulated,manipulated
+R,ringing accident,Ringing accident.,,accepted,,ringing accident,ringing accident
+E,euthanised,Euthanised.,,accepted,,euthanised,euthanised
+P,poor condition when caught,Poor condition when caught.,,accepted,,poor condition when caught,poor condition when caught
+N,normal,Normal.,,accepted,,normal,normal
+U,unknown,Unknown.,,accepted,,unknown,unknown

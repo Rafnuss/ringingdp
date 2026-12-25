@@ -33,7 +33,7 @@
     },
     {
       "name": "value",
-      "description": "Number, score or text.",
+      "description": "Number, score or text, on one line (no line breaks).",
       "type": "string",
       "example": "4.6",
       "constraints": { "required": true, "pattern": "^.*\\S.*$" },
