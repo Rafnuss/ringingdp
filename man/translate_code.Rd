@@ -4,7 +4,7 @@
 \alias{translate_code}
 \title{Translate codes of ringing schemes}
 \usage{
-translate_code(x, concept, from, to = "ringingdp")
+translate_code(x, concept, from, to = "ringingdp", version = NULL)
 }
 \arguments{
 \item{x}{To translate codes, a vector of codes. To translate values, a data frame with the
@@ -14,6 +14,10 @@ fields of the concept, such as \code{captures(x)}.}
 
 \item{from, to}{Code system, such as \code{"euring_2020"} or \code{"afring"}, or \code{"ringingdp"} for the
 values of the standard. One of the two must be \code{"ringingdp"}.}
+
+\item{version}{Version of the Ringing DP standard with the translation tables. By default, the
+latest release. \code{"main"} has the unreleased tables copied into this version of the R package,
+such as the EURING species codes.}
 }
 \value{
 A \code{\link[tibble:tibble]{tibble::tibble()}} with one row per element or row of \code{x}.

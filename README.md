@@ -44,8 +44,18 @@ translate_code("3", "age", from = "euring_2020") # first calendar year
 translate_code("3", "age", from = "afring") # immature
 ```
 
+Read a file of the EURING Exchange Code (2000+ or 2020), and check it before and after:
+
+```r
+validate_euring("records.psv")
+x <- read_euring("records.psv", tz = "Europe/Zurich", title = "Our ringing records")
+validate_ringingdp(x)
+```
+
+`read_euring()` makes captures of the birds handled by ringers and reports of all other encounters. The original fields stay in the package, as the resource `euring`. If the file has places without a location, such as records known only by their place code, it stops and lists them: complete the table of `euring_places()` and give it as `places`.
+
 ## Versions of the standard
 
-The package holds a copy of the standard, so it works without a connection. New packages follow the latest release, `v0.2.0-beta`. Use `create_ringingdp("main")` for changes that are not released yet, if there are any. `validate_ringingdp()` applies the rules of the version that a package declares.
+The package holds a copy of the standard, so it works without a connection. New packages follow the latest release, `v0.2.0-beta`. Use `create_ringingdp("main")` for changes that are not released yet, if there are any. `read_euring()` follows `main` by default, as most European ringing schemes are not in a release yet. `validate_ringingdp()` applies the rules of the version that a package declares.
 
 Some rules need the JSON extension of DuckDB, downloaded once, the first time you validate. Without a connection, these rules are listed as not checked.

@@ -1,0 +1,25 @@
+code,coordinate_uncertainty,match,note
+0,1000,close,As in the 2020 code. In 2000+ the radius is not given.
+1,5000,exact,
+2,10000,exact,
+3,20000,exact,
+4,50000,exact,
+5,100000,exact,
+6,500000,exact,
+7,1000000,exact,
+8,,none,Reserved.
+9,,none,Somewhere in the area of the place code: give the radius of that area.
+A,1,exact,
+B,5,exact,
+C,10,exact,
+D,50,exact,
+E,100,exact,
+F,500,exact,
+G,1000,exact,
+H,5000,exact,
+I,10000,exact,
+J,50000,exact,
+K,100000,exact,
+L,500000,exact,
+M,1000000,exact,
+Z,,none,Somewhere in the area of the place code: give the radius of that area.

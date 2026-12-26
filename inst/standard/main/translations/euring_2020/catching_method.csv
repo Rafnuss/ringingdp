@@ -10,7 +10,7 @@ H,hand,exact,
 L,clap_net,exact,
 M,mist_net,exact,
 N,nest,exact,
-O,other,exact,
+O,other,broad,"Any other method. The value also covers the methods F, G, P and U."
 P,other,close,"Phut net."
 R,round_up,exact,
 S,snare,exact,

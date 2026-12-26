@@ -1,5 +1,5 @@
 code,ring_action,match,note
-0,,none,"No metal ring."
+0,none,exact,
 1,added,close,"Added, position unknown."
 2,added,broad,"Added on the tarsus."
 3,added,broad,"Added above the tarsus."

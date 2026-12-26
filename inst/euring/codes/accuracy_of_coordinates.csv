@@ -1,0 +1,25 @@
+code,label,definition,note,status,proposed_by,euring_2000plus,euring_2020
+0,given coordinates,Accurate to the given coordinates.,"In 2020, accurate to the given co-ordinates within a 1 km radius, the same as letter G. Letters N-Y are unassigned; for unknown accuracy use 9 or Z (issue 3).",accepted,,given coordinates,radius 1 km
+1,radius 5 km,Radius 5 km.,,accepted,,radius 5 km,radius 5 km
+2,radius 10 km,Radius 10 km.,,accepted,,radius 10 km,radius 10 km
+3,radius 20 km,Radius 20 km.,,accepted,,radius 20 km,radius 20 km
+4,radius 50 km,Radius 50 km.,,accepted,,radius 50 km,radius 50 km
+5,radius 100 km,Radius 100 km.,,accepted,,radius 100 km,radius 100 km
+6,radius 500 km,Radius 500 km.,,accepted,,radius 500 km,radius 500 km
+7,radius 1000 km,Radius 1000 km.,,accepted,,radius 1000 km,radius 1000 km
+8,reserved,Reserved.,,accepted,,reserved,reserved
+9,somewhere in the place code area,Somewhere in the place code area.,,accepted,,somewhere in the place code area,somewhere in the place code area
+A,radius 1 m,Radius 1 m.,,accepted,,,radius 1 m
+B,radius 5 m,Radius 5 m.,,accepted,,,radius 5 m
+C,radius 10 m,Radius 10 m.,,accepted,,,radius 10 m
+D,radius 50 m,Radius 50 m.,,accepted,,,radius 50 m
+E,radius 100 m,Radius 100 m.,,accepted,,,radius 100 m
+F,radius 500 m,Radius 500 m.,,accepted,,,radius 500 m
+G,radius 1 km,Radius 1 km.,,accepted,,,radius 1 km
+H,radius 5 km,Radius 5 km.,,accepted,,,radius 5 km
+I,radius 10 km,Radius 10 km.,,accepted,,,radius 10 km
+J,radius 50 km,Radius 50 km.,,accepted,,,radius 50 km
+K,radius 100 km,Radius 100 km.,,accepted,,,radius 100 km
+L,radius 500 km,Radius 500 km.,,accepted,,,radius 500 km
+M,radius 1000 km,Radius 1000 km.,,accepted,,,radius 1000 km
+Z,somewhere in the place code area,Somewhere in the place code area.,,accepted,,,somewhere in the place code area

@@ -51,6 +51,10 @@ muscle without scale,captures,2,muscle_scale,,muscle-scale-missing
 muscle above scale,captures,2,muscle_score,4,muscle-score-range
 brood-patch without scale,captures,2,brood_patch_scale,,brood-patch-scale-missing
 brood-patch above scale,captures,2,brood_patch,3,brood-patch-score-range
+fat above EURING scale,captures,2,fat_scale,euring_bwg,fat-score-range
+fat above EURING scale,captures,2,fat_score,9,fat-score-range
+brood-patch above EURING scale,captures,2,brood_patch_scale,euring,brood-patch-score-range
+brood-patch above EURING scale,captures,2,brood_patch,6,brood-patch-score-range
 fat on another scale,captures,2,fat_scale,other,
 fat on another scale,captures,2,fat_score,12,
 capture codes without system,captures,2,code_system,,code-system-missing
@@ -78,6 +82,21 @@ ring on two birds,captures,4,ring_number,T001,ring-several-birds
 report ring on another bird,reports,2,bird_id,british_irish_ringing:X,ring-several-birds
 bird marked twice,captures,12,encounter_type,marking,bird-marked-twice
 bird marked in both tables,reports,3,encounter_type,marking,bird-marked-twice
+two unreadable ring numbers,captures,3,ring_number,-,schema
+two unreadable ring numbers,captures,4,ring_number,-,schema
+bird without metal ring,captures,3,ring_action,none,
+report before marking,reports,2,datetime,2019-05-03,encounter-before-marking
+report in the month of marking,reports,2,datetime,2020-05,
+alive after death,captures,3,vitality,dead,encounter-after-death
+ring found after death,captures,3,vitality,dead,
+ring found after death,reports,2,encounter_type,found,
+ring found after death,reports,2,vitality,dead,
+female after male,captures,12,sex,female,bird-several-sexes
+young bird a year after marking,reports,2,calendar_year,2,bird-ages-conflict
+young bird a year after marking,reports,2,calendar_year_exact,true,bird-ages-conflict
+known age a year after marking,reports,2,calendar_year,5,
+known age a year after marking,reports,2,calendar_year_exact,true,
+wing typed with an extra digit,captures,3,wing,168,wing-outlier
 mass typed without decimal,captures,3,mass,117,mass-outlier
 mass within 3 interquartile ranges,captures,3,mass,15,
 low mass,captures,3,mass,8,mass-outlier

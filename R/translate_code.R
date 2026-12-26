@@ -30,6 +30,9 @@
 #' @param concept Name of the concept, such as `"age"`.
 #' @param from,to Code system, such as `"euring_2020"` or `"afring"`, or `"ringingdp"` for the
 #'   values of the standard. One of the two must be `"ringingdp"`.
+#' @param version Version of the Ringing DP standard with the translation tables. By default, the
+#'   latest release. `"main"` has the unreleased tables copied into this version of the R package,
+#'   such as the EURING species codes.
 #' @returns A [tibble::tibble()] with one row per element or row of `x`.
 #' @family translation functions
 #' @export
@@ -41,8 +44,9 @@
 #' # Back to a scheme
 #' birds <- data.frame(life_stage = "full_grown", calendar_year = 2, calendar_year_exact = TRUE)
 #' translate_code(birds, "age", from = "ringingdp", to = "euring_2020")
-translate_code <- function(x, concept, from, to = "ringingdp") {
-  systems <- basename(list.dirs(standard_path(latest_release, "translations"), recursive = FALSE))
+translate_code <- function(x, concept, from, to = "ringingdp", version = NULL) {
+  version <- version %||% latest_release
+  systems <- basename(list.dirs(standard_path(version, "translations"), recursive = FALSE))
   check_choice(from, c("ringingdp", systems), "code system", "from")
   check_choice(to, c("ringingdp", systems), "code system", "to")
   if ((from == "ringingdp") == (to == "ringingdp")) {
@@ -54,8 +58,8 @@ translate_code <- function(x, concept, from, to = "ringingdp") {
       class = "ringingdp_error_scheme_to_scheme"
     )
   }
-  table <- translation_table(if (to == "ringingdp") from else to, concept)
-  if (to == "ringingdp") codes_to_values(x, table) else values_to_codes(x, table, concept)
+  table <- translation_table(if (to == "ringingdp") from else to, concept, version)
+  if (to == "ringingdp") codes_to_values(x, table, version) else values_to_codes(x, table, concept)
 }
 
 check_choice <- function(value, choices, what, arg, call = caller_env()) {
@@ -72,8 +76,8 @@ check_choice <- function(value, choices, what, arg, call = caller_env()) {
 }
 
 # Table of a code system and concept, as text. A blank code is an empty string.
-translation_table <- function(system, concept, call = caller_env()) {
-  folder <- standard_path(latest_release, "translations", system)
+translation_table <- function(system, concept, version = latest_release, call = caller_env()) {
+  folder <- standard_path(version, "translations", system)
   concepts <- sub("\\.csv$", "", list.files(folder, "\\.csv$"))
   check_choice(concept, concepts, paste("concept of", system), "concept", call = call)
   table <- readr::read_csv(
@@ -86,7 +90,7 @@ translation_table <- function(system, concept, call = caller_env()) {
   table
 }
 
-codes_to_values <- function(x, table, call = caller_env()) {
+codes_to_values <- function(x, table, version, call = caller_env()) {
   if (!is.atomic(x)) {
     cli::cli_abort(
       "{.arg x} must be a vector of codes, not {.obj_type_friendly {x}}.",
@@ -108,8 +112,8 @@ codes_to_values <- function(x, table, call = caller_env()) {
   values$code <- codes
 
   # Give the fields their type in the standard
-  fields <- standard_schemas(latest_release)$captures$fields
-  fields <- c(fields, standard_schemas(latest_release)$reports$fields)
+  schemas <- standard_schemas(version)
+  fields <- c(schemas$captures$fields, schemas$reports$fields)
   for (field in fields) {
     if (field$name %in% names(values)) {
       values[[field$name]] <- cast_column(values[[field$name]], field$type)

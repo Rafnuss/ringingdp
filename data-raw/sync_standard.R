@@ -3,16 +3,21 @@
 #
 # After a release of Ringing DP, add its tag to `versions` here and to
 # `supported_versions` in R/standard.R. Never edit the copies by hand.
+# To try changes of the standard that are not merged yet, give the folder of a local copy, used for
+# `main` only: RINGING_DP=../Ringing-DP Rscript data-raw/sync_standard.R
 versions <- c("v0.1.0-beta", "v0.2.0-beta", "main")
 
 for (version in versions) {
-  folder <- tempfile()
-  dir.create(folder)
-  archive <- file.path(folder, "standard.tar.gz")
-  url <- "https://codeload.github.com/Rafnuss/Ringing-DP/tar.gz"
-  download.file(file.path(url, version), archive, mode = "wb", quiet = TRUE)
-  untar(archive, exdir = folder)
-  source <- list.dirs(folder, recursive = FALSE)
+  source <- Sys.getenv("RINGING_DP")
+  if (version != "main" || source == "") {
+    folder <- tempfile()
+    dir.create(folder)
+    archive <- file.path(folder, "standard.tar.gz")
+    url <- "https://codeload.github.com/Rafnuss/Ringing-DP/tar.gz"
+    download.file(file.path(url, version), archive, mode = "wb", quiet = TRUE)
+    untar(archive, exdir = folder)
+    source <- list.dirs(folder, recursive = FALSE)
+  }
 
   standard <- file.path("inst", "standard", version)
   fixtures <- file.path("tests", "testthat", "fixtures", version)
