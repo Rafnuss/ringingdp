@@ -25,3 +25,21 @@ RC,known_age,exact,Recaptured bird with a federal band: age from the banding his
 SK,skull,exact,Skull pneumatization.
 TL,other,close,Tail length; no size word in age_method.
 TS,plumage,close,Tail feather shape or wear.
+0,other,close,Retired code. Cloacal examination of waterfowl; now CL.
+1,plumage,close,Retired code. Adult plumage; now PL.
+2,plumage,close,Retired code. Juvenal plumage; now PL.
+3,eye_colour,close,Retired code. Eye colour; now EY.
+A,other,close,Retired code. Nestling without flight feathers; now NN.
+B,other,close,Retired code. Nestling with flight feathers in pin; now NN.
+C,other,close,Retired code. Recently fledged; now NF.
+F,plumage,close,Retired code. Wear of the flight feathers; now FF.
+J,plumage,close,Retired code. Retained juvenal plumage.
+L,plumage,close,Retired code. Molt limit present; now LP.
+M,plumage,close,Retired code. Several ages of remiges; now LP.
+N,plumage,close,Retired code. No molt limit; now NL.
+P,plumage,close,Retired code. Shape or wear of primary coverts and feathers; now PC or FF.
+S,skull,close,Retired code. Skull; now SK.
+T,plumage,close,Retired code. Tail shape and wear; now TS.
+W,skull,close,Retired code. Pinhole windows in the skull; now SK.
+X,,none,Retired code. Not attempted; now NA.
+Z,known_age,close,Retired code. Web tag or other auxiliary marker; now AM.

@@ -1,0 +1,5 @@
+Bander Location ID,Country,State/Province,County,Nearest Place,Direction,Miles,Lat Deg,Lat Min,Lat Sec,Lat Hem,Lon Deg,Lon Min,Lon Sec,Lon Hem,Latitude,Longitude,Loc Precision,Region,Location Description
+MARSHPT1,US,Maryland,Anne Arundel,Deale,S,2,38,45,30,N,76,32,30,W,38.75833,-76.54167,1,46,Riparian woodland net lanes
+MarshPt2,US,Maryland,Anne Arundel,Deale,S,3,38,44,37,N,76,32,20,W,38.74360,-76.53890,0,46,Marsh edge and feeder traps
+CNTRCK01,US,Arizona,Santa Cruz,Patagonia,SW,4,31,30,39,N,110,47,22,W,31.51080,-110.78940,0,06,"Canyon riparian, hummingbird feeders"
+GOOSEBAY,US,North Dakota,Stutsman,Medina,E,6,46,55,2,N,99,9,47,W,46.91720,-99.16310,0,64,Goose drive site

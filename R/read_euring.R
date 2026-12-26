@@ -96,12 +96,12 @@ read_euring <- function(
   ...
 ) {
   check_version(version)
-  check_places(places)
+  check_places(places, "euring_places")
   records <- euring_records(file, encoding)
   source <- records[setdiff(names(records), "n_fields")]
   row <- euring_rows(records, tz, species, places, version)
   left_out <- euring_left_out(records, row)
-  check_places_complete(places, euring_missing_places(records, row, left_out))
+  check_places_complete(places, missing_places(records$place_code, row, left_out), "euring_places")
   used <- is.na(left_out)
   capture <- used & row$is_capture
 
@@ -200,12 +200,13 @@ no_location <- c("No coordinates", "Accuracy of the coordinates not known")
 euring_places <- function(file, encoding = "UTF-8") {
   records <- euring_records(file, encoding)
   row <- euring_rows(records, NULL, NULL, NULL, "main")
-  euring_missing_places(records, row, euring_left_out(records, row))
+  missing_places(records$place_code, row, euring_left_out(records, row))
 }
 
-euring_missing_places <- function(records, row, left_out) {
+# The places of the records left out for their location, one row per place code
+missing_places <- function(place_code, row, left_out) {
   at <- which(left_out %in% no_location)
-  code <- records$place_code[at]
+  code <- place_code[at]
   codes <- unique(code)
   group <- factor(match(code, codes), seq_along(codes))
   # The coordinates of the place, when its records agree
@@ -234,7 +235,7 @@ euring_missing_places <- function(records, row, left_out) {
   )
 }
 
-check_places <- function(places, call = caller_env()) {
+check_places <- function(places, list_with, call = caller_env()) {
   if (is.null(places) || (length(places) == 1 && is.atomic(places) && is.na(places))) {
     return(invisible())
   }
@@ -256,7 +257,7 @@ check_places <- function(places, call = caller_env()) {
         "{.arg places} must be a data frame, a radius in metres of at least 1, or {.code NA}.",
         "i" = "A data frame has one row per {.field place_code}, with numbers in
                {.field coordinate_uncertainty} and, if given, {.field latitude} and
-               {.field longitude}. Start from {.fun euring_places}."
+               {.field longitude}. Start from {.fun {list_with}}."
       ),
       class = "ringingdp_error_places",
       call = call
@@ -265,7 +266,7 @@ check_places <- function(places, call = caller_env()) {
 }
 
 # Ask for the location of the places that `places` does not mention
-check_places_complete <- function(places, missing, call = caller_env()) {
+check_places_complete <- function(places, missing, list_with, call = caller_env()) {
   if (is.data.frame(places)) {
     missing <- missing[!missing$place_code %in% places$place_code, ]
   } else if (!is.null(places) && is.na(places)) {
@@ -288,7 +289,7 @@ check_places_complete <- function(places, missing, call = caller_env()) {
       "{sum(missing$records)} record{?s} {?has/have} no location: give it with {.arg places}.",
       rlang::set_names(shown, "x"),
       if (more > 0) c("x" = "{more} more place{?s}."),
-      "i" = "List the places with {.fun euring_places}, fill in the radius of each area in metres
+      "i" = "List the places with {.fun {list_with}}, fill in the radius of each area in metres
              ({.field coordinate_uncertainty}) and the missing coordinates, and use the table as
              {.arg places}.",
       "i" = "Use {.code places = 50000} for a radius of 50 km everywhere, or {.code places = NA} to
@@ -298,6 +299,24 @@ check_places_complete <- function(places, missing, call = caller_env()) {
     places = missing,
     call = call
   )
+}
+
+# Complete the locations of the records with those given by the user
+fill_places <- function(latitude, longitude, uncertainty, place_code, places) {
+  if (is.data.frame(places)) {
+    place <- match(place_code, places$place_code)
+    without <- is.na(latitude) | is.na(longitude)
+    if (all(c("latitude", "longitude") %in% names(places))) {
+      latitude[without] <- places$latitude[place[without]]
+      longitude[without] <- places$longitude[place[without]]
+    }
+    # The accuracy in the record is that of its own coordinates
+    without <- without | is.na(uncertainty)
+    uncertainty[without] <- places$coordinate_uncertainty[place[without]]
+  } else if (is.numeric(places)) {
+    uncertainty[is.na(uncertainty)] <- places
+  }
+  list(latitude = latitude, longitude = longitude, coordinate_uncertainty = uncertainty)
 }
 
 # The columns shared by captures and reports, and those needed to make the tables
@@ -349,19 +368,9 @@ euring_rows <- function(records, tz, species, places, version) {
   longitude <- ifelse(use_old, round(coordinates$old_longitude, 4), coordinates$longitude)
   uncertainty <- translate("accuracy_of_coordinates", "accuracy_of_coordinates")
   uncertainty <- uncertainty$coordinate_uncertainty
-  if (is.data.frame(places)) {
-    place <- match(r$place_code, places$place_code)
-    without <- is.na(latitude) | is.na(longitude)
-    if (all(c("latitude", "longitude") %in% names(places))) {
-      latitude[without] <- places$latitude[place[without]]
-      longitude[without] <- places$longitude[place[without]]
-    }
-    # The accuracy in the record is that of its own coordinates
-    without <- without | is.na(uncertainty)
-    uncertainty[without] <- places$coordinate_uncertainty[place[without]]
-  } else if (is.numeric(places)) {
-    uncertainty[is.na(uncertainty)] <- places
-  }
+  location <- fill_places(latitude, longitude, uncertainty, r$place_code, places)
+  latitude <- location$latitude
+  longitude <- location$longitude
 
   date <- euring_date(r)
   tibble::tibble(
@@ -376,7 +385,7 @@ euring_rows <- function(records, tz, species, places, version) {
     locality = ifelse(is.na(r$place_name), r$place_code, r$place_name),
     latitude = latitude,
     longitude = longitude,
-    coordinate_uncertainty = uncertainty,
+    coordinate_uncertainty = location$coordinate_uncertainty,
     avibase_id = avibase_id,
     vitality = condition$vitality,
     released = condition$released,

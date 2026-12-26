@@ -17,3 +17,19 @@ PL,plumage,exact,Body plumage.
 RC,known_sex,exact,Sexed upon recapture (see also sex codes 6 and 7).
 TL,size,close,Tail length.
 WL,size,close,Wing length.
+0,internal,close,Retired code. Cloacal examination of waterfowl.
+1,plumage,close,Retired code. Adult plumage.
+2,plumage,close,Retired code. Juvenal plumage.
+3,other,close,Retired code. Eye colour; no bare-part word in sex_method.
+B,brood_patch,close,Retired code. Brood patch.
+C,cloacal_protuberance,close,Retired code. Cloacal protuberance.
+D,dna,close,Retired code. DNA or chromosomes.
+E,other,close,Retired code. Egg in oviduct.
+L,internal,close,Retired code. Laparotomy or laparoscopy.
+M,behaviour,close,Retired code. Mating.
+O,behaviour,close,"Retired code. Behaviour, except mating."
+T,size,close,Retired code. Tail length.
+W,size,close,Retired code. Wing length.
+X,,none,Retired code. Not attempted; only with sex U.
+Y,size,close,Retired code. Culmen length.
+Z,size,close,Retired code. Several measurements.

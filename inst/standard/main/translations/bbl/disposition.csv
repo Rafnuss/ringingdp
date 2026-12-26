@@ -1,0 +1,11 @@
+code,encounter_type,ring_action,match,note
+1,marking,added,exact,New banding.
+5,recapture,replaced,exact,The band replaces an old federal band: previous_ring_number.
+6,recapture,added,exact,Band added to a bird that keeps its old band.
+D,marking,added,broad,First band of a double-banded bird. Ringing DP has one ring number per capture.
+S,,,none,Second band of a double-banded bird: the same capture as the record of the first band.
+R,recapture,present,exact,Recapture of a band of the same bander.
+F,recapture,present,exact,Recapture of a bird banded by someone else.
+4,,,none,Band destroyed: no bird.
+8,,,none,Band lost: no bird.
+9,,,none,"Record lost: the band is on a bird, but its data are lost."

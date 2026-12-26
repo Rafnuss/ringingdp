@@ -7,8 +7,8 @@ Authors@R:
 Description: Create, read, write and validate bird-ringing (banding) data that
     follow the Ringing Data Package ('Ringing DP') standard
     (<https://raphaelnussbaumer.com/Ringing-DP/>), and translate the codes of
-    ringing schemes, such as EURING and AFRING, into the values of the standard
-    and back.
+    ringing schemes, such as EURING, AFRING and the North American Bird
+    Banding Laboratory, into the values of the standard and back.
 License: MIT + file LICENSE
 URL: https://github.com/Rafnuss/ringingdp
 BugReports: https://github.com/Rafnuss/ringingdp/issues
@@ -22,6 +22,7 @@ Imports:
     jsonlite,
     readr,
     rlang,
+    stats,
     tibble,
     tools,
     utils

@@ -37,6 +37,7 @@ problems
 }
 \seealso{
 Other validation functions:
+\code{\link[=validate_bbl]{validate_bbl()}},
 \code{\link[=validate_ringingdp]{validate_ringingdp()}}
 }
 \concept{validation functions}

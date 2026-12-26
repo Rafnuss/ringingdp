@@ -57,6 +57,7 @@ problems
 }
 \seealso{
 Other validation functions:
+\code{\link[=validate_bbl]{validate_bbl()}},
 \code{\link[=validate_euring]{validate_euring()}}
 }
 \concept{validation functions}

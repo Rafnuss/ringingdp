@@ -6,7 +6,7 @@
 \alias{ringingdp-package}
 \title{ringingdp: Read, Write and Validate Ringing Data Packages}
 \description{
-Create, read, write and validate bird-ringing (banding) data that follow the Ringing Data Package ('Ringing DP') standard (\url{https://raphaelnussbaumer.com/Ringing-DP/}), and translate the codes of ringing schemes, such as EURING and AFRING, into the values of the standard and back.
+Create, read, write and validate bird-ringing (banding) data that follow the Ringing Data Package ('Ringing DP') standard (\url{https://raphaelnussbaumer.com/Ringing-DP/}), and translate the codes of ringing schemes, such as EURING, AFRING and the North American Bird Banding Laboratory, into the values of the standard and back.
 }
 \seealso{
 Useful links:
@@ -17,11 +17,11 @@ Useful links:
 
 }
 \author{
-\strong{Maintainer}: Rapha<c3><ab>l Nussbaumer \email{rafnuss@gmail.com} (\href{https://orcid.org/0000-0002-8185-1020}{ORCID})
+\strong{Maintainer}: Raphaël Nussbaumer \email{rafnuss@gmail.com} (\href{https://orcid.org/0000-0002-8185-1020}{ORCID})
 
 Authors:
 \itemize{
-  \item Rapha<c3><ab>l Nussbaumer \email{rafnuss@gmail.com} (\href{https://orcid.org/0000-0002-8185-1020}{ORCID})
+  \item Raphaël Nussbaumer \email{rafnuss@gmail.com} (\href{https://orcid.org/0000-0002-8185-1020}{ORCID})
 }
 
 }

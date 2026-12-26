@@ -1,0 +1,14 @@
+code,coordinate_uncertainty,match,note
+0,1000,close,Exact: no radius is given. 1 km covers the nets of a banding station.
+1,1310,exact,"1-minute block, point in the centre: half of its diagonal at the equator."
+10,13100,exact,"10-minute block, point in the centre: half of its diagonal at the equator."
+60,78500,exact,"1-degree block, point in the centre: half of its diagonal at the equator."
+33,56400,close,"Latitude to 10 minutes, longitude to 1 degree (historical): half of the diagonal of this block at the equator."
+7,,none,County: give the radius of the county.
+11,,none,"Town, place or area: give its radius."
+12,,none,State or province: give its radius.
+72,,none,Country: give its radius.
+8,,none,Northwest of the point (historical): give the radius of the area.
+18,,none,Northeast of the point (historical): give the radius of the area.
+28,,none,Southwest of the point (historical): give the radius of the area.
+38,,none,Southeast of the point (historical): give the radius of the area.

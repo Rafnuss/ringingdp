@@ -68,3 +68,5 @@ code,marks,match,note
 90J,geolocator,close,"Data logger or geolocator, glue to skin or feathers: the attachment is lost; other loggers are also coded 90."
 90K,geolocator,close,"Data logger or geolocator, prong and suture: the attachment is lost; other loggers are also coded 90."
 85,other,broad,Miscellaneous marker.
+39,wing_tag,broad,"Retired code. Wing, head or back tag."
+89,radio,broad,Retired code. Transmitter: radio or satellite.
