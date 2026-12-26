@@ -29,6 +29,8 @@
 #'   replaced or when it gets a second one. This needs the record that links both bands.
 #' * `ring_number` has no hyphen. The number of a hummingbird band has the letter that is on the
 #'   band: `720012345` is `B12345`. The public data have another number than the band itself.
+#' * A recaptured or reported bird with a ring of another country, such as `AR C 04123`, has
+#'   `ring_scheme` `other`. The remarks give the ring as written in the record.
 #' * A bird that gets two bands at once has one capture. `capture_remarks` gives the second band.
 #' * Bird status and extra information give `vitality`, `released`, `manipulation` and, without
 #'   details of the auxiliary markers, `marks`.
@@ -45,8 +47,8 @@
 #'
 #' @section Records left out:
 #' Some records cannot be a row of the standard: bands that were destroyed or lost, bands reported
-#' without a bird, rings of another scheme, and records without a year. They stay in `bbl`, with the
-#' reason in `left_out`, and a warning gives their number.
+#' without a bird, band numbers that are not complete, and records without a year. They stay in
+#' `bbl`, with the reason in `left_out`, and a warning gives their number.
 #'
 #' @section Places without a location:
 #' The standard needs a point and a radius for every place. BBL blocks of 1 or 10 minutes, or of
@@ -243,7 +245,7 @@ bbl_left_out <- function(records, row) {
   because(row$is_second_band, "Second band of a bird, in the capture of its first band")
   because(r$how_obtained %in% c("70", "96", "98"), "Band reported without a bird")
   because(is.na(r$band), "No band number")
-  because(is.na(row$ring_number), "Not a complete band number of the US or Canada")
+  because(is.na(row$ring_number), "Not a complete band number")
   because(is.na(row$datetime), "No valid date")
   because(is.na(row$latitude) | is.na(row$longitude), no_location[1])
   because(is.na(row$coordinate_uncertainty), no_location[2])
@@ -305,6 +307,8 @@ bbl_rows <- function(records, locations, tz, species, places, version) {
   recapture <- !banding & (r$file_type == "recapture" | r$record_source %in% "R")
   band <- bbl_band(r$band)
   first_band <- bbl_first_band(r)
+  foreign <- bbl_foreign_ring(r)
+  is_foreign <- !is.na(foreign)
   second_band <- r$disposition %in% "S" | r$band_status %in% "7"
   # Without the record of the first band, that of the second one is the capture
   has_first <- first_band != band & first_band %in% band[!second_band & banding]
@@ -417,9 +421,13 @@ bbl_rows <- function(records, locations, tz, species, places, version) {
   datetime[is.na(dates$date)] <- dates$text[is.na(dates$date)]
 
   tibble::tibble(
-    bird_id = paste0("north_american_banding:", first_band),
-    ring_scheme = "north_american_banding",
-    ring_number = band,
+    bird_id = ifelse(
+      is_foreign,
+      paste0("other:", foreign),
+      paste0("north_american_banding:", first_band)
+    ),
+    ring_scheme = ifelse(is_foreign, "other", "north_american_banding"),
+    ring_number = ifelse(is_foreign, foreign, band),
     ring_action = ring_action,
     previous_ring_scheme = ifelse(is.na(previous), NA, "north_american_banding"),
     previous_ring_number = previous,
@@ -464,7 +472,13 @@ bbl_rows <- function(records, locations, tz, species, places, version) {
       ifelse(is.na(r$status_code), NA, paste0(r$status_code, first_given(r$extra_code, "")))
     ),
     verbatim_marks = markers$types,
-    remarks = join_values(r$remarks, dates$remark, second, separator = ". "),
+    remarks = join_values(
+      r$remarks,
+      ifelse(is_foreign, paste("Ring of another scheme:", r$band), NA),
+      dates$remark,
+      second,
+      separator = ". "
+    ),
     is_second_band = second_band & has_first,
     is_capture = is_capture
   )

@@ -59,6 +59,24 @@ test_that("band numbers are written in one way", {
   expect_equal(bbl_band(c("84145601", "0841-4560?", "Q12345", "AR C 04123", NA)), rep(NA_character_, 5))
 })
 
+test_that("a ring of another scheme is kept on an encounter", {
+  read <- \(...) suppressWarnings(bbl_changed(...))
+  x <- captures(read("recapture", `Band Number` = "AR C 04123"))
+  expect_equal(x$ring_scheme, "other")
+  expect_equal(x$ring_number, "ARC04123")
+  expect_equal(x$bird_id, "other:ARC04123")
+  expect_match(x$capture_remarks, "Ring of another scheme: AR C 04123", fixed = TRUE)
+  # Not a typing error, and not a new band
+  left_out <- \(x) bbl_source(x)$left_out
+  for (band in c("Q12345", "0841-4560?", "0841-8800")) {
+    expect_equal(left_out(read("recapture", `Band Number` = band)), "Not a complete band number")
+  }
+  expect_equal(
+    left_out(read("banding", `Band Number` = "AR C 04123")),
+    "Not a complete band number"
+  )
+})
+
 test_that("a bird keeps its identity with a new or second band", {
   x <- suppressWarnings(read_bbl(bbl_file("public"), places = 300000))
   birds <- rbind(captures(x)[c("bird_id", "ring_number")], reports(x)[c("bird_id", "ring_number")])
