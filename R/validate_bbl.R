@@ -94,7 +94,9 @@ bbl_problems <- function(records, locations) {
   # Band numbers
   band <- bbl_band(r$band)
   add(!given("band"), "band", "is required")
-  add(given("band") & is.na(band), "band", "must have 9 digits, or a hummingbird letter and 5 digits")
+  foreign <- !is.na(bbl_foreign_ring(r))
+  add(foreign, "band", "is read as a ring of another scheme", "warning")
+  add(given("band") & is.na(band) & !foreign, "band", "must have 9 digits, or a hummingbird letter and 5 digits")
   new <- banding & !is.na(band)
   add(new & band %in% band[new][duplicated(band[new])], "band", "is used for several bandings")
   for (column in c("replaced_band", "original_band")) {

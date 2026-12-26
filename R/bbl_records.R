@@ -178,6 +178,19 @@ bbl_band <- function(text) {
   as.character(band)
 }
 
+# Ring of another scheme on a recaptured or reported bird, such as "AR C 04123", without separators.
+# It has letters and digits, but is not a hummingbird band with a wrong letter. Other numbers can be
+# bands with a typing error, so they stay missing.
+bbl_foreign_ring <- function(records) {
+  ring <- toupper(gsub("[ .-]", "", as.character(records$band)))
+  encounter <- records$file_type == "recapture" | records$event_type %in% c("E", "3")
+  foreign <- encounter & is.na(bbl_band(records$band)) &
+    grepl("^[A-Z0-9]{4,}$", ring) & grepl("[A-Z]", ring) & grepl("[0-9]{3}", ring) &
+    !grepl("^[A-Z][0-9]{1,5}$", ring)
+  ring[!foreign] <- NA
+  ring
+}
+
 # The other bands of a record, as a list
 bbl_other_bands <- function(records) {
   bands <- strsplit(records$other_bands, "[;,| ]+")
