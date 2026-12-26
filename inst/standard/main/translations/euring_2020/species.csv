@@ -1,9 +1,9 @@
 code,avibase_id,match,note
-00000,,none,Unknown species
+00000,avibase-AF0D818A,exact,Unknown species; Aves sp. in Clements
 00010,avibase-2247CB05,exact,Struthio camelus
 00020,avibase-6C50988A,exact,Gavia stellata
-00021,,none,Gavia stellata stellata
-00022,,none,Gavia stellata squamata
+00021,avibase-6C50988A,close,Gavia stellata stellata; Gavia stellata in Clements
+00022,avibase-6C50988A,broad,Gavia stellata squamata; Gavia stellata in Clements
 00030,avibase-CA5852BE,exact,Gavia arctica
 00031,avibase-FEB39979,exact,Gavia arctica arctica
 00032,avibase-86FDDBD5,exact,Gavia arctica viridigularis
@@ -30,7 +30,7 @@ code,avibase_id,match,note
 00190,avibase-B5565AD8,exact,Phoebastria albatrus
 00200,avibase-44FB0817,close,Diomedea exulans sensu lato; Diomedea exulans/dabbenena in Clements
 00201,avibase-A28D8D38,exact,Diomedea exulans
-00210,,none,Macronectes sp.
+00210,avibase-A0956891,exact,Macronectes sp.; Macronectes giganteus/halli in Clements
 00211,avibase-C1706A8B,exact,Macronectes giganteus
 00212,avibase-F504C8DE,exact,Macronectes halli
 00220,avibase-049D9AEA,exact,Fulmarus glacialis
@@ -38,7 +38,7 @@ code,avibase_id,match,note
 00230,avibase-AAC2D613,exact,Daption capense
 00240,avibase-8116523B,exact,Pterodroma arminjoniana
 00250,avibase-889232C7,exact,Pterodroma neglecta
-00260,,none,Pterodroma mollis sensu lato
+00260,avibase-CD4B0D06,broad,Pterodroma mollis sensu lato; Pterodroma sp. in Clements
 00261,avibase-12286A1E,exact,Pterodroma mollis
 00262,avibase-26B5280F,close,Pterodroma feae sensu lato; Pterodroma feae/deserta in Clements
 00263,avibase-A6EA486B,exact,Pterodroma madeira
@@ -65,12 +65,12 @@ code,avibase_id,match,note
 00430,avibase-1725B07D,exact,Ardenna grisea
 00440,avibase-60825BF6,exact,Ardenna tenuirostris
 00450,avibase-EBFA76B4,exact,Puffinus nativitatis
-00460,,none,Puffinus puffinus sensu lato
+00460,avibase-92BC2670,broad,"Puffinus puffinus sensu lato; Puffinus [puffinus, yelkouan, opisthomelas, auricularis, newelli or gavia] in Avibase"
 00461,avibase-5AEDC002,exact,Puffinus puffinus
 00462,avibase-FD97EC1E,exact,Puffinus yelkouan
 00463,avibase-42F573C7,exact,Puffinus mauretanicus
 00470,avibase-85EB0CC4,exact,Puffinus auricularis
-00480,,none,Puffinus assimilis sensu lato
+00480,avibase-CA23ED8D,close,"Puffinus assimilis sensu lato; Puffinus [assimilis, baroli or boydi, incl. myrtae] in Avibase"
 00481,avibase-0205EDC6,exact,Puffinus assimilis
 00482,avibase-5F555FDD,exact,Puffinus baroli
 00483,avibase-C817F455,exact,Puffinus boydi
@@ -78,7 +78,7 @@ code,avibase_id,match,note
 00485,avibase-6B59E687,exact,Puffinus bannermani
 00490,avibase-06C36D41,exact,Puffinus lherminieri
 00491,avibase-6DA05B66,exact,Puffinus bailloni
-00499,,none,Puffinus/Ardenna
+00499,avibase-D751C538,broad,Puffinus/Ardenna; Procellariidae sp. (shearwater sp.) in Clements
 00500,avibase-D295D249,exact,Oceanites oceanicus
 00510,avibase-E9DF118E,exact,Pelagodroma marina
 00520,avibase-E1638A37,exact,Hydrobates pelagicus
@@ -89,7 +89,7 @@ code,avibase_id,match,note
 00550,avibase-C5FB15C6,exact,Hydrobates leucorhous
 00560,avibase-80DE8670,exact,Hydrobates monorhis
 00570,avibase-04B43245,exact,Hydrobates homochroa
-00580,,none,Hydrobates castro sensu lato
+00580,avibase-D0BDB12C,close,Hydrobates castro sensu lato; Hydrobates sp. (Band-rumped complex) in Clements
 00581,avibase-3E579E5B,exact,Hydrobates monteiroi
 00582,avibase-D3FAE385,exact,Hydrobates castro
 00590,avibase-7BE70E1F,exact,Hydrobates tethys
@@ -132,7 +132,7 @@ code,avibase_id,match,note
 00890,avibase-7C6D8BA2,exact,Pelecanus crispus
 00900,avibase-8D24E93C,exact,Pelecanus rufescens
 00910,avibase-F59AB6B3,exact,Pelecanus occidentalis
-00919,,none,Pelecanidae sp.
+00919,avibase-E578ADF2,exact,Pelecanidae sp.; Pelecanus sp. in Clements
 00920,avibase-788EBCAB,exact,Fregata minor
 00930,avibase-8AA3B42E,exact,Fregata magnificens
 00940,avibase-09ED7E92,exact,Fregata ariel
@@ -148,7 +148,7 @@ code,avibase_id,match,note
 01040,avibase-6BB94D7E,exact,Nycticorax nycticorax
 01050,avibase-FDD00863,exact,Nycticorax caledonicus
 01060,avibase-C6772490,exact,Nyctanassa violacea
-01070,,none,Butorides virescens sensu lato
+01070,avibase-8261A45D,broad,"Butorides virescens sensu lato; Butorides [striata, atricapilla or virescens, excl. sundevalli] in Avibase"
 01071,avibase-86D45B8F,exact,Butorides virescens
 01072,avibase-7085B8A0,exact,Butorides atricapilla
 01080,avibase-CE73EBD7,exact,Ardeola ralloides
@@ -210,11 +210,11 @@ code,avibase_id,match,note
 01550,avibase-B86C504C,exact,Cygnus buccinator
 01559,avibase-F9EC83D6,exact,Cygnus sp.
 01560,avibase-946E4517,exact,Anser cygnoides
-01569,,none,Anserinae sp.
+01569,avibase-A0148BE3,exact,Anserinae sp.; Anatidae (goose sp.) in Clements
 01570,avibase-2FEEA78C,close,Anser fabalis sensu lato; Anser fabalis/serrirostris in Clements
 01571,avibase-B9A430D9,exact,Anser fabalis fabalis
 01572,avibase-EEF6740E,exact,Anser fabalis johanseni
-01573,,none,Obsolete code
+01573,avibase-AF0D818A,broad,Obsolete code; Aves sp. in Clements
 01574,avibase-AD849FCB,exact,Anser serrirostris
 01575,avibase-BDB497A3,exact,Anser fabalis
 01580,avibase-AFA7EE74,exact,Anser brachyrhynchus
@@ -264,7 +264,7 @@ code,avibase_id,match,note
 01840,avibase-BC6C3CCE,exact,Anas crecca
 01841,avibase-115F04DD,exact,Anas crecca crecca
 01842,avibase-DE24B98D,close,Anas carolinensis; Anas crecca carolinensis in Clements
-01843,,none,Anas crecca nimia
+01843,avibase-6272A003,exact,Anas crecca nimia
 01850,avibase-25DA0F41,exact,Anas capensis
 01860,avibase-85625D75,exact,Anas platyrhynchos
 01861,avibase-63C34FC9,exact,Anas platyrhynchos platyrhynchos
@@ -298,7 +298,7 @@ code,avibase_id,match,note
 02064,avibase-E44259F3,exact,Somateria mollissima v-nigrum
 02070,avibase-F3D74914,exact,Somateria spectabilis
 02080,avibase-7D8BF5CC,exact,Somateria fischeri
-02089,,none,Somateria sp.
+02089,avibase-D3CCA078,exact,Somateria sp.
 02090,avibase-BA07D016,exact,Polysticta stelleri
 02100,avibase-80897D19,exact,Camptorhynchus labradorius
 02110,avibase-BCBD2EAE,exact,Histrionicus histrionicus
@@ -319,7 +319,7 @@ code,avibase_id,match,note
 02210,avibase-8DB64266,exact,Mergus serrator
 02220,avibase-561D77FF,exact,Mergus squamatus
 02230,avibase-407E2CA8,exact,Mergus merganser
-02239,,none,Mergus sp.
+02239,avibase-72CE0D84,exact,Mergus sp.; Mergellus/Lophodytes/Mergus sp. in Clements
 02240,avibase-98C6F885,exact,Nomonyx dominicus
 02250,avibase-675EEA7F,exact,Oxyura jamaicensis
 02260,avibase-2E40EF2C,exact,Oxyura leucocephala
@@ -338,7 +338,7 @@ code,avibase_id,match,note
 02381,avibase-DB2E41A1,exact,Milvus migrans migrans
 02382,avibase-EE9C6A5E,close,Milvus aegyptius; Milvus migrans aegyptius/parasitus in Clements
 02390,avibase-451D6FC8,exact,Milvus milvus
-02399,,none,Milvus sp.
+02399,avibase-177D4FBB,exact,Milvus sp.
 02400,avibase-D89A9DC9,exact,Haliastur indus
 02410,avibase-A19B0CF4,exact,Icthyophaga vocifer
 02420,avibase-F3CCFC18,exact,Haliaeetus leucoryphus
@@ -380,7 +380,7 @@ code,avibase_id,match,note
 02720,avibase-1A0ECB6E,exact,Tachyspiza badia
 02730,avibase-8492E4B7,exact,Tachyspiza brevipes
 02740,avibase-EB98812F,exact,Astur cooperii
-02749,,none,Accipiter; Astur; Tachyspiza; Aerospiza sp.
+02749,avibase-6A133F40,close,Accipiter; Astur; Tachyspiza; Aerospiza sp.; Lophospiza/Aerospiza/Tachyspiza/Accipiter/Astur sp. in Clements
 02750,avibase-868CD246,exact,Butastur teesa
 02760,avibase-2E1D79FE,exact,Butastur indicus
 02770,avibase-97FDBB06,exact,Buteogallus anthracinus
@@ -401,7 +401,7 @@ code,avibase_id,match,note
 02890,avibase-92FFE8FF,exact,Buteo hemilasius
 02900,avibase-90B13ACF,exact,Buteo lagopus
 02910,avibase-BA9191BC,exact,Buteo regalis
-02919,,none,Buteo spp.
+02919,avibase-E91E7830,close,Buteo spp.; Buteo sp. in Clements
 02920,avibase-C2565B65,exact,Clanga pomarina
 02930,avibase-BAC4CA22,exact,Clanga clanga
 02940,avibase-259134DB,close,Aquila rapax sensu lato; Aquila nipalensis/rapax in Clements
@@ -416,7 +416,7 @@ code,avibase_id,match,note
 02980,avibase-4B8CC285,exact,Hieraaetus pennatus
 02990,avibase-05F11441,exact,Aquila fasciata
 03000,avibase-9EA9701E,exact,Nisaetus nipalensis
-03009,,none,Bird of prey
+03009,avibase-0C24147B,exact,Bird of prey; Accipitriformes/Falconiformes sp. in Clements
 03010,avibase-1327AC55,exact,Pandion haliaetus
 03020,avibase-CFED276F,exact,Caracara plancus
 03030,avibase-BECA271F,exact,Falco naumanni
@@ -449,7 +449,7 @@ code,avibase_id,match,note
 03260,avibase-B8CA2EEB,exact,Tetrastes bonasia
 03270,avibase-05BEE346,exact,Tetrastes sewerzowi
 03280,avibase-6D2B5CDA,exact,Bonasa umbellus
-03290,,none,Lagopus lagopus sensu lato
+03290,avibase-AE8DDA9C,broad,Lagopus lagopus sensu lato; Lagopus sp. in Clements
 03291,avibase-6CCEAF5D,exact,Lagopus lagopus
 03292,avibase-57065B64,exact,Lagopus scotica
 03300,avibase-79B161B7,exact,Lagopus muta
@@ -493,10 +493,10 @@ code,avibase_id,match,note
 03670,avibase-C013A20E,exact,Perdix perdix
 03680,avibase-0923A272,exact,Perdix dauurica
 03690,avibase-ABB81DC6,exact,Perdix hodgsoniae
-03699,,none,Perdix sp.
+03699,avibase-019D423F,exact,Perdix sp.
 03700,avibase-CAFE345D,exact,Coturnix coturnix
 03701,avibase-4661B797,exact,Coturnix coturnix coturnix
-03702,,none,Coturnix coturnix confisa
+03702,avibase-BD3B3524,exact,Coturnix coturnix confisa
 03703,avibase-89CF2FBE,exact,Coturnix coturnix inopinata
 03704,avibase-48B85E72,exact,Coturnix coturnix africana
 03710,avibase-110CF425,exact,Coturnix japonica
@@ -545,7 +545,7 @@ code,avibase_id,match,note
 04140,avibase-14C2B730,exact,Zapornia fusca
 04150,avibase-3FEE66C7,exact,Zapornia paykullii
 04160,avibase-A108727C,exact,Zapornia bicolor
-04169,,none,Porzana / Zapornis sp.
+04169,avibase-53818C70,exact,Porzana / Zapornis sp.; Porzana/Zapornia sp. in Clements
 04170,avibase-D312C873,exact,Coturnicops exquisitus
 04180,avibase-2B100B36,exact,Coturnicops noveboracensis
 04190,avibase-C5DF08E7,exact,Laterallus jamaicensis
@@ -573,7 +573,7 @@ code,avibase_id,match,note
 04380,avibase-0777AB3C,exact,Grus japonensis
 04390,avibase-B87D744D,exact,Grus americana
 04400,avibase-77845DAD,exact,Leucogeranus leucogeranus
-04409,,none,Grus sp.
+04409,avibase-A55F651D,broad,Grus sp.; Gruidae sp. in Clements
 04410,avibase-64DDD14D,exact,Grus virgo
 04420,avibase-56E3016D,exact,Tetrax tetrax
 04430,avibase-4FDBC0CB,exact,Neotis denhami
@@ -628,7 +628,7 @@ code,avibase_id,match,note
 04810,avibase-02091964,exact,Anarhynchus veredus
 04820,avibase-20BE9DF1,exact,Eudromias morinellus
 04830,avibase-1FFFEF4E,exact,Anarhynchus montanus
-04839,,none,Charadrius sp.
+04839,avibase-6E8EA94E,close,Charadrius sp.; Charadrius/Thinornis/Anarhynchus sp. in Clements
 04840,avibase-16B78F32,exact,Pluvialis dominica/fulva
 04841,avibase-2143A852,exact,Pluvialis dominica
 04842,avibase-07C11CF3,exact,Pluvialis fulva
@@ -667,7 +667,7 @@ code,avibase_id,match,note
 05121,avibase-D95B18A6,exact,Calidris alpina alpina
 05122,avibase-E952EA52,exact,Calidris alpina arctica
 05123,avibase-E3D21BA1,exact,Calidris alpina schinzii
-05128,,none,Calidris alpina schinzii/arctica
+05128,avibase-15369E8E,broad,Calidris alpina schinzii/arctica; Calidris alpina in Clements
 05129,avibase-9BCEC568,exact,Calidris sp.
 05130,avibase-3FC8CA50,exact,Calidris pygmaea
 05140,avibase-0A14882F,exact,Calidris falcinellus
@@ -732,7 +732,7 @@ code,avibase_id,match,note
 05630,avibase-667C6969,exact,Phalaropus tricolor
 05640,avibase-E6F3BA54,exact,Phalaropus lobatus
 05650,avibase-18A19380,exact,Phalaropus fulicarius
-05659,,none,Charadriiformes
+05659,avibase-7FC8B7ED,exact,Charadriiformes; Charadriiformes sp. (shorebird sp.) in Clements
 05660,avibase-7CB8F5B7,exact,Stercorarius pomarinus
 05670,avibase-39086887,exact,Stercorarius parasiticus
 05680,avibase-1D446440,exact,Stercorarius longicaudus
@@ -742,9 +742,9 @@ code,avibase_id,match,note
 05693,avibase-4D5D2BC3,exact,Stercorarius antarcticus
 05694,avibase-A73FA387,exact,Stercorarius antarcticus hamiltoni
 05695,avibase-0C8FB545,exact,Stercorarius antarcticus antarcticus
-05699,,none,Stercorarius maccormicki/S. antarcticus
+05699,avibase-B81EFB36,broad,Stercorarius maccormicki/S. antarcticus; Stercorarius sp. (skua sp.) in Clements
 05700,avibase-7D1A9D5C,exact,Stercorarius maccormicki
-05709,,none,Stercorariidae sp.
+05709,avibase-070E73F9,exact,Stercorariidae sp.; Stercorarius sp. in Clements
 05710,avibase-67D43542,exact,Ichthyaetus hemprichii
 05720,avibase-A7F240E3,exact,Ichthyaetus leucophthalmus
 05730,avibase-EF930CDC,exact,Ichthyaetus ichthyaetus
@@ -772,7 +772,7 @@ code,avibase_id,match,note
 05912,avibase-DC679FC7,exact,Larus fuscus graellsii
 05913,avibase-0CFFDCF7,exact,Larus fuscus intermedius
 05914,avibase-AB79F65F,exact,Larus fuscus barabensis
-05920,,none,Larus argentatus sensu lato
+05920,avibase-0B1D7616,close,"Larus argentatus sensu lato; Larus [argentatus, cachinnans, michahellis, heuglini, vegae, mongolicus] in Avibase"
 05921,avibase-51E94F21,exact,Larus argentatus argentatus
 05922,avibase-4592C07E,exact,Larus fuscus heuglini
 05923,avibase-4592C07E,close,Obsolete code; replaced by 05922 Larus fuscus heuglini; Larus fuscus heuglini in Clements
@@ -843,12 +843,12 @@ code,avibase_id,match,note
 06380,avibase-B5AA5952,exact,Cepphus grylle
 06390,avibase-2F5DF476,exact,Cepphus columba
 06400,avibase-90680520,exact,Cepphus carbo
-06409,,none,Cepphus sp.
-06410,,none,Brachyramphus marmoratus sensu lato
+06409,avibase-83B17600,broad,Cepphus sp.; Alcidae sp. in Clements
+06410,avibase-F5262144,broad,Brachyramphus marmoratus sensu lato; Brachyramphus/Synthliboramphus sp. in Clements
 06411,avibase-31557374,exact,Brachyramphus marmoratus
 06412,avibase-0518820F,exact,Brachyramphus perdix
 06420,avibase-7AD855E2,exact,Brachyramphus brevirostris
-06429,,none,Brachyramphus sp.
+06429,avibase-F5262144,broad,Brachyramphus sp.; Brachyramphus/Synthliboramphus sp. in Clements
 06430,avibase-2A8D086D,exact,Synthliboramphus hypoleucus
 06440,avibase-E04DDBBB,exact,Synthliboramphus craveri
 06450,avibase-ACA4FEFE,exact,Synthliboramphus antiquus
@@ -897,7 +897,7 @@ code,avibase_id,match,note
 06800,avibase-D15BB73D,exact,Patagioenas squamosa
 06810,avibase-31ACA998,exact,Patagioenas fasciata
 06820,avibase-F8174D40,exact,Patagioenas flavirostris
-06829,,none,Columbiformes sp.
+06829,avibase-D3FDB845,close,Columbiformes sp.; Columbidae sp. in Clements
 06830,avibase-273A4A2F,exact,Streptopelia roseogrisea
 06831,avibase-2F2A913A,close,Streptopelia roseogrisea var. risoria; Streptopelia roseogrisea (Domestic type) in Clements
 06840,avibase-0C1EFC9B,exact,Streptopelia decaocto
@@ -996,7 +996,7 @@ code,avibase_id,match,note
 07690,avibase-83E21A84,exact,Asio capensis
 07700,avibase-8AB4EAF6,exact,Aegolius funereus
 07710,avibase-26BA25EF,exact,Aegolius acadicus
-07719,,none,Strigidae
+07719,avibase-4850C24A,broad,Strigidae; Strigiformes sp. in Clements
 07720,avibase-7C3959D6,exact,Caprimulgus inornatus
 07730,avibase-626D56E4,exact,Caprimulgus nubicus
 07740,avibase-77533CAC,exact,Caprimulgus europaeus plumipes
@@ -1065,8 +1065,8 @@ code,avibase_id,match,note
 08350,avibase-5EFB075F,exact,Megaceryle torquata
 08360,avibase-BE8DC16C,exact,Megaceryle lugubris
 08370,avibase-03C4A0C9,exact,Merops albicollis
-08380,,none,Merops orientalis sensu lato
-08390,,none,Merops superciliosus sensu lato
+08380,avibase-0562A30F,exact,"Merops orientalis sensu lato; Merops [orientalis, viridissimus or cyanophrys] in Avibase"
+08390,avibase-D646439D,exact,Merops superciliosus sensu lato; Merops [superciliosus or persicus] in Avibase
 08391,avibase-AC89B8FF,exact,Merops superciliosus
 08392,avibase-7572DE03,exact,Merops persicus chrysocercus
 08393,avibase-872F31D7,exact,Merops persicus persicus
@@ -1212,8 +1212,8 @@ code,avibase_id,match,note
 09600,avibase-9ADB6BA5,exact,Ramphocoris clotbey
 09610,avibase-BDC24A8A,exact,Melanocorypha calandra
 09620,avibase-36780791,exact,Melanocorypha bimaculata
-09621,,none,Melanocorypha bimaculata bimaculata
-09622,,none,Melanocorypha bimaculata refescens
+09621,avibase-D9103D6C,exact,Melanocorypha bimaculata bimaculata
+09622,avibase-36780791,broad,Melanocorypha bimaculata refescens; Melanocorypha bimaculata in Clements
 09630,avibase-9AC67428,exact,Melanocorypha maxima
 09640,avibase-0D93B732,exact,Melanocorypha mongolica
 09650,avibase-400B3679,exact,Alauda leucoptera
@@ -1250,7 +1250,7 @@ code,avibase_id,match,note
 09870,avibase-ECA64B18,exact,Progne chalybea
 09880,avibase-EF170D7E,exact,Progne dominicensis
 09890,avibase-ACB9D1C6,exact,Progne subis
-09900,,none,Ptyonopogne fuligula sensu lato
+09900,avibase-47DA0258,close,"Ptyonopogne fuligula sensu lato; Ptyonoprogne [fuligula, rufigula or obsoleta] in Avibase"
 09901,avibase-A97BDA84,exact,Ptyonoprogne obsoleta
 09910,avibase-6F2AF9D0,exact,Ptyonoprogne rupestris
 09920,avibase-58C502EA,exact,Hirundo rustica
@@ -1281,7 +1281,7 @@ code,avibase_id,match,note
 10110,avibase-14873249,exact,Anthus pratensis
 10120,avibase-319D044A,exact,Anthus cervinus
 10130,avibase-6137BE25,exact,Anthus roseatus
-10140,,none,Anthus petrosus/spinoletta
+10140,avibase-944F0B61,exact,Anthus petrosus/spinoletta; Anthus spinoletta/petrosus in Clements
 10141,avibase-0A3FA185,exact,Anthus spinoletta
 10142,avibase-13396C1B,exact,Anthus petrosus petrosus
 10143,avibase-7A9692A4,exact,Anthus petrosus littoralis
@@ -1305,7 +1305,7 @@ code,avibase_id,match,note
 10182,avibase-F1E6C2D1,exact,Motacilla citreola calcarata
 10190,avibase-AE073221,exact,Motacilla cinerea
 10191,avibase-3E70A75A,exact,Motacilla cinerea cinerea
-10192,,none,Motacilla cinerea canariensis
+10192,avibase-11C01435,exact,Motacilla cinerea canariensis
 10193,avibase-F9FC2E09,exact,Motacilla cinerea patriciae
 10200,avibase-400E032C,exact,Motacilla alba
 10201,avibase-7658B7D5,exact,Motacilla alba alba
@@ -1355,7 +1355,7 @@ code,avibase_id,match,note
 10550,avibase-891F222F,exact,Campylorhynchus brunneicapillus
 10560,avibase-76DF73A9,exact,Salpinctes obsoletus
 10570,avibase-EAD14427,exact,Catherpes mexicanus
-10580,,none,Cistothorus platensis sensu lato
+10580,avibase-ACCC4E9B,exact,Cistothorus platensis sensu lato; Cistothorus [platensis or stellaris] in Avibase
 10581,avibase-CB4C1514,exact,Cistothorus platensis
 10582,avibase-43D33E03,exact,Cistothorus stellaris
 10590,avibase-5D56DAAA,exact,Cistothorus palustris
@@ -1364,7 +1364,7 @@ code,avibase_id,match,note
 10620,avibase-18253ACC,exact,Pheugopedius maculipectus
 10630,avibase-CB5469E1,exact,Thryothorus ludovicianus
 10640,avibase-7F9FC6F3,exact,Thryophilus sinaloa
-10650,,none,Troglodytes aedon sensu lato
+10650,avibase-46A74E57,close,"Troglodytes aedon sensu lato; Troglodytes [aedon, brunneicollis, martinicensis, musculus, beani or cobbi] in Avibase"
 10651,avibase-A4F5C5C8,exact,Troglodytes aedon
 10660,avibase-AF700208,close,Troglodytes troglodytes; Nannus troglodytes in Clements
 10670,avibase-7EFF698D,exact,Mimus polyglottos
@@ -1428,7 +1428,7 @@ code,avibase_id,match,note
 11100,avibase-AD2D6B14,exact,Calliope pectardens
 11110,avibase-43B60493,exact,Larvivora brunnea
 11120,avibase-A8AA7E19,exact,Larvivora cyane
-11129,,none,Luscinia sp.
+11129,avibase-4AB7C14F,exact,Luscinia sp.
 11130,avibase-E54B8DEE,exact,Tarsiger cyanurus
 11140,avibase-CF1D988A,exact,Tarsiger chrysaeus
 11150,avibase-148357B5,exact,Tarsiger indicus
@@ -1462,7 +1462,7 @@ code,avibase_id,match,note
 11360,avibase-BB5C7A45,exact,Saxicola macrorhynchus
 11370,avibase-A0EDAEA2,exact,Saxicola rubetra
 11380,avibase-FEA56E91,exact,Saxicola dacotiae
-11390,,none,Saxicola torquatus sensu lato
+11390,avibase-F5463F0D,exact,"Saxicola torquatus sensu lato; Saxicola [rubicola, torquatus, sibilla, albofasciatus, maurus or stejnegeri] in Avibase"
 11391,avibase-CF2E9674,exact,Saxicola torquatus
 11392,avibase-80216E85,exact,Saxicola stejnegeri
 11393,avibase-EEC05B04,exact,Saxicola rubicola rubicola
@@ -1545,7 +1545,7 @@ code,avibase_id,match,note
 11960,avibase-A4FBB3D5,close,Turdus naumanni sensu lato; Turdus eunomus/naumanni in Clements
 11961,avibase-22761AD4,exact,Turdus naumanni
 11962,avibase-E3B69278,exact,Turdus eunomus
-11970,,none,Turdus ruficollis sensu lato
+11970,avibase-F678134C,exact,Turdus ruficollis sensu lato; Turdus atrogularis/ruficollis in Clements
 11971,avibase-77B6BACB,exact,Turdus ruficollis
 11972,avibase-AECDBFFA,exact,Turdus atrogularis
 11980,avibase-D120D5A0,exact,Turdus pilaris
@@ -1595,7 +1595,7 @@ code,avibase_id,match,note
 12370,avibase-2B020CA0,exact,Locustella fluviatilis
 12380,avibase-2D46BB98,exact,Locustella luscinioides
 12390,avibase-2F6F30EF,exact,Helopsaltes fasciolatus
-12399,,none,Locustella/Helopsaltes sp.
+12399,avibase-4E0F87B8,exact,Locustella/Helopsaltes sp.; Helopsaltes/Locustella sp. in Clements
 12400,avibase-0150666B,exact,Helopsaltes pryeri
 12410,avibase-E1559C49,exact,Acrocephalus melanopogon
 12411,avibase-15F63D0F,exact,Acrocephalus melanopogon melanopogon
@@ -1630,8 +1630,8 @@ code,avibase_id,match,note
 12580,avibase-791DED18,exact,Hippolais olivetorum
 12590,avibase-869C978C,exact,Hippolais icterina
 12600,avibase-DCDD1BCA,exact,Hippolais polyglotta
-12609,,none,Hippolais/Iduna sp.
-12610,,none,Curruca sarda sensu lato
+12609,avibase-8A809633,broad,Hippolais/Iduna sp.; Iduna/Hippolais/Acrocephalus sp. in Clements
+12610,avibase-58CA338C,exact,Curruca sarda sensu lato; Curruca [sarda or balearica] in Avibase
 12611,avibase-6E1206E4,exact,Curruca sarda
 12612,avibase-586FA317,exact,Curruca balearica
 12620,avibase-85629EF4,exact,Curruca undata
@@ -1652,7 +1652,7 @@ code,avibase_id,match,note
 12681,avibase-94E23F51,close,Obsolete code; replaced by 12680 Curruca melanothorax; Curruca melanothorax in Clements
 12682,avibase-94E23F51,close,Obsolete code; replaced by 12680 Curruca melanothorax; Curruca melanothorax in Clements
 12690,avibase-A1B09A86,exact,Curruca ruppeli
-12700,,none,Curruca nana sensu lato
+12700,avibase-DE4E75A5,exact,Curruca nana sensu lato; Curruca [nana or deserti] in Avibase
 12701,avibase-D5AEADF4,exact,Curruca deserti
 12702,avibase-58F3D3E5,exact,Curruca nana
 12710,avibase-51DD2ADA,exact,Curruca leucomelaena
@@ -1697,7 +1697,7 @@ code,avibase_id,match,note
 12960,avibase-56F0521E,exact,Phylloscopus pulcher
 12970,avibase-E3DFBF9B,exact,Phylloscopus maculipennis
 12980,avibase-943E36CA,exact,Phylloscopus proregulus
-12981,,none,Phylloscopus proregulus proregulus
+12981,avibase-943E36CA,close,Phylloscopus proregulus proregulus; Phylloscopus proregulus in Clements
 12990,avibase-3827F740,exact,Phylloscopus subviridis
 13000,avibase-F9E4AFD0,close,Phylloscopus inornatus sensu lato; Phylloscopus inornatus/humei in Clements
 13001,avibase-0C120038,exact,Phylloscopus inornatus
@@ -1739,7 +1739,7 @@ code,avibase_id,match,note
 13153,avibase-E21AEC5E,exact,Regulus ignicapilla balearicus
 13154,avibase-C92557B8,exact,Regulus madeirensis
 13160,avibase-154BCCAE,exact,Regulus satrapa
-13169,,none,Regulus sp.
+13169,avibase-C5AF54C8,exact,Regulus sp.
 13170,avibase-FCAE5D9C,exact,Leptopoecile sophiae
 13180,avibase-42100244,exact,Leptopoecile elegans
 13190,avibase-C05CE29C,exact,Polioptila melanura
@@ -1765,14 +1765,14 @@ code,avibase_id,match,note
 13354,avibase-B142856F,exact,Muscicapa striata
 13355,avibase-CBFA2D2B,exact,Muscicapa tyrrhenica
 13360,avibase-7387E828,exact,Muscicapa gambagae
-13369,,none,Muscicapidae
+13369,avibase-FB517953,exact,Muscicapidae; Muscicapidae sp. in Clements
 13370,avibase-94AF14FA,exact,Ficedula sapphira
 13380,avibase-8A18D787,exact,Ficedula tricolor
 13390,avibase-808001B1,exact,Ficedula superciliaris
 13400,avibase-EF8548B9,exact,Ficedula erithacus
 13410,avibase-0EEEF8C2,exact,Ficedula hyperythra
 13420,avibase-57D97C57,exact,Ficedula strophiata
-13430,,none,Ficedula parva sensu lato
+13430,avibase-612EA610,exact,Ficedula parva sensu lato; Ficedula albicilla/parva in Clements
 13431,avibase-6A3CA06B,exact,Ficedula parva
 13432,avibase-99985173,exact,Ficedula albicilla
 13440,avibase-0557B8E5,exact,Ficedula mugimaki
@@ -1780,7 +1780,7 @@ code,avibase_id,match,note
 13460,avibase-DEA1FD2E,exact,Ficedula narcissina
 13470,avibase-BE56C141,exact,Ficedula semitorquata
 13480,avibase-0B2F8058,exact,Ficedula albicollis
-13481,,none,obsolete code
+13481,avibase-0B2F8058,close,obsolete code; Ficedula albicollis in Clements
 13482,avibase-BE56C141,close,Obsolete code; replaced by 13470 Ficedula semitorquata; Ficedula semitorquata in Clements
 13490,avibase-6E352E18,exact,Ficedula hypoleuca
 13491,avibase-AC0BA9AF,exact,Ficedula hypoleuca hypoleuca
@@ -1918,7 +1918,7 @@ code,avibase_id,match,note
 14620,avibase-9BE53D34,exact,Cyanistes caeruleus
 14621,avibase-834E30D9,exact,Cyanistes caeruleus caeruleus
 14622,avibase-FCF6B5DA,exact,Cyanistes teneriffae ultramarinus
-14623,,none,obsolete code
+14623,avibase-E0A7E448,close,obsolete code; Cyanistes caeruleus x cyanus in Clements
 14624,avibase-1C82A352,exact,Cyanistes teneriffae palmensis
 14625,avibase-BE2B80F4,exact,Cyanistes teneriffae
 14626,avibase-8AF938FB,exact,Cyanistes teneriffae ombriosus
@@ -1992,10 +1992,10 @@ code,avibase_id,match,note
 15110,avibase-73643138,exact,Lanius tigrinus
 15120,avibase-A4C59A23,exact,Lanius bucephalus
 15130,avibase-E4968582,exact,Lanius cristatus
-15140,,none,Lanius isabellinus sensu lato
+15140,avibase-959151D9,exact,Lanius isabellinus sensu lato; Lanius phoenicuroides/isabellinus in Clements
 15141,avibase-97166F72,exact,Lanius isabellinus
 15150,avibase-F2CEFD1A,exact,Lanius collurio
-15151,,none,obsolete
+15151,avibase-F2CEFD1A,close,obsolete; Lanius collurio in Clements
 15152,avibase-EE7915A2,exact,Lanius phoenicuroides
 15153,avibase-97166F72,close,Obsolete code; replaced by 15141 Lanius isabellinus; Lanius isabellinus in Clements
 15160,avibase-FED81571,exact,Lanius vittatus
@@ -2017,7 +2017,7 @@ code,avibase_id,match,note
 15232,avibase-5E9F5905,exact,Lanius senator badius
 15233,avibase-6EC04B48,exact,Lanius senator niloticus
 15240,avibase-E90CC64A,exact,Lanius nubicus
-15249,,none,Lanius sp.
+15249,avibase-6938F4A4,exact,Lanius sp.
 15250,avibase-D90F9B0B,exact,Dicrurus macrocercus
 15260,avibase-5FD53BB1,exact,Dicrurus leucophaeus
 15270,avibase-00E2192F,exact,Dicrurus hottentottus
@@ -2160,17 +2160,17 @@ code,avibase_id,match,note
 16365,avibase-8CC803F0,exact,Fringilla canariensis canariensis
 16366,avibase-D77B121C,exact,Fringilla moreletti
 16367,avibase-9C8662BB,exact,Fringilla spodiogenys
-16370,,none,Fringilla teydea sensu lato
+16370,avibase-C757AC22,exact,Fringilla teydea sensu lato; Fringilla [teydea or polatzeki] in Avibase
 16371,avibase-A338CC4F,exact,Fringilla teydea
 16372,avibase-EE6907BB,exact,Fringilla polatzeki
 16380,avibase-E16B2C03,exact,Fringilla montifringilla
-16389,,none,Fringilla sp.
+16389,avibase-D40D34FD,exact,Fringilla sp.
 16390,avibase-FB1C44D5,exact,Serinus pusillus
 16400,avibase-C3227709,exact,Serinus serinus
 16410,avibase-95594E16,exact,Serinus syriacus
 16420,avibase-191B68BC,exact,Serinus canaria
 16430,avibase-B9024775,exact,Spinus thibetanus
-16440,,none,Carduelis citrinella sensu lato
+16440,avibase-AF2174DF,exact,Carduelis citrinella sensu lato; Carduelis [citrinella or corsicana] in Avibase
 16441,avibase-039E0011,exact,Carduelis citrinella
 16442,avibase-E2BF60CF,exact,Carduelis corsicana
 16450,avibase-C121E620,exact,Crithagra rothschildi
@@ -2197,16 +2197,16 @@ code,avibase_id,match,note
 16604,avibase-1A4511EB,exact,Linaria cannabina mediterranea
 16610,avibase-FFC77162,exact,Linaria yemenensis
 16620,avibase-6CD4E38E,exact,Linaria flavirostris
-16630,,none,Acanthis flammea flammea sensu lato
+16630,avibase-3D1C0668,exact,Acanthis flammea flammea sensu lato; Acanthis flammea flammea/rostrata/cabaret in Clements
 16631,avibase-71C8DB80,exact,Acanthis flammea flammea
 16632,avibase-8D2F2621,exact,Acanthis flammea rostrata
-16633,,none,Acanthis flammea flammea sensu lato
+16633,avibase-A2BB98A9,exact,Acanthis flammea flammea sensu lato; Acanthis flammea flammea/rostrata in Clements
 16634,avibase-D41F1614,exact,Acanthis flammea cabaret
 16635,avibase-B6C8DDB2,exact,Acanthis flammea
-16640,,none,Acanthis flammea hornemanni sensu lato
+16640,avibase-D23A3F75,exact,Acanthis flammea hornemanni sensu lato; Acanthis flammea hornemanni/exilipes in Clements
 16641,avibase-BA358215,exact,Acanthis flammea hornemanni
 16642,avibase-43AFE986,exact,Acanthis flammea exilipes
-16649,,none,Carduelis/Chloris/Acanthis/Linaria/Spinus sp.
+16649,avibase-B20C6C46,broad,Carduelis/Chloris/Acanthis/Linaria/Spinus sp.; Fringillidae sp. in Clements
 16650,avibase-80C297E6,exact,Loxia leucoptera
 16660,avibase-135564AA,exact,Loxia curvirostra
 16670,avibase-74FCC44D,exact,Loxia scotica
@@ -2346,7 +2346,7 @@ code,avibase_id,match,note
 17920,avibase-35A15369,exact,Chlorophonia elegantissima
 17930,avibase-C143A152,exact,Diglossa baritula
 17940,avibase-FB47A4AE,exact,Atlapetes pileatus
-17950,,none,Arremon torquatus sensu lato
+17950,avibase-BB8EBF88,exact,Arremon torquatus sensu lato; Arremon sp. (torquatus complex) in Clements
 17960,avibase-EF18C1EC,exact,Arremonops rufivirgatus
 17970,avibase-45D829B3,exact,Pipilo chlorurus
 17980,avibase-6090278A,exact,Pipilo erythrophthalmus
@@ -2385,7 +2385,7 @@ code,avibase_id,match,note
 18310,avibase-0F81304F,exact,Ammospiza maritima
 18320,avibase-BCDBE331,exact,Xenospiza baileyi
 18330,avibase-CDA2F827,exact,Centronyx henslowii
-18340,,none,Passerella iliaca sensu lato
+18340,avibase-3A7B1F59,exact,Passerella iliaca sensu lato; Passerella iliaca in Clements
 18341,avibase-3A7B1F59,close,Passerella iliaca; narrower than the Clements taxon
 18350,avibase-A5F09E05,exact,Melospiza melodia
 18360,avibase-AF49F890,exact,Melospiza lincolnii
@@ -2417,9 +2417,9 @@ code,avibase_id,match,note
 18600,avibase-4836E64E,exact,Emberiza cia
 18610,avibase-2D55EC45,exact,Emberiza cioides
 18620,avibase-487A512B,exact,Emberiza jankowskii
-18630,,none,Emberiza striolata sensu lato
+18630,avibase-F70A6892,exact,Emberiza striolata sensu lato; Emberiza [striolata or sahari] in Avibase
 18631,avibase-CDF4A106,close,Emberiza striolata; Fringillaria striolata in Clements
-18640,,none,Emberiza tahapisi sensu lato
+18640,avibase-49691092,exact,Emberiza tahapisi sensu lato; Emberiza [tahapisi or goslingi] in Avibase
 18641,avibase-0C571D99,close,Emberiza tahapisi; Fringillaria tahapisi in Clements
 18642,avibase-17E7F90B,close,Emberiza goslingi; Fringillaria goslingi in Clements
 18650,avibase-7C5AC300,exact,Emberiza cineracea
@@ -2442,7 +2442,7 @@ code,avibase_id,match,note
 18790,avibase-D8A797E4,close,Emberiza yessoensis; Schoeniclus yessoensis in Clements
 18800,avibase-DBF8D184,close,Emberiza bruniceps; Melophus bruniceps in Clements
 18810,avibase-E2D2CB88,close,Emberiza melanocephala; Melophus melanocephalus in Clements
-18819,,none,Emberiza sp.
+18819,avibase-869B5DF7,exact,Emberiza sp.
 18820,avibase-9A87EBB0,exact,Emberiza calandra
 18830,avibase-2A4F0DB3,close,Emberiza lathami; Melophus lathami in Clements
 18840,avibase-592E58CE,exact,Spiza americana
@@ -2476,7 +2476,7 @@ code,avibase_id,match,note
 19120,avibase-9EE6D524,exact,Icterus parisorum
 19130,avibase-13B1B968,exact,Icterus graduacauda
 19140,avibase-87CD97E1,exact,Icterus wagleri
-19150,,none,Icterus dominicensis sensu lato
+19150,avibase-6F121A11,exact,"Icterus dominicensis sensu lato; Icterus [dominicensis, portoricensis, melanopsis or northropi] in Avibase"
 19160,avibase-526A3692,exact,Icterus cucullatus
 19170,avibase-000482C9,exact,Icterus spurius
 19180,avibase-5110842F,exact,Icterus galbula
@@ -2547,7 +2547,7 @@ code,avibase_id,match,note
 20600,avibase-E6536E4E,exact,Larus dominicanus
 20700,avibase-E9C409B5,exact,Sterna vittata
 20800,avibase-46B54DB1,exact,Cygnus atratus
-20900,,none,Acrocephalus scirpaceus baeticatus sensu lato
+20900,avibase-34E27C2A,close,Acrocephalus scirpaceus baeticatus sensu lato; Acrocephalus scirpaceus [baeticatus Group] in Clements
 21000,avibase-79A45DAF,exact,Andropadus importunus
 21100,avibase-66B40819,exact,Batis senegalensis
 21200,avibase-DC456636,exact,Camaroptera brachyura
@@ -2588,9 +2588,9 @@ code,avibase_id,match,note
 24700,avibase-8D562259,close,Platysteira castanea; Dyaphorophyia castanea in Clements
 24800,avibase-0EDEEB49,close,Obsolete code; replaced by 23000 Terpsiphone rufiventer; Terpsiphone rufiventer in Clements
 24900,avibase-640FA04F,exact,Illadopsis rufescens
-24995,,none,Species not accepted
-24997,,none,Cage & exotic birds
-24998,,none,Other hybrids or intermediate
+24995,avibase-AF0D818A,broad,Species not accepted; Aves sp. in Clements
+24997,avibase-AF0D818A,broad,Cage & exotic birds; Aves sp. in Clements
+24998,avibase-AF0D818A,broad,Other hybrids or intermediate; Aves sp. in Clements
 25000,avibase-ABED41C8,exact,Illadopsis fulvescens iboensis
 25100,avibase-1611F295,exact,Hedydipna collaris
 25200,avibase-EE79A5EF,exact,Cyanomitra olivacea
@@ -2623,7 +2623,7 @@ code,avibase_id,match,note
 26550,avibase-B3031527,exact,Pogonornis dubius
 26560,avibase-E1325FAB,exact,Larus mongolicus
 26570,avibase-DE24B98D,close,Obsolete code; replaced by 01842 Anas carolinensis; Anas crecca carolinensis in Clements
-26580,,none,Curruca curruca minula sensu lato
+26580,avibase-26486657,exact,Curruca curruca minula sensu lato; Curruca curruca minula/margelanica in Clements
 26590,avibase-EC7C1618,exact,Nettapus auritus
 26600,avibase-0CA903BB,exact,Coturnix delegorguei
 26610,avibase-1021FA92,exact,Psittacula eupatria
@@ -2681,7 +2681,7 @@ code,avibase_id,match,note
 27040,avibase-833CB552,exact,Furnarius rufus
 27050,avibase-2EE639E9,exact,Galbula ruficauda
 27051,avibase-C3A2A981,exact,Galbula ruficauda ruficauda
-27060,,none,Geothlypis aequinoctialis sensu lato
+27060,avibase-235DAAFD,exact,"Geothlypis aequinoctialis sensu lato; Geothlypis [aequinoctialis, auricularis, velata or chiriquensis] in Avibase"
 27061,avibase-0B42CDFF,exact,Geothlypis aequinoctialis
 27070,avibase-ABF9C0A0,exact,Hemitriccus flammulatus
 27080,avibase-04CCE338,exact,Hemitriccus zosterops
@@ -2697,7 +2697,7 @@ code,avibase_id,match,note
 27180,avibase-684B9362,exact,Leptotila rufaxilla
 27190,avibase-B2A7EC84,exact,Buteogallus schistaceus
 27200,avibase-F0CD0BD7,exact,Mimus saturninus
-27210,,none,Momotus momota sensu lato
+27210,avibase-D639DF0C,close,"Momotus momota sensu lato; Momotus [momota, coeruliceps or subrufescens] in Avibase"
 27211,avibase-7CE7EB2F,exact,Momotus momota
 27212,avibase-BB7A884C,exact,Momotus coeruliceps
 27220,avibase-BB158D41,exact,Monasa nigrifrons
@@ -2760,8 +2760,8 @@ code,avibase_id,match,note
 27720,avibase-224E1093,exact,Fregetta grallaria
 27730,avibase-ACE8EADE,exact,Fregetta tropica
 27740,avibase-ED1DDABB,exact,Pachyptila turtur
-27741,,none,Pachyptila turtur turtur
-27742,,none,Pachyptila turtur subantarctica
+27741,avibase-ED1DDABB,broad,Pachyptila turtur turtur; Pachyptila turtur in Clements
+27742,avibase-ED1DDABB,broad,Pachyptila turtur subantarctica; Pachyptila turtur in Clements
 27750,avibase-827A77C7,exact,Aptenodytes patagonicus
 27760,avibase-58848B71,exact,Aptenodytes forsteri
 27770,avibase-B940CCD5,exact,Anas georgica
@@ -2773,7 +2773,7 @@ code,avibase_id,match,note
 27810,avibase-DB67DB1F,exact,Procellaria parkinsoni
 27820,avibase-9057992B,exact,Procellaria westlandica
 27830,avibase-0A22AE9B,exact,Otus insularis
-27900,,none,Neochen jubata
+27900,avibase-FA5A25B2,close,Neochen jubata; Oressochen jubatus in Clements
 27910,avibase-97015904,exact,Copsychus albospecularis
 27920,avibase-D112C938,exact,Copsychus saularis
 27930,avibase-4B41D53C,exact,Copsychus sechellarum
@@ -2917,7 +2917,7 @@ code,avibase_id,match,note
 31250,avibase-6B64558B,exact,Cisticola cantans
 31260,avibase-4849AA43,exact,Cisticola chubbi
 31270,avibase-6078DEED,exact,Cisticola guinea
-31280,,none,Cisticola aberrans emini sensu lato
+31280,avibase-1C615B6F,close,Cisticola aberrans emini sensu lato; Cisticola aberrans [emini Group] in Clements
 31281,avibase-AB6AE581,exact,Cisticola aberrans
 31290,avibase-47053A35,exact,Cisticola erythrops
 31300,avibase-53E61277,exact,Cisticola eximius
@@ -3030,7 +3030,7 @@ code,avibase_id,match,note
 32380,avibase-5ACC908D,exact,Cecropis abyssinica
 32390,avibase-42E93B64,exact,Hirundo aethiopica
 32400,avibase-0D8DB4AE,close,Obsolete code; replaced by 09952 Cecropis melanocrissus domicella; Cecropis melanocrissus domicella in Clements
-32410,,none,Obsolete code
+32410,avibase-47DA0258,close,Obsolete code; replaced by 09900 Ptyonopogne fuligula sensu lato
 32420,avibase-29D93FC2,exact,Hirundo leucosoma
 32430,avibase-0116C834,exact,Hirundo nigrita
 32440,avibase-AC11EBBB,exact,Petrochelidon preussi
@@ -3267,7 +3267,7 @@ code,avibase_id,match,note
 34730,avibase-F5145338,exact,Rhinoptilus chalcopterus
 34740,avibase-1AED683B,exact,Neophedina cincta
 34750,avibase-DCBCCEB8,exact,Sagittarius serpentarius
-34760,,none,Salpornis spilonota sensu lato
+34760,avibase-133CB240,exact,Salpornis spilonota sensu lato; Salpornis [spilonota or salvadori] in Avibase
 34761,avibase-0B9E1A38,exact,Salpornis spilonota
 34762,avibase-A51A5F84,exact,Salpornis salvadori
 34770,avibase-3948131B,exact,Sarkidiornis melanotos
@@ -3309,7 +3309,7 @@ code,avibase_id,match,note
 35130,avibase-F3DCCA8F,close,Obsolete code; replaced by 33060 Chlorophoneus sulfureopectus; Chlorophoneus sulfureopectus in Clements
 35140,avibase-B05E0721,exact,Terpsiphone rufocinerea
 35150,avibase-2EEDACD5,exact,Thalassornis leuconotus
-35160,,none,Thamnolaea cinnamomeiventris cinnamomiventris sensu lato
+35160,avibase-32FD2AD9,close,Thamnolaea cinnamomeiventris cinnamomiventris sensu lato; Thamnolaea cinnamomeiventris [cinnamomeiventris Group] in Clements
 35161,avibase-F8B6EC31,exact,Thamnolaea cinnamomeiventris
 35170,avibase-CFA904C5,exact,Thamnolaea cinnamomeiventris coronata
 35180,avibase-EBE56736,exact,Thescelocichla leucopleura
@@ -3466,10 +3466,10 @@ code,avibase_id,match,note
 90040,avibase-CC74454B,exact,Branta canadensis x Branta leucopsis
 90041,avibase-CC74454B,broad,Branta canadensis x Branta leucopsis; Branta leucopsis x canadensis in Clements; B.c male x B. l female
 90042,avibase-CC74454B,broad,Branta canadensis x Branta leucopsis; Branta leucopsis x canadensis in Clements; B.c female x B.l male
-90050,,none,Anas platyrhynchos x Anas platyrhynchos var. domestica
-90051,,none,Anas platyrhynchos x Anas platyrhynchos var. domestica
-90052,,none,Anas platyrhynchos x Anas platyrhynchos var. domestica
-90060,,none,Falco peregrinus hybrid
+90050,avibase-85625D75,broad,Anas platyrhynchos x Anas platyrhynchos var. domestica; Anas platyrhynchos in Clements
+90051,avibase-85625D75,broad,Anas platyrhynchos x Anas platyrhynchos var. domestica; Anas platyrhynchos in Clements
+90052,avibase-85625D75,broad,Anas platyrhynchos x Anas platyrhynchos var. domestica; Anas platyrhynchos in Clements
+90060,avibase-A28F0D10,broad,Falco peregrinus hybrid; Falco sp. in Clements
 90070,avibase-C7C99831,exact,Lyrurus tetrix x Tetrao urogallus
 90071,avibase-C7C99831,broad,Lyrurus tetrix x Tetrao urogallus; Tetrao urogallus x Lyrurus tetrix in Clements; T.t male x T.u female
 90072,avibase-C7C99831,broad,Lyrurus tetrix x Tetrao urogallus; Tetrao urogallus x Lyrurus tetrix in Clements; T.t female x T.u male
@@ -3485,21 +3485,21 @@ code,avibase_id,match,note
 90110,avibase-5B54EF99,exact,Phoenicurus ochruros x Phoenicurus phoenicurus
 90111,avibase-5B54EF99,broad,Phoenicurus ochruros x Phoenicurus phoenicurus; Phoenicurus phoenicurus x ochruros in Clements; P.o male x P.p female
 90112,avibase-5B54EF99,broad,Phoenicurus ochruros x Phoenicurus phoenicurus; Phoenicurus phoenicurus x ochruros in Clements; P.o female x P.p male
-90120,,none,Acrocephalus scirpaceus x Acrocephalus arundinaceus
-90121,,none,Acrocephalus scirpaceus x Acrocephalus arundinaceus
-90122,,none,Acrocephalus scirpaceus x Acrocephalus arundinaceus
-90130,,none,Ficedula sp. Hybrid
+90120,avibase-52440FBD,broad,Acrocephalus scirpaceus x Acrocephalus arundinaceus; Acrocephalus sp. in Clements
+90121,avibase-52440FBD,broad,Acrocephalus scirpaceus x Acrocephalus arundinaceus; Acrocephalus sp. in Clements
+90122,avibase-52440FBD,broad,Acrocephalus scirpaceus x Acrocephalus arundinaceus; Acrocephalus sp. in Clements
+90130,avibase-CF292C9B,broad,Ficedula sp. Hybrid; Ficedula sp. in Clements
 90140,avibase-ED5F2982,exact,Ficedula albicollis x Ficedula hypoleuca
 90141,avibase-ED5F2982,broad,Ficedula albicollis x Ficedula hypoleuca; Ficedula hypoleuca x albicollis in Clements; F.a male x F.h female
 90142,avibase-ED5F2982,broad,Ficedula albicollis x Ficedula hypoleuca; Ficedula hypoleuca x albicollis in Clements; F.a female x F.h male
 90150,avibase-E0A7E448,exact,Cyanistes caeruleus x Cyanistes cyanus
 90151,avibase-E0A7E448,broad,Cyanistes caeruleus x Cyanistes cyanus; Cyanistes caeruleus x cyanus in Clements; C.ca male x C.cy female
 90152,avibase-E0A7E448,broad,Cyanistes caeruleus x Cyanistes cyanus; Cyanistes caeruleus x cyanus in Clements; C.ca. female x C.cy male
-90160,,none,Spinus spinus hybrid
-90161,,none,Chloris chloris x Spinus spinus
-90170,,none,Hippolais icterina x Hippolais polyglotta
-90171,,none,Hippolais icterina x Hippolais polyglotta
-90172,,none,Hippolais icterina x Hippolais polyglotta
+90160,avibase-B20C6C46,broad,Spinus spinus hybrid; Fringillidae sp. in Clements
+90161,avibase-7814EC49,exact,Chloris chloris x Spinus spinus
+90170,avibase-8FB8FBF2,broad,Hippolais icterina x Hippolais polyglotta; Hippolais sp. in Clements
+90171,avibase-8FB8FBF2,broad,Hippolais icterina x Hippolais polyglotta; Hippolais sp. in Clements
+90172,avibase-8FB8FBF2,broad,Hippolais icterina x Hippolais polyglotta; Hippolais sp. in Clements
 90180,avibase-D49A669A,exact,Clanga pomarina x Clanga clanga
 90181,avibase-D49A669A,broad,Clanga pomarina x Clanga clanga; Clanga pomarina x clanga in Clements; A.p male x A.c female
 90182,avibase-D49A669A,broad,Clanga pomarina x Clanga clanga; Clanga pomarina x clanga in Clements; A.p female x A.c male
@@ -3518,9 +3518,9 @@ code,avibase_id,match,note
 90240,avibase-48BE8C22,exact,Ardea cinerea x Ardea purpurea
 90241,avibase-48BE8C22,broad,Ardea cinerea x Ardea purpurea; Ardea cinerea x purpurea in Clements; A.c male x A.p female
 90242,avibase-48BE8C22,broad,Ardea cinerea x Ardea purpurea; Ardea cinerea x purpurea in Clements; A.c female x A.p male
-90250,,none,Aythya nyroca x Anas platyrhynchos
-90251,,none,Aythya nyroca x Anas platyrhynchos
-90252,,none,Aythya nyroca x Anas platyrhynchos
+90250,avibase-5BAEE518,broad,Aythya nyroca x Anas platyrhynchos; Anatinae hybrid in Avibase
+90251,avibase-5BAEE518,broad,Aythya nyroca x Anas platyrhynchos; Anatinae hybrid in Avibase
+90252,avibase-5BAEE518,broad,Aythya nyroca x Anas platyrhynchos; Anatinae hybrid in Avibase
 90260,avibase-C2CEF2A6,exact,Buteo buteo x Buteo rufinus
 90261,avibase-C2CEF2A6,broad,Buteo buteo x Buteo rufinus; Buteo buteo x rufinus in Clements; B.b male x B.r female
 90262,avibase-C2CEF2A6,broad,Buteo buteo x Buteo rufinus; Buteo buteo x rufinus in Clements; B.b female x B.r male
@@ -3533,9 +3533,9 @@ code,avibase_id,match,note
 90290,avibase-8A2CB87F,exact,Luscinia megarhynchos x Luscinia luscinia
 90291,avibase-8A2CB87F,broad,Luscinia megarhynchos x Luscinia luscinia; Luscinia luscinia x megarhynchos in Clements; L.m. male x L.l female
 90292,avibase-8A2CB87F,broad,Luscinia megarhynchos x Luscinia luscinia; Luscinia luscinia x megarhynchos in Clements; L.m. female x L.l male
-90300,,none,Acrocephalus palustris x Acrocephalus scirpaceus
-90301,,none,Acrocephalus palustris x Acrocephalus scirpaceus
-90302,,none,Acrocephalus palustris x Acrocephalus scirpaceus
+90300,avibase-739169F7,exact,Acrocephalus palustris x Acrocephalus scirpaceus; Acrocephalus [palustris x scirpaceus] in Avibase
+90301,avibase-739169F7,broad,Acrocephalus palustris x Acrocephalus scirpaceus; Acrocephalus [palustris x scirpaceus] in Avibase
+90302,avibase-739169F7,broad,Acrocephalus palustris x Acrocephalus scirpaceus; Acrocephalus [palustris x scirpaceus] in Avibase
 90310,avibase-E89B312B,exact,Passer domesticus x Passer montanus
 90311,avibase-E89B312B,broad,Passer domesticus x Passer montanus; Passer domesticus x montanus in Clements; P.d male x P.m female
 90312,avibase-E89B312B,broad,Passer domesticus x Passer montanus; Passer domesticus x montanus in Clements; P.d female x P.m male
@@ -3545,14 +3545,14 @@ code,avibase_id,match,note
 90330,avibase-DDF5F213,exact,Larus argentatus x Larus michahellis
 90331,avibase-DDF5F213,broad,Larus argentatus x Larus michahellis; Larus argentatus x michahellis in Clements; L.a male x L.m. female
 90332,avibase-DDF5F213,broad,Larus argentatus x Larus michahellis; Larus argentatus x michahellis in Clements; L.a female x L.m. male
-90340,,none,Acrocephalus palustris x Acrocephalus dumetorum
+90340,avibase-52440FBD,broad,Acrocephalus palustris x Acrocephalus dumetorum; Acrocephalus sp. in Clements
 90350,avibase-033A12B6,exact,Circus cyaneus x Circus macrourus
-90360,,none,Poecile montanus x Poecile cristatus
-90370,,none,Acanthis flammea hornemanni sensu lato x Acanthis flammea flammea sensu lato
-90380,,none,Sylvia atricapilla x Sylvia borin
+90360,avibase-399FA405,broad,Poecile montanus x Poecile cristatus; Paridae sp. in Clements
+90370,avibase-B6C8DDB2,broad,Acanthis flammea hornemanni sensu lato x Acanthis flammea flammea sensu lato; Acanthis flammea in Clements
+90380,avibase-E6F5DF1B,broad,Sylvia atricapilla x Sylvia borin; Sylvia/Curruca sp. in Clements
 90390,avibase-6AC4FEB9,exact,Circus macrourus x Circus pygargus
-90400,,none,Dendrocopos major x Dendrocopos leucotos
-90410,,none,Poecile montanus x Periparus ater
+90400,avibase-60184EA9,exact,Dendrocopos major x Dendrocopos leucotos; Dendrocopos [leucotos x major] in Avibase
+90410,avibase-399FA405,broad,Poecile montanus x Periparus ater; Paridae sp. in Clements
 90420,avibase-2E112827,exact,Saxicola maurus x Saxicola rubetra
 90430,avibase-7A819606,exact,Poecile montanus x Poecile cinctus
 90440,avibase-A805C7AF,exact,Hirundo rustica x Riparia riparia
@@ -3570,9 +3570,9 @@ code,avibase_id,match,note
 90500,avibase-ACA3B924,exact,Larus michahellis x Larus cachinnans
 90501,avibase-ACA3B924,broad,Larus michahellis x Larus cachinnans; Larus cachinnans x michahellis in Clements; L.a.m. Male x L.a.c. Female
 90502,avibase-ACA3B924,broad,Larus michahellis x Larus cachinnans; Larus cachinnans x michahellis in Clements; L.a.m. Female x L.a.c. Male
-90510,,none,Hirundo rustica x Cecropsis daurica
-90511,,none,Hirundo rustica x Cecropsis daurica
-90512,,none,Hirundo rustica x Cecropsis daurica
+90510,avibase-ABFAADAA,exact,Hirundo rustica x Cecropsis daurica; Hirundo rustica x Cecropis daurica in Avibase
+90511,avibase-ABFAADAA,broad,Hirundo rustica x Cecropsis daurica; Hirundo rustica x Cecropis daurica in Avibase
+90512,avibase-ABFAADAA,broad,Hirundo rustica x Cecropsis daurica; Hirundo rustica x Cecropis daurica in Avibase
 90520,avibase-7D338F1F,exact,Emberiza leucocephalos x Emberiza citrinella
 90521,avibase-7D338F1F,broad,Emberiza leucocephalos x Emberiza citrinella; Emberiza citrinella x leucocephalos in Clements; E.l. Male x E.c. Female
 90522,avibase-7D338F1F,broad,Emberiza leucocephalos x Emberiza citrinella; Emberiza citrinella x leucocephalos in Clements; E.l. Female x E.c. Male
@@ -3594,23 +3594,23 @@ code,avibase_id,match,note
 90640,avibase-B3D7F924,exact,Anser albifrons x Branta leucopsis
 90650,avibase-4533AD07,exact,Anser caerulescens x Branta leucopsis
 90660,avibase-BE57C35E,exact,Anser albifrons x Anser erythropus
-90670,,none,Anser sp. x Branta sp.
+90670,avibase-A0148BE3,broad,Anser sp. x Branta sp.; Anatidae (goose sp.) in Clements
 90680,avibase-5920F623,exact,Anser anser x Branta leucopsis
 90690,avibase-9193D8E8,exact,Anser indicus x Branta canadensis
-90700,,none,Acrocephalus hybrid
-90710,,none,Anas platyrhynchos hybrid
+90700,avibase-52440FBD,broad,Acrocephalus hybrid; Acrocephalus sp. in Clements
+90710,avibase-5BAEE518,broad,Anas platyrhynchos hybrid; Anatinae hybrid in Avibase
 90720,avibase-4758C30B,exact,Larus fuscus x Larus cachinnans
 90730,avibase-29817235,exact,Larus fuscus x Larus argentatus
 90740,avibase-44F64746,exact,Lanius collurio x Lanius senator
 90750,avibase-71C99AF8,exact,Anser albifrons x Anser indicus
 90760,avibase-4C2EBD28,exact,Dendrocopos major x Dendrocopos syriacus
 90770,avibase-D1F5FDF8,exact,Anas platyrhynchos x Aythya ferina
-90780,,none,Aytha hybrid
+90780,avibase-5BAEE518,broad,Aytha hybrid; Anatinae hybrid in Avibase
 90790,avibase-79EC476C,exact,Phylloscopus collybita x Phylloscopus trochilus
 90800,avibase-415E45E8,exact,Larus marinus x Larus argentatus
-90810,,none,Emberiza rustica x Emberiza pusilla
-90820,,none,Oenanthe pleschanka x Oenanthe hispanica
-90830,,none,Macronectes giganteus x Macronectes halli
+90810,avibase-685C6CCF,broad,Emberiza rustica x Emberiza pusilla; Schoeniclus sp. in Clements
+90820,avibase-07FFFF1F,broad,Oenanthe pleschanka x Oenanthe hispanica; Oenanthe sp. in Clements
+90830,avibase-A0956891,broad,Macronectes giganteus x Macronectes halli; Macronectes giganteus/halli in Clements
 90840,avibase-FAD4A2E2,exact,Sterna hirundo x Sterna paradisaea
-99931,,none,Unidentified duck
+99931,avibase-D7BF5045,exact,Unidentified duck; Anatidae (duck sp.) in Clements
 99999,,none,Ring destroyed or lost

@@ -52,7 +52,7 @@ x <- read_euring("records.psv", tz = "Europe/Zurich", title = "Our ringing recor
 validate_ringingdp(x)
 ```
 
-`read_euring()` makes captures of the birds handled by ringers and reports of all other encounters. The original fields stay in the package, as the resource `euring`.
+`read_euring()` makes captures of the birds handled by ringers and reports of all other encounters. The original fields stay in the package, as the resource `euring`. If the file has places without a location, such as records known only by their place code, it stops and lists them: complete the table of `euring_places()` and give it as `places`.
 
 ## Versions of the standard
 

@@ -8,7 +8,7 @@ read_euring(
   file,
   tz = NULL,
   species = NULL,
-  place_radius = NULL,
+  places = NULL,
   encoding = "UTF-8",
   version = "main",
   ...
@@ -25,10 +25,18 @@ standard requires the UTC offset of a time, so then only the dates are kept.}
 \item{species}{Avibase concepts for EURING species codes, as a named vector such as
 \code{c("11390" = "avibase-01234567")}. They come before those of the
 \href{https://raphaelnussbaumer.com/Ringing-DP/crosswalk/#euring-species-codes}{translation table},
-which leaves out codes whose meaning depends on the region or year.}
+where some codes have a wider concept, such as a genus for a rare hybrid.}
 
-\item{place_radius}{Radius in metres to use as \code{coordinate_uncertainty} when the place is only
-known to be in the area of its place code. By default, these records are left out.}
+\item{places}{Locations of the places that the file does not locate. Either:
+\itemize{
+\item a data frame made with \code{\link[=euring_places]{euring_places()}}, where you filled in \code{coordinate_uncertainty}, the
+radius of the area in metres, and \code{latitude} and \code{longitude} where missing. The records of a
+place that you leave incomplete are left out;
+\item a radius in metres, the same for all places that have coordinates;
+\item \code{NA} to leave out all these records.
+}
+
+Locations known from the record are never changed.}
 
 \item{encoding}{Encoding of the file.}
 
@@ -85,13 +93,28 @@ the \code{table} and \code{id} of the row made from it. It is written with the p
 \section{Records left out}{
 
 Some records cannot be a row of the standard: the ring number is not readable in full, the ring
-was lost before use, or the place is not known. They stay in \code{euring}, with the reason in
-\code{left_out}, and a warning gives their number.
+was lost before use, or you left out their place in \code{places}. They stay in \code{euring}, with the
+reason in \code{left_out}, and a warning gives their number.
+}
+
+\section{Places without a location}{
+
+The standard needs a point and a radius for every place. The radius can be large, such as that of
+a region or a country. EURING allows records known only to be in the area of their place code,
+without the size of this area. When a file has such records, or records without coordinates,
+\code{read_euring()} stops and lists their places. Get them with \code{\link[=euring_places]{euring_places()}}, fill in what is
+missing, and give them as \code{places}.
 }
 
 \examples{
 file <- system.file("euring", "example.psv", package = "ringingdp")
-x <- read_euring(file, tz = "Europe/Warsaw", title = "Invented EURING records")
+
+# One place is only known by its place code: give the radius of the area
+places <- euring_places(file)
+places
+places$coordinate_uncertainty <- 50000
+
+x <- read_euring(file, tz = "Europe/Warsaw", places = places, title = "Invented EURING records")
 x
 captures(x)
 
@@ -99,10 +122,11 @@ captures(x)
 frictionless::read_resource(x, "euring")
 }
 \seealso{
-\code{\link[=validate_euring]{validate_euring()}} to check the records before the conversion and
+\code{\link[=euring_places]{euring_places()}} for the places to complete, \code{\link[=validate_euring]{validate_euring()}} to check the records before the conversion and
 \code{\link[=validate_ringingdp]{validate_ringingdp()}} to check the result.
 
 Other read functions:
+\code{\link[=euring_places]{euring_places()}},
 \code{\link[=read_ringingdp]{read_ringingdp()}}
 }
 \concept{read functions}

@@ -20,6 +20,7 @@ test_that("read_euring() gives a valid package", {
     x <- read_euring(
       example_file(),
       tz = "Europe/Warsaw",
+      places = NA,
       title = "Test",
       licenses = list(list(name = "CC0-1.0")),
       contributors = list(list(title = "Test"))
@@ -36,7 +37,7 @@ test_that("read_euring() gives a valid package", {
 
 test_that("the original records are written and read back", {
   directory <- withr::local_tempdir()
-  x <- suppressWarnings(read_euring(example_file()))
+  x <- suppressWarnings(read_euring(example_file(), places = NA))
   write_ringingdp(x, directory)
   y <- read_ringingdp(file.path(directory, "datapackage.json"))
   source <- suppressMessages(frictionless::read_resource(y, "euring"))
@@ -132,23 +133,68 @@ test_that("records that cannot be a row are kept with the reason", {
   expect_match(reason(identification_number = "DN...1-88-"), "Ring number")
   expect_match(reason(species_concluded = "99999", species_mentioned = "99999"), "no bird")
   expect_match(suppressWarnings(reason(date = "31062020")), "date")
-  expect_match(reason(accuracy_of_coordinates = "Z"), "Accuracy")
-  x <- read_changed(accuracy_of_coordinates = "Z", read = \(file) read_euring(file, place_radius = 5e4))
-  expect_equal(sites(x)$coordinate_uncertainty, 50000)
+  leave_out <- \(file) read_euring(file, places = NA)
+  expect_match(reason(accuracy_of_coordinates = "Z", read = leave_out), "Accuracy")
 })
 
-test_that("a species code without a concept can be given one", {
-  expect_warning(
-    x <- read_changed(species_concluded = "11390", species_mentioned = "11390"),
-    class = "ringingdp_warning_species"
+test_that("the location of a place is asked for when the file does not have it", {
+  expect_error(read_changed(accuracy_of_coordinates = "Z"), "radius", class = "ringingdp_error_places")
+  expect_error(
+    read_changed(geographical_coordinates = strrep(".", 15), place_name = "A {b} c"),
+    "A \\{b\\} c.*no coordinates",
+    class = "ringingdp_error_places"
   )
-  expect_equal(captures(x)$avibase_id, NA_character_)
+  # One radius for all, also a large one
+  x <- read_changed(accuracy_of_coordinates = "Z", read = \(file) read_euring(file, places = 3e5))
+  expect_equal(sites(x)$coordinate_uncertainty, 300000)
+  # The location of the record is kept
+  x <- read_changed(read = \(file) read_euring(file, places = 3e5))
+  expect_equal(sites(x)$coordinate_uncertainty, 1000)
+
+  places <- euring_places(example_file())
+  expect_equal(places$place_code, "IA01")
+  expect_equal(c(places$latitude, places$longitude, places$records), c(45.7, 9.68, 1))
+  # A place left incomplete is left out
+  expect_warning(read_euring(example_file(), places = places), class = "ringingdp_warning_left_out")
+  places$coordinate_uncertainty <- 40000
+  x <- read_euring(example_file(), places = places)
+  expect_equal(sum(reports(x)$coordinate_uncertainty == 40000), 1)
+
+  complete <- data.frame(
+    place_code = "PLWI", latitude = 52.5, longitude = 17, coordinate_uncertainty = 1e5
+  )
   x <- read_changed(
-    species_concluded = "11390",
-    species_mentioned = "11390",
-    read = \(file) read_euring(file, species = c("11390" = "avibase-01234567"))
+    geographical_coordinates = strrep(".", 15),
+    read = \(file) read_euring(file, places = complete)
   )
-  expect_equal(captures(x)$avibase_id, "avibase-01234567")
+  expect_equal(unlist(sites(x)[c("latitude", "coordinate_uncertainty")], use.names = FALSE), c(52.5, 1e5))
+  expect_error(
+    read_changed(accuracy_of_coordinates = "Z", read = \(file) read_euring(file, places = places)),
+    "PLWI",
+    class = "ringingdp_error_places"
+  )
+  for (wrong in list("50000", 0, data.frame(place_code = "PLWI"))) {
+    expect_error(read_euring(example_file(), places = wrong), class = "ringingdp_error_places")
+  }
+})
+
+test_that("every bird has a species concept, which can be replaced", {
+  concept <- function(code, ...) {
+    x <- read_changed(species_concluded = code, species_mentioned = code,
+      read = \(file) read_euring(file, ...))
+    captures(x)$avibase_id
+  }
+  # Unknown species: Aves sp.
+  expect_equal(concept("00000"), "avibase-AF0D818A")
+  # Before the split of the stonechats
+  expect_equal(concept("11390"), "avibase-F5463F0D")
+  expect_equal(concept("11390", species = c("11390" = "avibase-01234567")), "avibase-01234567")
+  # Not a EURING code
+  expect_warning(
+    expect_warning(id <- concept("12519"), class = "ringingdp_warning_species"),
+    class = "ringingdp_warning_euring_problems"
+  )
+  expect_equal(id, NA_character_)
 })
 
 test_that("records of 2000+ have 60 fields, other files are refused", {
@@ -163,7 +209,7 @@ test_that("records of 2000+ have 60 fields, other files are refused", {
 test_that("a header is not a record", {
   records <- c(paste(euring_fields()$name, collapse = "|"), readr::read_lines(example_file()))
   file <- withr::local_tempfile(lines = enc2utf8(records))
-  expect_equal(suppressWarnings(source_records(read_euring(file)))$row, as.character(2:15))
+  expect_equal(suppressWarnings(source_records(read_euring(file, places = NA)))$row, as.character(2:15))
 })
 
 test_that("validate_euring() finds the mistakes of a record", {

@@ -36,8 +36,15 @@
 #'
 #' @section Records left out:
 #' Some records cannot be a row of the standard: the ring number is not readable in full, the ring
-#' was lost before use, or the place is not known. They stay in `euring`, with the reason in
-#' `left_out`, and a warning gives their number.
+#' was lost before use, or you left out their place in `places`. They stay in `euring`, with the
+#' reason in `left_out`, and a warning gives their number.
+#'
+#' @section Places without a location:
+#' The standard needs a point and a radius for every place. The radius can be large, such as that of
+#' a region or a country. EURING allows records known only to be in the area of their place code,
+#' without the size of this area. When a file has such records, or records without coordinates,
+#' `read_euring()` stops and lists their places. Get them with [euring_places()], fill in what is
+#' missing, and give them as `places`.
 #'
 #' @param file Path or URL to the file.
 #' @param tz Time zone of the times, which are local times in EURING. Either a name, such as
@@ -47,21 +54,33 @@
 #' @param species Avibase concepts for EURING species codes, as a named vector such as
 #'   `c("11390" = "avibase-01234567")`. They come before those of the
 #'   [translation table](https://raphaelnussbaumer.com/Ringing-DP/crosswalk/#euring-species-codes),
-#'   which leaves out codes whose meaning depends on the region or year.
-#' @param place_radius Radius in metres to use as `coordinate_uncertainty` when the place is only
-#'   known to be in the area of its place code. By default, these records are left out.
+#'   where some codes have a wider concept, such as a genus for a rare hybrid.
+#' @param places Locations of the places that the file does not locate. Either:
+#'   * a data frame made with [euring_places()], where you filled in `coordinate_uncertainty`, the
+#'     radius of the area in metres, and `latitude` and `longitude` where missing. The records of a
+#'     place that you leave incomplete are left out;
+#'   * a radius in metres, the same for all places that have coordinates;
+#'   * `NA` to leave out all these records.
+#'
+#'   Locations known from the record are never changed.
 #' @param encoding Encoding of the file.
 #' @param version Version of the Ringing DP standard to follow. Most European ringing schemes are
 #'   only in `"main"`, the unreleased changes copied into this version of the R package.
 #' @param ... Metadata of the package, such as `title` or `licenses`. See [create_ringingdp()].
 #' @returns A Ringing Data Package object.
-#' @seealso [validate_euring()] to check the records before the conversion and
+#' @seealso [euring_places()] for the places to complete, [validate_euring()] to check the records before the conversion and
 #'   [validate_ringingdp()] to check the result.
 #' @family read functions
 #' @export
 #' @examples
 #' file <- system.file("euring", "example.psv", package = "ringingdp")
-#' x <- read_euring(file, tz = "Europe/Warsaw", title = "Invented EURING records")
+#'
+#' # One place is only known by its place code: give the radius of the area
+#' places <- euring_places(file)
+#' places
+#' places$coordinate_uncertainty <- 50000
+#'
+#' x <- read_euring(file, tz = "Europe/Warsaw", places = places, title = "Invented EURING records")
 #' x
 #' captures(x)
 #'
@@ -71,16 +90,18 @@ read_euring <- function(
   file,
   tz = NULL,
   species = NULL,
-  place_radius = NULL,
+  places = NULL,
   encoding = "UTF-8",
   version = "main",
   ...
 ) {
   check_version(version)
+  check_places(places)
   records <- euring_records(file, encoding)
   source <- records[setdiff(names(records), "n_fields")]
-  row <- euring_rows(records, tz, species, place_radius, version)
+  row <- euring_rows(records, tz, species, places, version)
   left_out <- euring_left_out(records, row)
+  check_places_complete(places, euring_missing_places(records, row, left_out))
   used <- is.na(left_out)
   capture <- used & row$is_capture
 
@@ -155,13 +176,132 @@ euring_left_out <- function(records, row) {
   because(is.na(row$ring_scheme), "Unknown ringing scheme")
   because(!grepl("^[A-Z0-9]+$", row$ring_number), "Ring number not readable in full")
   because(is.na(row$date), "No valid date")
-  because(is.na(row$latitude) | is.na(row$longitude), "No coordinates")
-  because(is.na(row$coordinate_uncertainty), "Accuracy of the coordinates not known")
+  because(is.na(row$latitude) | is.na(row$longitude), no_location[1])
+  because(is.na(row$coordinate_uncertainty), no_location[2])
   reason
 }
 
+no_location <- c("No coordinates", "Accuracy of the coordinates not known")
+
+#' List the places of a EURING file without a location
+#'
+#' Lists the places that [read_euring()] cannot locate: those without coordinates, and those only
+#' known to be in the area of their place code, whose size is not in the file.
+#'
+#' @inheritParams read_euring
+#' @returns A tibble with one row per place code: `place_code`, `locality` (one of the names used
+#'   for it), `records` (number of records), `latitude`, `longitude` and `coordinate_uncertainty`.
+#'   Fill in the empty cells and give the table to [read_euring()] as `places`. The coordinates are
+#'   empty when the file has none, or several, for the place code.
+#' @family read functions
+#' @export
+#' @examples
+#' euring_places(system.file("euring", "example.psv", package = "ringingdp"))
+euring_places <- function(file, encoding = "UTF-8") {
+  records <- euring_records(file, encoding)
+  row <- euring_rows(records, NULL, NULL, NULL, "main")
+  euring_missing_places(records, row, euring_left_out(records, row))
+}
+
+euring_missing_places <- function(records, row, left_out) {
+  at <- which(left_out %in% no_location)
+  code <- records$place_code[at]
+  codes <- unique(code)
+  group <- factor(match(code, codes), seq_along(codes))
+  # The coordinates of the place, when its records agree
+  only <- function(value) {
+    value <- unique(value[!is.na(value)])
+    if (length(value) == 1) value else NA_real_
+  }
+  position <- split(at, group)
+  one <- vapply(
+    position,
+    \(i) length(setdiff(unique(paste(row$latitude[i], row$longitude[i])), "NA NA")) == 1,
+    NA,
+    USE.NAMES = FALSE
+  )
+  coordinate <- function(column) {
+    value <- vapply(position, \(i) only(row[[column]][i]), numeric(1), USE.NAMES = FALSE)
+    ifelse(one, value, NA_real_)
+  }
+  tibble::tibble(
+    place_code = codes,
+    locality = row$locality[at][match(codes, code)],
+    records = as.integer(table(group)),
+    latitude = coordinate("latitude"),
+    longitude = coordinate("longitude"),
+    coordinate_uncertainty = rep(NA_real_, length(codes))
+  )
+}
+
+check_places <- function(places, call = caller_env()) {
+  if (is.null(places) || (length(places) == 1 && is.atomic(places) && is.na(places))) {
+    return(invisible())
+  }
+  if (is.data.frame(places)) {
+    fits <- all(c("place_code", "coordinate_uncertainty") %in% names(places)) &&
+      !anyDuplicated(places$place_code) &&
+      all(vapply(
+        places[intersect(names(places), c("latitude", "longitude", "coordinate_uncertainty"))],
+        \(value) is.numeric(value) || all(is.na(value)),
+        NA
+      )) &&
+      all(places$coordinate_uncertainty >= 1, na.rm = TRUE)
+  } else {
+    fits <- is.numeric(places) && length(places) == 1 && places >= 1
+  }
+  if (!fits) {
+    cli::cli_abort(
+      c(
+        "{.arg places} must be a data frame, a radius in metres of at least 1, or {.code NA}.",
+        "i" = "A data frame has one row per {.field place_code}, with numbers in
+               {.field coordinate_uncertainty} and, if given, {.field latitude} and
+               {.field longitude}. Start from {.fun euring_places}."
+      ),
+      class = "ringingdp_error_places",
+      call = call
+    )
+  }
+}
+
+# Ask for the location of the places that `places` does not mention
+check_places_complete <- function(places, missing, call = caller_env()) {
+  if (is.data.frame(places)) {
+    missing <- missing[!missing$place_code %in% places$place_code, ]
+  } else if (!is.null(places) && is.na(places)) {
+    return(invisible())
+  }
+  if (nrow(missing) == 0) {
+    return(invisible())
+  }
+  lines <- paste0(
+    ifelse(is.na(missing$place_code), "no place code", missing$place_code),
+    ifelse(is.na(missing$locality), "", paste0(", ", missing$locality)),
+    " (", missing$records, " record", ifelse(missing$records == 1, "", "s"), "): ",
+    ifelse(is.na(missing$latitude), "no coordinates", "radius of the area not known")
+  )
+  # The names come from the file and may have braces
+  shown <- gsub("}", "}}", gsub("{", "{{", utils::head(lines, 10), fixed = TRUE), fixed = TRUE)
+  more <- length(lines) - length(shown)
+  cli::cli_abort(
+    c(
+      "{sum(missing$records)} record{?s} {?has/have} no location: give it with {.arg places}.",
+      rlang::set_names(shown, "x"),
+      if (more > 0) c("x" = "{more} more place{?s}."),
+      "i" = "List the places with {.fun euring_places}, fill in the radius of each area in metres
+             ({.field coordinate_uncertainty}) and the missing coordinates, and use the table as
+             {.arg places}.",
+      "i" = "Use {.code places = 50000} for a radius of 50 km everywhere, or {.code places = NA} to
+             leave these records out."
+    ),
+    class = "ringingdp_error_places",
+    places = missing,
+    call = call
+  )
+}
+
 # The columns shared by captures and reports, and those needed to make the tables
-euring_rows <- function(records, tz, species, place_radius, version) {
+euring_rows <- function(records, tz, species, places, version) {
   r <- records
   is <- function(column, ...) r[[column]] %in% c(...)
   # validate_euring() reports the unknown codes
@@ -209,8 +349,18 @@ euring_rows <- function(records, tz, species, place_radius, version) {
   longitude <- ifelse(use_old, round(coordinates$old_longitude, 4), coordinates$longitude)
   uncertainty <- translate("accuracy_of_coordinates", "accuracy_of_coordinates")
   uncertainty <- uncertainty$coordinate_uncertainty
-  if (!is.null(place_radius)) {
-    uncertainty[is("accuracy_of_coordinates", 9, "Z")] <- place_radius
+  if (is.data.frame(places)) {
+    place <- match(r$place_code, places$place_code)
+    without <- is.na(latitude) | is.na(longitude)
+    if (all(c("latitude", "longitude") %in% names(places))) {
+      latitude[without] <- places$latitude[place[without]]
+      longitude[without] <- places$longitude[place[without]]
+    }
+    # The accuracy in the record is that of its own coordinates
+    without <- without | is.na(uncertainty)
+    uncertainty[without] <- places$coordinate_uncertainty[place[without]]
+  } else if (is.numeric(places)) {
+    uncertainty[is.na(uncertainty)] <- places
   }
 
   date <- euring_date(r)
