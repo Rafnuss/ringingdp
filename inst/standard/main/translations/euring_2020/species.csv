@@ -449,7 +449,7 @@ code,avibase_id,match,note
 03260,avibase-B8CA2EEB,exact,Tetrastes bonasia
 03270,avibase-05BEE346,exact,Tetrastes sewerzowi
 03280,avibase-6D2B5CDA,exact,Bonasa umbellus
-03290,avibase-AE8DDA9C,broad,Lagopus lagopus sensu lato; Lagopus sp. in Clements
+03290,avibase-FC3D07C6,exact,Lagopus lagopus sensu lato; Lagopus [lagopus or scotica] in Avibase
 03291,avibase-6CCEAF5D,exact,Lagopus lagopus
 03292,avibase-57065B64,exact,Lagopus scotica
 03300,avibase-79B161B7,exact,Lagopus muta
