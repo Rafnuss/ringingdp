@@ -126,7 +126,9 @@ frictionless::read_resource(x, "euring")
 \code{\link[=validate_ringingdp]{validate_ringingdp()}} to check the result.
 
 Other read functions:
+\code{\link[=bbl_places]{bbl_places()}},
 \code{\link[=euring_places]{euring_places()}},
+\code{\link[=read_bbl]{read_bbl()}},
 \code{\link[=read_ringingdp]{read_ringingdp()}}
 }
 \concept{read functions}

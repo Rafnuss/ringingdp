@@ -1,0 +1,13 @@
+code,encounter_type,ring_action,match,note
+0,marking,added,exact,Original band.
+1,recapture,replaced,exact,Replacement band.
+2,recapture,added,exact,Additional band.
+7,,,none,Second band of a double-banded bird: the same capture as the record of the first band.
+X,marking,none,close,Banding mortality: no band on the bird.
+4,marking,added,close,"Several bands on the bird, found when an encounter was loaded."
+3,marking,added,close,"Band of an inactive file, with an encounter."
+5,,,none,Band lost: no bird.
+6,,,none,"Record lost: the band is on a bird, but its data are lost."
+8,,,none,Band destroyed: no bird.
+9,,,none,Temporary record.
+F,,,none,Schedule in file: mostly lost or destroyed bands.

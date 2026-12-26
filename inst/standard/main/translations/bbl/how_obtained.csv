@@ -4,29 +4,57 @@ code,encounter_type,vitality,circumstances,catching_method,manipulation,match,no
 02,found,,other,,,close,Starvation; no starvation word in circumstances.
 03,found,,sick_or_injured,,,close,Injury.
 04,found,,trapped,trap,,close,"Traps or snares, not banding traps (snare would also fit)."
+05,found,,predator,,,close,Retired code. Killed by a carnivore other than a cat.
+06,found,,predator,,,close,Retired code. Rodent.
+07,found,,predator,,,close,Retired code. Miscellaneous birds.
+08,found,,predator,,,close,Retired code. Shrike.
+09,found,,predator,,,close,"Retired code. Hawk, owl or other raptor."
 10,recapture,dead,ringer_capture,,ringing_accident,exact,"Banding mortality (trap, holding, handling)."
+11,found,,predator,,,close,Retired code. Dog.
 12,found,,predator,,,exact,Cat.
 13,found,,collision,,,exact,Struck a stationary object.
+14,found,,collision,,,close,"Retired code. Struck by, or struck, a motor vehicle."
 15,found,,other,,,close,Weather.
 16,found,,trapped,,,close,"Collected or captured for a scientific study, not banding: collected birds are usually killed."
 17,found,,other,,,close,Drowned.
+18,found,,sick_or_injured,,,close,Retired code. Botulism.
+19,found,,predator,,,close,Retired code. Reptile.
+20,found,,sick_or_injured,,,close,Retired code. Disease.
 21,found,,other,,,close,In a building or enclosure.
+22,found,,other,,,close,Retired code. Died from fright.
 23,found,,other,,,close,Oil or tar: no oiling word in circumstances.
 24,found,,other,,,close,Fell from nest.
+25,found,,trapped,,,broad,Retired code. Poisoning: the circumstances vocabulary puts poisoning under trapped.
 26,found,,trapped,,,close,Fishing gear.
 27,found,,collision,,,exact,Train.
 28,found,,trapped,hand,,close,Caught by hand.
 29,resighting,alive,field_reading,not_caught,,exact,Auxiliary marker (not the federal band) read or photographed while the bird was free.
 30,found,dead,found_dead,not_caught,,close,Died in nest.
+31,found,,predator,,,broad,Retired code. Miscellaneous animal.
+32,found,,sick_or_injured,,,close,Retired code. Parasites.
 33,,,other,,,broad,Caught or seen at nest: caught or resighted is not known.
+34,found,,predator,,,close,Retired code. Fish.
+35,found,,other,,,close,Retired code. Caught by a clam.
 36,found,,sick_or_injured,,,close,Exhaustion.
+37,found,,collision,,,broad,Retired code. Electric shock: the structure is not given.
+38,found,,other,,,close,Retired code. Fire.
 39,found,,collision,,,exact,Aircraft.
+40,found,,sick_or_injured,,,close,Retired code. Lead poisoning.
+41,found,,other,,,close,Retired code. Held for propagation.
 42,found,,collision,,,close,Farm machinery.
+43,found,,sick_or_injured,,,close,Retired code. Trichomoniasis.
 44,found,,other,,,close,Control operations (method not given).
+45,found,,collision,,,broad,Retired code. Found dead or injured on a highway.
+46,found,,other,,,close,Retired code. Joined a flock of domestic or captive birds.
+47,found,,unknown,,,close,"Retired code. Band removed, no further information."
+48,found,,other,,,close,Retired code. Held in captivity.
+49,found,,predator,,,close,Retired code. Caught at the nest by a predator.
 50,found,dead,found_dead,not_caught,,close,Band found with skeleton only. Not for age or survival analyses.
+51,recapture,dead,ringer_capture,,ringing_accident,broad,"Retired code. Died from a predator, weather and so on, while in a trap or holding device."
 52,resighting,alive,field_reading,not_caught,,exact,Federal band read or photographed while the bird was free.
 53,recapture,alive,ringer_capture,,,broad,"Captured for scientific purposes (not collected), status changed: the change is in bird status (unverified who captures)."
 54,found,,collision,,,exact,"Wires, towers or ceilometers."
+55,found,,other,,,broad,Retired code. Pesticides from spray programs.
 56,found,,unknown,,,exact,"""Obtained"", no details. Not for age or survival analyses."
 57,found,,other,,,close,Other entanglement.
 58,resighting,,field_reading,not_caught,,close,"Located by electronic sensors (e.g. telemetry, PIT reader; unverified): no electronic-detection word."
@@ -40,6 +68,11 @@ code,encounter_type,vitality,circumstances,catching_method,manipulation,match,no
 70,,,,,,none,"Band purchased, traded or received: no bird encounter. Not for age or survival analyses."
 71,,,field_reading,not_caught,,broad,"Social media, web or photo: may show a dead bird (unverified)."
 72,,,other,,,broad,Educational activity (unverified meaning).
+87,resighting,,field_reading,not_caught,,close,Retired code. Sighted in another 10-minute block.
+88,resighting,,field_reading,,,broad,Retired code. Found nesting in another 10-minute block: caught or resighted is not known.
+89,recapture,alive,ringer_capture,,,close,Retired code. Trapped and released during banding in another 10-minute block; now 66.
 91,found,,other,,,close,Illegally taken: shot or trapped is lost.
+96,,,,,,none,Retired code. Band only: no bird encounter.
 97,found,,other,,,exact,Miscellaneous.
 98,,,,,,none,Band or number only (incl. metal detecting): no bird encounter. Not for age or survival analyses.
+99,recapture,alive,ringer_capture,,,close,Retired code. Trapped and released during banding in the same 10-minute block; now 66.

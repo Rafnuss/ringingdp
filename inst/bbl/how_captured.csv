@@ -1,0 +1,12 @@
+pattern,catching_method
+mist,mist_net
+cannon|rocket,cannon_net
+bow net|clap|whoosh,clap_net
+bal.?chatri|noose|snare,snare
+spotlight|night.?light|dazzl,dazzling
+drive|round.?up|corral,round_up
+nest.?box|cavity|burrow,trap
+\bnest,nest
+\btrap|walk.?in|funnel|potter,trap
+\bhand,hand
+.,other

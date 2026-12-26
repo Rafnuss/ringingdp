@@ -36,7 +36,9 @@ x
 }
 \seealso{
 Other read functions:
+\code{\link[=bbl_places]{bbl_places()}},
 \code{\link[=euring_places]{euring_places()}},
+\code{\link[=read_bbl]{read_bbl()}},
 \code{\link[=read_euring]{read_euring()}}
 }
 \concept{read functions}

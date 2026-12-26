@@ -26,6 +26,8 @@ euring_places(system.file("euring", "example.psv", package = "ringingdp"))
 }
 \seealso{
 Other read functions:
+\code{\link[=bbl_places]{bbl_places()}},
+\code{\link[=read_bbl]{read_bbl()}},
 \code{\link[=read_euring]{read_euring()}},
 \code{\link[=read_ringingdp]{read_ringingdp()}}
 }

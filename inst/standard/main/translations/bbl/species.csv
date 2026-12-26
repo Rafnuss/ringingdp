@@ -1,0 +1,3038 @@
+code,avibase_id,match,note
+0000,avibase-AF0D818A,close,Unidentified bird; number not confirmed by the BBL
+0010,avibase-C6E1197B,exact,Western Grebe
+0011,avibase-D05FFEF7,exact,Clark's Grebe
+0012,avibase-4728D9BF,exact,Western/Clark's Grebe
+0020,avibase-1CBD2CED,exact,Red-necked Grebe
+0030,avibase-018B3169,exact,Horned Grebe
+0040,avibase-32DCEC14,exact,Eared Grebe
+0050,avibase-267BDB86,exact,Least Grebe
+0060,avibase-9A8E55D0,exact,Pied-billed Grebe
+0070,avibase-7E022378,exact,Common Loon
+0077,avibase-C3E757A3,exact,Unidentified loon
+0080,avibase-5349255D,exact,Yellow-billed Loon
+0090,avibase-CA5852BE,exact,Arctic Loon
+0100,avibase-B7D7EF23,exact,Pacific Loon
+0110,avibase-6C50988A,exact,Red-throated Loon
+0120,avibase-F7937349,exact,Tufted Puffin
+0130,avibase-2771624B,exact,Atlantic Puffin
+0140,avibase-24111FA5,exact,Horned Puffin
+0150,avibase-53D94597,exact,Rhinoceros Auklet
+0160,avibase-2CF6D6F6,exact,Cassin's Auklet
+0210,avibase-ACA4FEFE,exact,Ancient Murrelet
+0230,avibase-31557374,exact,Marbled Murrelet
+0240,avibase-7AD855E2,exact,Kittlitz's Murrelet
+0270,avibase-B5AA5952,exact,Black Guillemot
+0290,avibase-2F5DF476,exact,Pigeon Guillemot
+0300,avibase-39F29B55,exact,Common Murre
+0310,avibase-B70B5840,exact,Thick-billed Murre
+0315,avibase-64C58CEE,exact,Common/Thick-billed Murre
+0320,avibase-64F4DD81,exact,Razorbill
+0360,avibase-7CB8F5B7,exact,Pomarine Jaeger
+0370,avibase-39086887,exact,Parasitic Jaeger
+0380,avibase-1D446440,exact,Long-tailed Jaeger
+0391,avibase-683C03D9,exact,Dolphin Gull
+0400,avibase-FB4D08F0,exact,Black-legged Kittiwake
+0420,avibase-A59FA446,exact,Glaucous Gull
+0430,avibase-FB4FCB27,exact,Iceland Gull
+0440,avibase-03AC32BA,exact,Glaucous-winged Gull
+0470,avibase-E826E9F3,exact,Great Black-backed Gull
+0480,avibase-456C7FAE,exact,Slaty-backed Gull
+0490,avibase-575A3E3B,exact,Western Gull
+0495,avibase-48386568,exact,Western x Glaucous-winged Gull hybrid
+0500,avibase-2D52E3A5,exact,Lesser Black-backed Gull
+0510,avibase-0468B0B6,close,Herring Gull; the species before it was split
+0530,avibase-7FCE8A43,exact,California Gull
+0534,avibase-8D04DAAF,exact,Unidentified gull
+0540,avibase-23863F65,exact,Ring-billed Gull
+0542,avibase-2864A5B0,exact,Belcher's Gull
+0550,avibase-0C290EA6,exact,Unidentified Mew Gull
+0551,avibase-FB02DD96,exact,Black-headed Gull
+0570,avibase-6996D540,exact,Heermann's Gull
+0580,avibase-6CDC3C9C,exact,Laughing Gull
+0590,avibase-57C93A74,exact,Franklin's Gull
+0600,avibase-0337440E,exact,Bonaparte's Gull
+0601,avibase-F89FD6E3,exact,Little Gull
+0610,avibase-4CD353D2,exact,Ross's Gull
+0620,avibase-86182656,exact,Sabine's Gull
+0630,avibase-87168739,exact,Gull-billed Tern
+0634,avibase-A744B03C,exact,Unidentified tern
+0640,avibase-BC06BC0D,exact,Caspian Tern
+0650,avibase-719935EF,exact,Royal Tern
+0652,avibase-526978C4,exact,Great Crested Tern
+0660,avibase-3F9E1C51,exact,Elegant Tern
+0670,avibase-F7504353,exact,Sandwich Tern
+0690,avibase-D13B9122,exact,Forster's Tern
+0700,avibase-4D2FF6F1,exact,Common Tern
+0710,avibase-BDC5CF80,exact,Arctic Tern
+0720,avibase-74236837,exact,Roseate Tern
+0730,avibase-BEE4F34A,exact,Aleutian Tern
+0740,avibase-BE78E765,exact,Least Tern
+0770,avibase-115AF02D,exact,Black Tern
+0800,avibase-88AB027C,exact,Black Skimmer
+0821,avibase-98FB6D4B,exact,Laysan Albatross
+0823,avibase-87797B47,close,White-capped Albatross
+0860,avibase-049D9AEA,exact,Northern Fulmar
+0880,avibase-FF3D837A,exact,Unidentified Cory's Shearwater (Scopoli's/Cory's)
+0882,avibase-710BB4E6,exact,Cory's Shearwater
+0883,avibase-CA4D268D,exact,Scopoli's Shearwater
+0900,avibase-5AEDC002,exact,Manx Shearwater
+0920,avibase-06C36D41,exact,Sargasso Shearwater
+1060,avibase-C5FB15C6,exact,Leach's Storm-Petrel
+1140,avibase-22D1B4A2,exact,Masked Booby
+1141,avibase-649F85B5,exact,Blue-footed Booby
+1150,avibase-5EC21767,exact,Unidentified Brown Booby (Cocos/Brown)
+1151,avibase-05520B42,exact,Brown Booby
+1152,avibase-AD2B8E99,exact,Cocos Booby
+1170,avibase-534FB490,exact,Northern Gannet
+1180,avibase-FBDAE86A,exact,Anhinga
+1190,avibase-3DF5C587,exact,Great Cormorant
+1200,avibase-3AC46C54,exact,Double-crested Cormorant
+1205,avibase-E2C1FEB1,exact,Neotropic/Double-crested Cormorant
+1206,avibase-7E9E3472,exact,Double-crested/Great Cormorant
+1207,avibase-528F0652,broad,Unidentified west coast cormorant
+1210,avibase-56036504,exact,Neotropic Cormorant
+1220,avibase-987A703D,exact,Brandt's Cormorant
+1230,avibase-A429B5B8,exact,Pelagic Cormorant
+1250,avibase-866903B9,exact,American White Pelican
+1260,avibase-F59AB6B3,exact,Brown Pelican
+1280,avibase-8AA3B42E,exact,Magnificent Frigatebird
+1290,avibase-407E2CA8,exact,Common Merganser
+1300,avibase-8DB64266,exact,Red-breasted Merganser
+1310,avibase-60E6081E,exact,Hooded Merganser
+1320,avibase-85625D75,exact,Mallard
+1326,avibase-43C9473C,exact,Mallard x American Black Duck hybrid
+1330,avibase-C732CB10,exact,American Black Duck
+1331,avibase-42CF45FE,exact,Mexican Duck
+1340,avibase-697B933E,exact,Mottled Duck
+1350,avibase-C235A4D7,exact,Gadwall
+1360,avibase-15EE0D36,exact,Eurasian Wigeon
+1370,avibase-D201EB72,exact,American Wigeon
+1390,avibase-DE24B98D,exact,American Green-winged Teal
+1400,avibase-90E2543E,exact,Blue-winged Teal
+1401,avibase-093E93E1,exact,Unidentified Teal
+1410,avibase-0E599E6C,exact,Cinnamon Teal
+1420,avibase-ED4CE8E7,exact,Northern Shoveler
+1430,avibase-56CCA717,exact,Northern Pintail
+1440,avibase-27B2749A,exact,Wood Duck
+1460,avibase-3072CC16,exact,Redhead
+1470,avibase-1929E1E1,exact,Canvasback
+1480,avibase-25C94A8F,exact,Greater Scaup
+1489,avibase-83610FC3,exact,Greater/Lesser Scaup
+1490,avibase-50566E50,exact,Lesser Scaup
+1491,avibase-67CEA1C1,exact,Tufted Duck
+1500,avibase-0783A7EA,exact,Ring-necked Duck
+1510,avibase-68EA281A,exact,Common Goldeneye
+1512,avibase-1DA8E8A4,exact,Common/Barrow's Goldeneye
+1520,avibase-9456DEDF,exact,Barrow's Goldeneye
+1530,avibase-FB738385,exact,Bufflehead
+1540,avibase-AF0C7BDE,exact,Long-tailed Duck
+1550,avibase-BCBD2EAE,exact,Harlequin Duck
+1590,avibase-B77377EE,exact,Common Eider
+1620,avibase-F3D74914,exact,King Eider
+1630,avibase-B7B1A5DD,exact,Black Scoter
+1650,avibase-4800D6B6,exact,White-winged Scoter
+1657,avibase-CB56BEF1,exact,Unidentified scoter
+1660,avibase-624078BA,exact,Surf Scoter
+1670,avibase-675EEA7F,exact,Ruddy Duck
+1690,avibase-3B4BA25B,exact,Lesser Snow Goose
+1691,avibase-3B4BA25B,broad,Blue Goose; the blue form
+1700,avibase-7A24F57F,exact,Ross's Goose
+1703,avibase-4026C894,exact,Snow x Ross's Goose hybrid
+1710,avibase-466E9077,exact,Greater White-fronted Goose
+1720,avibase-B59E1863,exact,Canada Goose
+1721,avibase-90B3F5BB,exact,Aleutian Cackling Goose
+1722,avibase-C86F2A24,exact,Minima Cackling Goose
+1723,avibase-D44C5CFA,close,Large Canada Goose
+1724,avibase-DA8A7869,exact,Taverner's Cackling Goose
+1725,avibase-CB6F1CBC,exact,Richardson's Cackling Goose
+1726,avibase-F338AA7D,exact,Dusky Canada Goose
+1729,avibase-C600B65C,broad,Small Canada/Cackling Goose
+1730,avibase-3E04020B,exact,Brant
+1740,avibase-8C09000A,exact,Black Brant
+1760,avibase-1E6F0F8D,exact,Emperor Goose
+1770,avibase-C01A22D6,exact,Black-bellied Whistling-Duck
+1780,avibase-9A60617E,exact,Fulvous Whistling-Duck
+1782,avibase-694C127A,exact,Mute Swan
+1800,avibase-0BCBA6B9,exact,Tundra Swan
+1810,avibase-B86C504C,exact,Trumpeter Swan
+1830,avibase-70924157,exact,Roseate Spoonbill
+1840,avibase-74EDE3CA,exact,White Ibis
+1860,avibase-D4540F88,exact,Glossy Ibis
+1861,avibase-4034C740,exact,Glossy/White-faced Ibis
+1870,avibase-FD2B0309,exact,White-faced Ibis
+1871,avibase-42C0A953,close,Hybrid Ibis; the parents are not given
+1872,avibase-0F3218D7,exact,Unidentified Ibis
+1880,avibase-19196211,exact,Wood Stork
+1900,avibase-13E9F9B4,exact,American Bittern
+1910,avibase-0B361ED8,exact,Least Bittern
+1920,avibase-B337D50F,exact,Great White Heron
+1940,avibase-93694BB5,exact,Great Blue Heron
+1945,avibase-4D321548,exact,Unidentified heron or egret
+1960,avibase-49D9148A,exact,Great Egret
+1961,avibase-F2858F9F,exact,Little Egret
+1970,avibase-AA7901D8,exact,Snowy Egret
+1980,avibase-D8A24A3E,exact,Reddish Egret
+1990,avibase-031409C7,exact,Tricolored Heron
+2000,avibase-11512CF4,exact,Little Blue Heron
+2001,avibase-AB1CB216,exact,Western Cattle-Egret
+2010,avibase-86D45B8F,exact,Green Heron
+2020,avibase-6BB94D7E,exact,Black-crowned Night-Heron
+2030,avibase-C6772490,exact,Yellow-crowned Night-Heron
+2035,avibase-16E3C9E9,exact,Black-crowned/Yellow-crowned Night Heron
+2040,avibase-B87D744D,exact,Whooping Crane
+2060,avibase-E196D6F9,exact,Sandhill Crane
+2070,avibase-5D864313,exact,Limpkin
+2080,avibase-0BB84341,exact,King Rail
+2090,avibase-2D845B27,exact,Clapper/King Rail
+2110,avibase-E893F98D,exact,Clapper Rail
+2111,avibase-930E8874,exact,California Ridgway's Rail
+2120,avibase-87705CC4,exact,Virginia Rail
+2140,avibase-2CC21529,exact,Sora
+2150,avibase-2B100B36,exact,Yellow Rail
+2160,avibase-C5DF08E7,exact,Black Rail
+2180,avibase-72A4F8EB,exact,Purple Gallinule
+2190,avibase-3EF081A8,exact,Common Gallinule
+2210,avibase-4FB248BA,exact,American Coot
+2230,avibase-E6F3BA54,exact,Red-necked Phalarope
+2240,avibase-667C6969,exact,Wilson's Phalarope
+2250,avibase-8EB0C1FA,exact,American Avocet
+2260,avibase-D543132B,exact,Black-necked Stilt
+2280,avibase-F4829920,exact,American Woodcock
+2300,avibase-F5C8516D,exact,Wilson's Snipe
+2310,avibase-4A3B2CFF,exact,Short-billed Dowitcher
+2320,avibase-CB343E43,exact,Long-billed Dowitcher
+2327,avibase-87298A18,exact,Short-billed/Long-billed Dowitcher
+2330,avibase-ECDE73F2,exact,Stilt Sandpiper
+2340,avibase-B5CE8FAD,exact,Red Knot
+2350,avibase-0A0B8431,exact,Purple Sandpiper
+2356,avibase-C5971E25,exact,Rock Sandpiper
+2380,avibase-A0A67A81,exact,Sharp-tailed Sandpiper
+2390,avibase-ACC99F35,exact,Pectoral Sandpiper
+2400,avibase-153BA306,exact,White-rumped Sandpiper
+2410,avibase-1F1AD154,exact,Baird's Sandpiper
+2420,avibase-A47B0BD4,exact,Least Sandpiper
+2422,avibase-BBDF2F1B,exact,Red-necked Stint
+2429,avibase-69A488E1,exact,Unidentified small sandpiper (peep)
+2430,avibase-15369E8E,exact,Dunlin
+2460,avibase-F35821AA,exact,Semipalmated Sandpiper
+2470,avibase-01060BFD,exact,Western Sandpiper
+2480,avibase-06B9BD24,exact,Sanderling
+2490,avibase-249AE8DF,exact,Marbled Godwit
+2500,avibase-9A684C99,exact,Bar-tailed Godwit
+2510,avibase-93013964,exact,Hudsonian Godwit
+2530,avibase-18B415D2,exact,Common Greenshank
+2540,avibase-6EB81C98,exact,Greater Yellowlegs
+2550,avibase-2C7A2673,exact,Lesser Yellowlegs
+2555,avibase-61EFA052,exact,Greater/Lesser Yellowlegs
+2560,avibase-D4A73324,exact,Solitary Sandpiper
+2580,avibase-E7A14E91,exact,Willet; the species before it was split
+2590,avibase-13854B6E,exact,Wandering Tattler
+2600,avibase-2DABF98F,exact,Ruff
+2610,avibase-BF1DA86E,exact,Upland Sandpiper
+2620,avibase-3A3C62BC,exact,Buff-breasted Sandpiper
+2630,avibase-0D88C072,exact,Spotted Sandpiper
+2631,avibase-8548B07E,exact,Common Sandpiper
+2640,avibase-5284C27B,exact,Long-billed Curlew
+2650,avibase-F9305BAA,close,Whimbrel; the species before it was split
+2680,avibase-2507326E,exact,Bristle-thighed Curlew
+2700,avibase-27903EF7,exact,Black-bellied Plover
+2720,avibase-2143A852,exact,American Golden-Plover
+2721,avibase-07C11CF3,exact,Pacific Golden-Plover
+2730,avibase-BCF9A19A,exact,Killdeer
+2740,avibase-95E28A57,exact,Semipalmated Plover
+2750,avibase-EDA37B7C,exact,Common Ringed Plover
+2770,avibase-671B69FE,exact,Piping Plover
+2780,avibase-F012ED4B,exact,Snowy Plover
+2781,avibase-4E6423C8,close,Western Snowy Plover
+2790,avibase-66DA1FB3,exact,Siberian Sand-Plover
+2800,avibase-654D660C,exact,Wilson's Plover
+2810,avibase-1FFFEF4E,exact,Mountain Plover
+2820,avibase-11CF8C9A,exact,Surfbird
+2830,avibase-DC3050A9,exact,Ruddy Turnstone
+2840,avibase-0413ED30,exact,Black Turnstone
+2860,avibase-981CE782,exact,American Oystercatcher
+2870,avibase-BD49DB46,exact,Black Oystercatcher
+2881,avibase-C013A20E,exact,Gray Partridge
+2882,avibase-87CBEBF7,exact,Chukar
+2890,avibase-91CCBC71,exact,Northern Bobwhite
+2920,avibase-171E91FF,exact,Mountain Quail
+2930,avibase-C46EEE59,exact,Scaled Quail
+2940,avibase-F93AC929,exact,California Quail
+2950,avibase-C1ED9F86,exact,Gambel's Quail
+2960,avibase-6A641ED7,exact,Montezuma Quail
+2970,avibase-A55D83A9,exact,Dusky Grouse
+2971,avibase-E4A5B66A,exact,Sooty Grouse
+2973,avibase-8C311F84,exact,Dusky/Sooty Grouse
+2980,avibase-4BCA4FFF,exact,Spruce Grouse
+3000,avibase-6D2B5CDA,exact,Ruffed Grouse
+3010,avibase-6CCEAF5D,exact,Willow Ptarmigan
+3020,avibase-79B161B7,exact,Rock Ptarmigan
+3040,avibase-C53F4940,exact,White-tailed Ptarmigan
+3050,avibase-F59448B7,exact,Greater Prairie-Chicken
+3070,avibase-CFFD1491,exact,Lesser Prairie-Chicken
+3080,avibase-861CBBDA,exact,Sharp-tailed Grouse
+3089,avibase-7071D403,exact,Gunnison Sage-Grouse
+3090,avibase-B7E467E2,exact,Greater Sage-Grouse
+3091,avibase-2FA39DCD,exact,Ring-necked Pheasant
+3095,avibase-A8C34DC9,exact,Indian Peafowl
+3100,avibase-9C5ED06A,exact,Wild Turkey
+3110,avibase-F4F49CCB,exact,Plain Chachalaca
+3120,avibase-31ACA998,exact,Band-tailed Pigeon
+3130,avibase-F8174D40,exact,Red-billed Pigeon
+3131,avibase-BBA263C2,exact,Rock Pigeon
+3140,avibase-5F571C8A,exact,White-crowned Pigeon
+3151,avibase-C8EF4F36,exact,Spotted Dove
+3152,avibase-273A4A2F,exact,African Collared-Dove
+3160,avibase-00124D98,exact,Mourning Dove
+3180,avibase-6141E8C8,exact,White-tipped Dove
+3190,avibase-BFBC73AF,exact,White-winged Dove
+3200,avibase-F9AED548,exact,Common Ground Dove
+3201,avibase-ADD11A5F,exact,Ruddy Ground Dove
+3210,avibase-BFE74235,exact,Inca Dove
+3240,avibase-24F14328,exact,California Condor
+3250,avibase-36B3872D,exact,Turkey Vulture
+3255,avibase-471FF7D2,broad,Black/Turkey Vulture
+3260,avibase-4FF7DE80,exact,Black Vulture
+3270,avibase-1BAC6645,exact,Swallow-tailed Kite
+3271,avibase-DCB3560C,exact,Hook-billed Kite
+3280,avibase-CAA5E106,exact,White-tailed Kite
+3290,avibase-ACFC8EB6,exact,Mississippi Kite
+3300,avibase-6E4430A8,exact,Snail Kite
+3310,avibase-A091D50A,exact,Northern Harrier
+3320,avibase-3B024163,exact,Sharp-shinned Hawk
+3330,avibase-EB98812F,exact,Cooper's Hawk
+3333,avibase-6A133F40,exact,Unidentified Accipiter hawk
+3340,avibase-420850D6,exact,Unspecified Northern Goshawk
+3341,avibase-AE5956D5,exact,American Goshawk
+3350,avibase-FBED1927,exact,Harris's Hawk
+3370,avibase-536A5157,exact,Red-tailed Hawk
+3380,avibase-655FD895,exact,Harlan's Hawk
+3390,avibase-EA4D6C0B,exact,Red-shouldered Hawk
+3400,avibase-597D7DD6,exact,Zone-tailed Hawk
+3410,avibase-72A83836,exact,White-tailed Hawk
+3420,avibase-DE473F42,exact,Swainson's Hawk
+3430,avibase-79F3C681,exact,Broad-winged Hawk
+3440,avibase-81463CC0,exact,Short-tailed Hawk
+3450,avibase-97FDBB06,exact,Common Black Hawk
+3451,avibase-E91E7830,exact,Unidentified Buteo hawk
+3460,avibase-943AA4FB,exact,Gray Hawk
+3470,avibase-90B13ACF,exact,Rough-legged Hawk
+3480,avibase-BA9191BC,exact,Ferruginous Hawk
+3490,avibase-5F8E7CA8,exact,Golden Eagle
+3520,avibase-FED3756C,exact,Bald Eagle
+3540,avibase-E19252A7,exact,Gyrfalcon
+3550,avibase-BBFF0963,exact,Prairie Falcon
+3560,avibase-47E58408,exact,Peregrine Falcon
+3570,avibase-F3DA111C,exact,Merlin
+3590,avibase-5EC5BE3F,exact,Aplomado Falcon
+3600,avibase-20C2214E,exact,American Kestrel
+3620,avibase-CFED276F,exact,Crested Caracara
+3640,avibase-1327AC55,exact,Osprey
+3650,avibase-6B54759B,exact,American Barn Owl
+3660,avibase-FC4D40D2,exact,Long-eared Owl
+3670,avibase-8F123A11,exact,Short-eared Owl
+3680,avibase-BDBB04D5,exact,Barred Owl
+3690,avibase-9B26D30B,exact,Unspecified Spotted Owl
+3700,avibase-FA36ABE5,exact,Great Gray Owl
+3710,avibase-8AB4EAF6,exact,Boreal Owl
+3720,avibase-26BA25EF,exact,Northern Saw-whet Owl
+3730,avibase-A69062C8,exact,Eastern Screech-Owl
+3731,avibase-2E2B24EB,exact,Whiskered Screech-Owl
+3732,avibase-89F8B6F5,exact,Western Screech-Owl
+3734,avibase-80A077C8,exact,Puerto Rican Owl
+3740,avibase-1BF907B6,exact,Flammulated Owl
+3750,avibase-AC8B8FC6,exact,Great Horned Owl
+3760,avibase-5B23B360,exact,Snowy Owl
+3770,avibase-C2018A5D,exact,Northern Hawk Owl
+3780,avibase-B9EE9676,exact,Burrowing Owl
+3790,avibase-8D2303B0,exact,Northern Pygmy-Owl
+3800,avibase-40EB82DA,exact,Ferruginous Pygmy-Owl
+3810,avibase-D74BA965,exact,Elf Owl
+3822,avibase-D17D101A,exact,Budgerigar
+3823,avibase-6B1CFC3C,exact,Rose-ringed Parakeet
+3824,avibase-35810386,exact,Monk Parakeet
+3826,avibase-B1595124,exact,Red-crowned Parrot
+3827,avibase-48539233,exact,White-winged/Yellow-chevroned Parakeet
+3830,avibase-469BC7B8,exact,Smooth-billed Ani
+3840,avibase-C5B34740,exact,Groove-billed Ani
+3850,avibase-DB5DABCF,exact,Greater Roadrunner
+3860,avibase-84F096F7,exact,Mangrove Cuckoo
+3870,avibase-0CF12F81,exact,Yellow-billed Cuckoo
+3875,avibase-A32C8A48,exact,Yellow-billed/Black-billed Cuckoo
+3880,avibase-41E9F54B,exact,Black-billed Cuckoo
+3890,avibase-C5BEA9D9,exact,Elegant Trogon
+3900,avibase-3558066B,exact,Belted Kingfisher
+3901,avibase-5EFB075F,exact,Ringed Kingfisher
+3910,avibase-ED7D6741,exact,Green Kingfisher
+3920,avibase-EF4617E8,exact,Unidentified woodpecker
+3930,avibase-9D06AF89,exact,Hairy Woodpecker
+3940,avibase-1B2A6386,exact,Downy Woodpecker
+3950,avibase-0BFCAE79,exact,Red-cockaded Woodpecker
+3960,avibase-2CE418F2,exact,Ladder-backed Woodpecker
+3970,avibase-FA087E52,exact,Nuttall's Woodpecker
+3975,avibase-0DA5CC35,exact,Arizona Woodpecker
+3990,avibase-6C74415D,exact,White-headed Woodpecker
+4000,avibase-6BDADC9C,exact,Black-backed Woodpecker
+4010,avibase-6D2680D0,exact,American Three-toed Woodpecker
+4020,avibase-9BE68BD3,exact,Yellow-bellied Sapsucker
+4021,avibase-20F4B01D,exact,Red-naped Sapsucker
+4022,avibase-CBAD2EBE,exact,Unidentified sapsucker
+4030,avibase-52F63879,exact,Red-breasted Sapsucker
+4040,avibase-28A4DA76,exact,Williamson's Sapsucker
+4050,avibase-00635FF9,exact,Pileated Woodpecker
+4060,avibase-448D91B7,exact,Red-headed Woodpecker
+4070,avibase-7E327303,exact,Acorn Woodpecker
+4080,avibase-E7C9A1F5,exact,Lewis's Woodpecker
+4090,avibase-078557F2,exact,Red-bellied Woodpecker
+4100,avibase-88C719E5,exact,Golden-fronted Woodpecker
+4110,avibase-377525FA,exact,Gila Woodpecker
+4120,avibase-6B7F47D8,exact,Yellow-shafted Flicker
+4123,avibase-03C21CAF,exact,Flicker Intergrade
+4124,avibase-FF9D71AF,exact,Unspecified Northern Flicker
+4125,avibase-03C21CAF,exact,Yellow-shafted x Red-shafted Flicker
+4130,avibase-6CC34F06,exact,Red-shafted Flicker
+4140,avibase-28E5D551,exact,Gilded Flicker
+4160,avibase-8D3E8871,exact,Chuck-will's-widow
+4171,avibase-1A09655B,exact,Eastern Whip-poor-will
+4172,avibase-CED2468C,exact,Mexican Whip-poor-will
+4180,avibase-D621FFC6,exact,Common Poorwill
+4190,avibase-F2CB69EC,exact,Common Pauraque
+4200,avibase-24E39ACD,exact,Common Nighthawk
+4201,avibase-E025D440,exact,Antillean Nighthawk
+4205,avibase-C4D1A92F,broad,Lesser/Common Nighthawk
+4206,avibase-69119F8C,exact,Common/Antillean Nighthawk
+4210,avibase-9690689D,exact,Lesser Nighthawk
+4220,avibase-7FB66FEB,exact,Black Swift
+4230,avibase-C3AD1AFF,exact,Chimney Swift
+4240,avibase-1775ED98,exact,Vaux's Swift
+4250,avibase-B401C2DD,exact,White-throated Swift
+4260,avibase-29019748,exact,Rivoli's Hummingbird
+4270,avibase-97FB2BC9,exact,Blue-throated Mountain-gem
+4271,avibase-B9BA2058,exact,Mexican Violetear
+4280,avibase-DEC3D8D0,exact,Ruby-throated Hummingbird
+4290,avibase-4BB4F257,exact,Black-chinned Hummingbird
+4295,avibase-C4913FA0,exact,Ruby-throated/Black-chinned Hummingbird
+4300,avibase-145F1116,exact,Costa's Hummingbird
+4310,avibase-42393721,exact,Anna's Hummingbird
+4320,avibase-AFBD5A5F,exact,Broad-tailed Hummingbird
+4330,avibase-1E1B6D19,exact,Rufous Hummingbird
+4335,avibase-E2AD7435,exact,Rufous/Allen's Hummingbird
+4340,avibase-C25794D5,exact,Allen's Hummingbird
+4360,avibase-5816834E,exact,Calliope Hummingbird
+4370,avibase-AB658C2D,exact,Lucifer Hummingbird
+4390,avibase-76D9954B,exact,Buff-bellied Hummingbird
+4391,avibase-824C89C3,exact,Violet-crowned Hummingbird
+4402,avibase-868D4D43,exact,Unidentified hummingbird
+4410,avibase-C29BA985,exact,Broad-billed Hummingbird
+4411,avibase-D7CCEB96,exact,Rose-throated Becard
+4420,avibase-A2510EF4,exact,Fork-tailed Flycatcher
+4430,avibase-6F65F82B,exact,Scissor-tailed Flycatcher
+4440,avibase-082D833C,exact,Eastern Kingbird
+4447,avibase-F52E24DC,exact,Cassin's/Western Kingbird
+4450,avibase-F5388B5E,exact,Gray Kingbird
+4451,avibase-097B0525,exact,Thick-billed Kingbird
+4460,avibase-BB6B236F,exact,Tropical Kingbird
+4461,avibase-0A76713F,exact,Couch's Kingbird
+4462,avibase-329E4F90,exact,Tropical/Couch's Kingbird
+4470,avibase-2281F1C7,exact,Western Kingbird
+4480,avibase-178B8955,exact,Cassin's Kingbird
+4490,avibase-9C883C7B,exact,Great Kiskadee
+4510,avibase-9DBB70D5,exact,Sulphur-bellied Flycatcher
+4520,avibase-8D6D5F2B,exact,Great Crested Flycatcher
+4530,avibase-FC9E06A0,exact,Brown-crested Flycatcher
+4540,avibase-E0A04985,exact,Ash-throated Flycatcher
+4550,avibase-3D57A982,exact,Dusky-capped Flycatcher
+4560,avibase-62CA2AF8,exact,Eastern Phoebe
+4570,avibase-28669A3D,exact,Say's Phoebe
+4580,avibase-B182DED2,exact,Black Phoebe
+4590,avibase-951C150C,exact,Olive-sided Flycatcher
+4600,avibase-4CAD4149,exact,Greater Pewee
+4610,avibase-9891BF73,exact,Eastern Wood-Pewee
+4620,avibase-F6CA75F0,exact,Western Wood-Pewee
+4630,avibase-7B0669CB,exact,Yellow-bellied Flycatcher
+4640,avibase-6FD04659,exact,Cordilleran Flycatcher
+4641,avibase-44A20283,exact,Pacific-slope Flycatcher
+4642,avibase-B12B8816,exact,Cordilleran/Pacific-slope Flycatcher
+4649,avibase-B12B8816,exact,Western Flycatcher
+4650,avibase-2778A3F4,exact,Acadian Flycatcher
+4660,avibase-5BC4E0EF,exact,Willow Flycatcher
+4661,avibase-33808812,exact,Alder Flycatcher
+4665,avibase-92771AAF,exact,Alder/Willow Flycatcher
+4669,avibase-92771AAF,exact,Traill's Flycatcher; number not confirmed by the BBL
+4670,avibase-F5837054,exact,Least Flycatcher
+4679,avibase-A1F323F5,exact,Unidentified Empidonax flycatcher
+4680,avibase-1EB2595E,exact,Hammond's Flycatcher
+4689,avibase-22909A77,exact,Hammond's/Dusky Flycatcher
+4690,avibase-499FFF98,exact,Dusky Flycatcher
+4691,avibase-DACF7A98,exact,Gray Flycatcher
+4700,avibase-58AC300F,exact,Buff-breasted Flycatcher
+4710,avibase-1456993D,exact,Vermilion Flycatcher
+4720,avibase-FD5DACEE,exact,Northern Beardless-Tyrannulet
+4722,avibase-93E59B5B,exact,Small-billed Elaenia
+4730,avibase-ED2AC04E,exact,Eurasian Skylark
+4740,avibase-FC0A1D95,exact,Horned Lark
+4750,avibase-640D71AA,exact,Black-billed Magpie
+4760,avibase-538A9CA7,exact,Yellow-billed Magpie
+4770,avibase-1DA430B8,exact,Blue Jay
+4780,avibase-2225D685,exact,Steller's Jay
+4790,avibase-D78D24B9,exact,Florida Scrub-Jay
+4810,avibase-D9741E94,exact,Unspecified Western Scrub-Jay
+4811,avibase-0B136C63,exact,Island Scrub-Jay
+4812,avibase-151C2B3F,exact,California Scrub-Jay
+4813,avibase-EC9E9745,exact,Woodhouse's Scrub-Jay
+4820,avibase-56B8CE7A,exact,Mexican Jay
+4830,avibase-361B447A,exact,Green Jay
+4840,avibase-69A6E32F,exact,Canada Jay
+4860,avibase-B9B272F4,exact,Common Raven
+4865,avibase-F00CC288,broad,Chihuahuan/Common Raven
+4870,avibase-F3B84E07,exact,Chihuahuan Raven
+4880,avibase-69544B59,exact,American Crow
+4881,avibase-C80340E4,exact,American/Fish Crow
+4882,avibase-69544B59,exact,American/Northwestern Crow
+4890,avibase-2F784967,exact,Northwestern Crow
+4900,avibase-43E56D2C,exact,Fish Crow
+4910,avibase-D1FC2D6B,exact,Clark's Nutcracker
+4920,avibase-A6905B3C,exact,Pinyon Jay
+4930,avibase-94A44032,exact,European Starling
+4932,avibase-F23A2F38,exact,Common Myna
+4940,avibase-F845062F,exact,Bobolink
+4950,avibase-1E1AB415,exact,Brown-headed Cowbird
+4955,avibase-345975FA,exact,Bronzed/Brown-headed Cowbird
+4960,avibase-D8310D39,exact,Bronzed Cowbird
+4961,avibase-AA779804,exact,Shiny Cowbird
+4970,avibase-3E2D0C9B,exact,Yellow-headed Blackbird
+4980,avibase-C86D078E,exact,Red-winged Blackbird
+5000,avibase-80285D5C,exact,Tricolored Blackbird
+5010,avibase-8CD66855,exact,Eastern Meadowlark
+5011,avibase-4A5B4883,exact,Western Meadowlark
+5012,avibase-7D31DA28,exact,Eastern/Western Meadowlark
+5013,avibase-F707BD5F,exact,Chihuahuan Meadowlark
+5030,avibase-13B1B968,exact,Audubon's Oriole
+5031,avibase-1F87083D,exact,Altamira Oriole
+5032,avibase-D8B8C2B9,exact,Spot-breasted Oriole
+5040,avibase-9EE6D524,exact,Scott's Oriole
+5050,avibase-526A3692,exact,Hooded Oriole
+5060,avibase-000482C9,exact,Orchard Oriole
+5070,avibase-5110842F,exact,Baltimore Oriole
+5077,avibase-669BEE87,exact,Bullock's/Baltimore Oriole
+5078,avibase-E4AC2A2E,exact,Bullock's x Baltimore Oriole hybrid
+5080,avibase-7E65A952,exact,Bullock's Oriole
+5090,avibase-5F77FED5,exact,Rusty Blackbird
+5100,avibase-EA5E858A,exact,Brewer's Blackbird
+5110,avibase-8BBB3255,exact,Common Grackle
+5120,avibase-5CBA3391,exact,Great-tailed Grackle
+5130,avibase-EF47E15D,exact,Boat-tailed Grackle
+5135,avibase-C7E3FFDA,exact,Boat-tailed/Great-tailed Grackle
+5140,avibase-C6B5497C,exact,Evening Grosbeak
+5150,avibase-83AC4DAD,exact,Pine Grosbeak
+5170,avibase-B4EE123D,exact,Purple Finch
+5180,avibase-AC1E519F,exact,Cassin's Finch
+5190,avibase-89431E9F,exact,House Finch
+5195,avibase-28204FB9,exact,Purple/Cassin's/House Finch
+5210,avibase-135564AA,exact,Red Crossbill
+5212,avibase-DF660782,exact,Cassia/Red Crossbill
+5220,avibase-80C297E6,exact,White-winged Crossbill
+5225,avibase-30D040FE,broad,Red/White-winged Crossbill
+5240,avibase-029491CD,exact,Gray-crowned Rosy-Finch
+5250,avibase-A8F0BE19,exact,Black Rosy-Finch
+5260,avibase-0B90527D,exact,Brown-capped Rosy-Finch
+5261,avibase-59353A05,exact,European Goldfinch
+5270,avibase-D23A3F75,exact,Hoary Redpoll
+5275,avibase-D988A657,exact,Common/Hoary Redpoll
+5276,avibase-B6C8DDB2,exact,Redpoll
+5280,avibase-A2BB98A9,exact,Common Redpoll
+5290,avibase-C9ABA616,exact,American Goldfinch
+5300,avibase-CD5C21CA,exact,Lesser Goldfinch
+5310,avibase-C27D9E26,exact,Lawrence's Goldfinch
+5330,avibase-B48335B1,exact,Pine Siskin
+5340,avibase-9BEBC025,exact,Snow Bunting
+5360,avibase-3534E4CE,exact,Lapland Longspur
+5370,avibase-D307C9A0,exact,Smith's Longspur
+5380,avibase-B64C1B1D,exact,Chestnut-collared Longspur
+5390,avibase-61E5A0E3,exact,McCown's Longspur
+5400,avibase-3647E146,exact,Vesper Sparrow
+5420,avibase-31CE00C7,exact,Savannah Sparrow
+5450,avibase-67EFC061,exact,Baird's Sparrow
+5460,avibase-5BFFE091,exact,Grasshopper Sparrow
+5470,avibase-CDA2F827,exact,Henslow's Sparrow
+5480,avibase-B656B15D,exact,LeConte's Sparrow
+5490,avibase-79C9C8C4,exact,Saltmarsh Sparrow
+5491,avibase-727D994F,exact,Nelson's Sparrow
+5499,avibase-48938DFC,exact,Unidentified Sharp-tailed Sparrow
+5500,avibase-0F81304F,exact,Seaside Sparrow
+5520,avibase-78509A5D,exact,Lark Sparrow
+5530,avibase-DDAF0666,exact,Harris's Sparrow
+5540,avibase-8601A467,exact,Unspecified White-crowned Sparrow
+5541,avibase-873DDCD2,exact,Eastern White-crowned Sparrow
+5546,avibase-9D921D07,exact,Mountain White-crowned Sparrow
+5547,avibase-9D5921BF,exact,Puget Sound White-crowned Sparrow
+5550,avibase-DCA59B9B,exact,Gambel's White-crowned Sparrow
+5560,avibase-DCFA4CBC,exact,Nuttall's White-crowned Sparrow
+5570,avibase-BD61BDEC,exact,Golden-crowned Sparrow
+5580,avibase-39BD9FF2,exact,White-throated Sparrow
+5590,avibase-2A86F9C9,exact,American Tree Sparrow
+5600,avibase-37E9CCDA,exact,Chipping Sparrow
+5610,avibase-486265CF,exact,Clay-colored Sparrow
+5620,avibase-29967541,exact,Brewer's Sparrow
+5630,avibase-E23F6DE0,exact,Field Sparrow
+5650,avibase-ECC32BD0,exact,Black-chinned Sparrow
+5660,avibase-281ADD9E,exact,White-winged Junco
+5670,avibase-7C3C67B0,exact,Slate-colored Junco
+5671,avibase-F52F581B,exact,Oregon Junco
+5672,avibase-14244BD3,exact,Pink-sided Junco
+5677,avibase-05FF3C9B,exact,Unspecified Dark-eyed Junco
+5680,avibase-14244BD3,exact,Pink-sided Junco; number of the Breeding Bird Survey; the BBL has 5672
+5690,avibase-D068B5FE,exact,Gray-headed Junco
+5700,avibase-D552A818,exact,Yellow-eyed Junco
+5730,avibase-A0F29F1E,exact,Black-throated Sparrow
+5738,avibase-55572EBE,exact,Sagebrush Sparrow
+5739,avibase-87878948,exact,Bell's Sparrow
+5740,avibase-81ED2EDB,exact,Sagebrush/Bell's Sparrow
+5750,avibase-DAD22BB6,exact,Bachman's Sparrow
+5760,avibase-F4C9CD76,exact,Botteri's Sparrow
+5780,avibase-B58AFD6E,exact,Cassin's Sparrow
+5790,avibase-FC84F301,exact,Rufous-winged Sparrow
+5800,avibase-7784B060,exact,Rufous-crowned Sparrow
+5810,avibase-A5F09E05,exact,Song Sparrow
+5830,avibase-AF49F890,exact,Lincoln's Sparrow
+5840,avibase-4E192262,exact,Swamp Sparrow
+5850,avibase-3A7B1F59,exact,Fox Sparrow
+5860,avibase-EF18C1EC,exact,Olive Sparrow
+5870,avibase-6090278A,exact,Eastern Towhee
+5871,avibase-D994DDC9,exact,Spotted/Eastern Towhee
+5880,avibase-58E25701,exact,Spotted Towhee
+5900,avibase-45D829B3,exact,Green-tailed Towhee
+5910,avibase-FE69A9C4,exact,Canyon Towhee
+5911,avibase-B745D852,exact,California Towhee
+5920,avibase-2C9B6D93,exact,Abert's Towhee
+5930,avibase-4E74AE22,exact,Northern Cardinal
+5935,avibase-7C4D2002,exact,Northern Cardinal/Pyrrhuloxia
+5940,avibase-DE21A6BE,exact,Pyrrhuloxia
+5950,avibase-7C2FCB13,exact,Rose-breasted Grosbeak
+5960,avibase-824361E5,exact,Black-headed Grosbeak
+5970,avibase-A7A75EA1,exact,Blue Grosbeak
+5980,avibase-043F337A,exact,Indigo Bunting
+5986,avibase-E51DF78E,exact,Lazuli x Indigo Bunting hybrid
+5990,avibase-9F67F3AF,exact,Lazuli Bunting
+6000,avibase-1680EFDE,exact,Varied Bunting
+6010,avibase-0BDB87DE,exact,Painted Bunting
+6040,avibase-592E58CE,exact,Dickcissel
+6050,avibase-938C5572,exact,Lark Bunting
+6070,avibase-0ADA5F17,exact,Western Tanager
+6080,avibase-42101632,exact,Scarlet Tanager
+6090,avibase-083E787F,exact,Hepatic Tanager
+6100,avibase-891798D9,exact,Summer Tanager
+6110,avibase-ACB9D1C6,exact,Purple Martin
+6120,avibase-F5C181CA,exact,Cliff Swallow
+6121,avibase-79A1EDEC,exact,Cave Swallow
+6122,avibase-1FF67C01,exact,Cave/Cliff Swallow
+6130,avibase-58C502EA,exact,Barn Swallow
+6140,avibase-BBA2F9DF,exact,Tree Swallow
+6150,avibase-75DC49AD,exact,Violet-green Swallow
+6160,avibase-94A1C447,exact,Bank Swallow
+6170,avibase-2C1981BB,exact,Northern Rough-winged Swallow
+6180,avibase-AEF821EC,exact,Bohemian Waxwing
+6185,avibase-F3E0CC20,exact,Cedar/Bohemian Waxwing
+6190,avibase-9437D635,exact,Cedar Waxwing
+6200,avibase-BD929CBC,exact,Phainopepla
+6210,avibase-76158864,exact,Northern Shrike
+6220,avibase-36171C2B,exact,Loggerhead Shrike
+6230,avibase-F57ECDC5,exact,Black-whiskered Vireo
+6240,avibase-847717E2,exact,Red-eyed Vireo
+6260,avibase-447A1BA5,exact,Philadelphia Vireo
+6270,avibase-66AA469C,exact,Warbling Vireo; the species before it was split
+6280,avibase-F8DDF6A6,exact,Yellow-throated Vireo
+6290,avibase-95DB0943,exact,Blue-headed Vireo
+6291,avibase-EB0CD5DC,exact,Cassin's Vireo
+6292,avibase-1BB9C864,exact,Plumbeous Vireo
+6295,avibase-8BCF6096,exact,Cassin's/Blue-headed Vireo
+6296,avibase-0CED1210,exact,Plumbeous/Cassin's Vireo
+6300,avibase-DEFD8414,exact,Black-capped Vireo
+6310,avibase-D97F93CC,exact,White-eyed Vireo
+6320,avibase-1BDF5C00,exact,Hutton's Vireo
+6330,avibase-C3168495,exact,Bell's Vireo
+6340,avibase-48DBE76D,exact,Gray Vireo
+6360,avibase-4D207AF6,exact,Black-and-white Warbler
+6370,avibase-4D08EE7E,exact,Prothonotary Warbler
+6380,avibase-D3624203,exact,Swainson's Warbler
+6390,avibase-295C4CD6,exact,Worm-eating Warbler
+6410,avibase-B617FE7D,exact,Blue-winged Warbler
+6412,avibase-6ECE73F4,exact,Brewster's Warbler
+6413,avibase-362AF07B,exact,Lawrence's Warbler
+6420,avibase-83F326C8,exact,Golden-winged Warbler
+6430,avibase-E8EB3C96,exact,Lucy's Warbler
+6440,avibase-A97F14D0,exact,Virginia's Warbler
+6450,avibase-183E5F90,exact,Nashville Warbler
+6460,avibase-FFF61080,exact,Orange-crowned Warbler
+6470,avibase-D204A930,exact,Tennessee Warbler
+6480,avibase-41062654,exact,Northern Parula
+6490,avibase-4926BC8C,exact,Tropical Parula
+6500,avibase-DB20CB6B,exact,Cape May Warbler
+6510,avibase-9D945327,exact,Olive Warbler
+6520,avibase-A6C0C4A9,close,Yellow Warbler; the species before it was split
+6540,avibase-67B455A7,exact,Black-throated Blue Warbler
+6550,avibase-524C7116,exact,"Myrtle Warbler; Memo 109 prints 6570, which is Magnolia Warbler"
+6556,avibase-BC5A9498,exact,Unspecified Yellow-rumped Warbler
+6560,avibase-631CB970,exact,Audubon's Warbler
+6570,avibase-1E82CE1E,exact,Magnolia Warbler
+6580,avibase-D00EC2C9,exact,Cerulean Warbler
+6590,avibase-7AB1229B,exact,Chestnut-sided Warbler
+6600,avibase-10C601D3,exact,Bay-breasted Warbler
+6610,avibase-544A5E6B,exact,Blackpoll Warbler
+6620,avibase-4168AF09,exact,Blackburnian Warbler
+6630,avibase-136451CF,exact,Yellow-throated Warbler
+6640,avibase-946DCF53,exact,Grace's Warbler
+6650,avibase-6B7A93C5,exact,Black-throated Gray Warbler
+6660,avibase-8A35BFD6,exact,Golden-cheeked Warbler
+6670,avibase-9FFEDE99,exact,Black-throated Green Warbler
+6680,avibase-F6C6C3F7,exact,Townsend's Warbler
+6685,avibase-7E4407ED,exact,Townsend's/Hermit Warbler
+6686,avibase-6075B0D6,exact,Townsend's x Hermit Warbler hybrid
+6690,avibase-0EB07C12,exact,Hermit Warbler
+6700,avibase-B9A2B7CC,exact,Kirtland's Warbler
+6710,avibase-6283E61E,exact,Pine Warbler
+6720,avibase-BFE4314B,exact,Western Palm Warbler
+6721,avibase-4AAEF549,exact,Unspecified Palm Warbler
+6729,avibase-90B0892B,exact,Yellow Palm Warbler
+6730,avibase-E36325FA,exact,Prairie Warbler
+6740,avibase-CEA5B6AA,exact,Ovenbird
+6750,avibase-709AF716,exact,Northern Waterthrush
+6760,avibase-7AB0F3A4,exact,Louisiana Waterthrush
+6770,avibase-8C105C3C,exact,Kentucky Warbler
+6780,avibase-0B23929D,exact,Connecticut Warbler
+6790,avibase-1A0096F2,exact,Mourning Warbler
+6800,avibase-85106518,exact,MacGillivray's Warbler
+6810,avibase-BA4C8A02,exact,Common Yellowthroat
+6830,avibase-734C73A9,exact,Yellow-breasted Chat
+6840,avibase-15EB3000,exact,Hooded Warbler
+6850,avibase-1F09CCCC,exact,Wilson's Warbler
+6860,avibase-F2D675AF,exact,Canada Warbler
+6870,avibase-BED38F50,exact,American Redstart
+6880,avibase-3255D987,exact,Painted Redstart
+6882,avibase-240E3390,exact,House Sparrow
+6883,avibase-C22FBF8D,exact,Eurasian Tree Sparrow
+6900,avibase-B18D3F08,exact,Red-faced Warbler
+6940,avibase-400E032C,exact,White Wagtail
+6960,avibase-5487B650,exact,Eastern Yellow Wagtail
+6970,avibase-CDA2E56B,exact,American Pipit
+6990,avibase-319D044A,exact,Red-throated Pipit
+7000,avibase-BF380B5D,exact,Sprague's Pipit
+7010,avibase-A5EC8BF5,exact,American Dipper
+7020,avibase-F6DF700B,exact,Sage Thrasher
+7030,avibase-7EFF698D,exact,Northern Mockingbird
+7031,avibase-38C451EA,exact,Bahama Mockingbird
+7040,avibase-95B77F08,exact,Gray Catbird
+7050,avibase-C8F9F2D0,exact,Brown Thrasher
+7060,avibase-6CB9F53A,exact,Long-billed Thrasher
+7070,avibase-033B53E6,exact,Curve-billed Thrasher
+7080,avibase-E866F8FA,exact,Bendire's Thrasher
+7100,avibase-20748450,exact,California Thrasher
+7110,avibase-6DF504ED,exact,LeConte's Thrasher
+7120,avibase-F4EE41F5,exact,Crissal Thrasher
+7130,avibase-891F222F,exact,Cactus Wren
+7150,avibase-76DF73A9,exact,Rock Wren
+7170,avibase-EAD14427,exact,Canyon Wren
+7180,avibase-CB5469E1,exact,Carolina Wren
+7190,avibase-603194D3,exact,Bewick's Wren
+7210,avibase-46A74E57,close,Unidentified House Wren; the house wrens before the split
+7211,avibase-A4F5C5C8,exact,Northern House Wren
+7220,avibase-AA0B316D,exact,Pacific/Winter Wren
+7221,avibase-CF5B7A9D,exact,Pacific Wren
+7222,avibase-C757BD95,exact,Winter Wren
+7240,avibase-43D33E03,exact,Sedge Wren
+7250,avibase-787E0536,exact,Marsh Wren; the species before it was split
+7260,avibase-BAC33609,exact,Brown Creeper
+7270,avibase-19CCBBD2,exact,White-breasted Nuthatch
+7280,avibase-0716A71C,exact,Red-breasted Nuthatch
+7290,avibase-AD7F307B,exact,Brown-headed Nuthatch
+7300,avibase-BD0914CB,exact,Pygmy Nuthatch
+7310,avibase-B488AB70,exact,Tufted Titmouse
+7315,avibase-1803B9B4,exact,Tufted/Black-crested Titmouse
+7320,avibase-66698D9B,exact,Black-crested Titmouse
+7330,avibase-715D4DDE,exact,Oak Titmouse
+7331,avibase-E366AB90,exact,Juniper Titmouse
+7332,avibase-8F420E07,exact,Oak/Juniper Titmouse
+7340,avibase-4CB87DBB,exact,Bridled Titmouse
+7350,avibase-B1F0CC82,exact,Black-capped Chickadee
+7351,avibase-AADA059D,broad,Unidentified western chickadee
+7352,avibase-F648AB60,exact,Carolina/Black-capped Chickadee
+7353,avibase-AF8ECBA5,exact,Black-capped/Mountain Chickadee
+7354,avibase-AADA059D,broad,Black-capped/Boreal Chickadee
+7360,avibase-F941AAD3,exact,Carolina Chickadee
+7370,avibase-E0270E9E,exact,Mexican Chickadee
+7380,avibase-DE0971C1,exact,Mountain Chickadee
+7400,avibase-68887DE7,exact,Boreal Chickadee
+7410,avibase-FF592882,exact,Chestnut-backed Chickadee
+7420,avibase-989B57D8,exact,Wrentit
+7430,avibase-AE37ED4D,exact,Bushtit
+7460,avibase-A5EFA84D,exact,Verdin
+7470,avibase-ECFC7E6C,exact,Arctic Warbler
+7480,avibase-154BCCAE,exact,Golden-crowned Kinglet
+7490,avibase-B60B1166,exact,Ruby-crowned Kinglet
+7510,avibase-A15C5071,exact,Blue-gray Gnatcatcher
+7520,avibase-C05CE29C,exact,Black-tailed Gnatcatcher
+7530,avibase-A0015FD7,exact,California Gnatcatcher
+7539,avibase-F5C82ACF,broad,Blue-gray/Black-tailed Gnatcatcher
+7540,avibase-5459228D,exact,Townsend's Solitaire
+7550,avibase-8E1D9327,exact,Wood Thrush
+7560,avibase-0B8F4EE6,exact,Veery
+7570,avibase-B904BB22,exact,Gray-cheeked Thrush
+7571,avibase-5E1BED9D,exact,Bicknell's Thrush
+7580,avibase-E53FC25C,exact,Swainson's Thrush
+7590,avibase-B01E8BD4,exact,Hermit Thrush
+7610,avibase-D77E4B41,exact,American Robin
+7630,avibase-58312873,exact,Varied Thrush
+7640,avibase-AFD6FD81,exact,Bluethroat
+7650,avibase-DF526047,exact,Northern Wheatear
+7660,avibase-A8347C7D,exact,Eastern Bluebird
+7670,avibase-AC2B812A,exact,Western Bluebird
+7680,avibase-97B870B4,exact,Mountain Bluebird
+8110,avibase-6D4F72B1,exact,Scaly-breasted Munia
+8546,avibase-E6536E4E,exact,Kelp Gull
+8670,avibase-A7119ADF,exact,Eastern Wattled Honeyeater
+8680,avibase-45B5DE59,exact,Micronesian Myzomela
+8690,avibase-2F3E70A0,exact,Micronesian Rufous Fantail
+8790,avibase-18B6E8CF,exact,Pohnpei Kingfisher
+8791,avibase-4D9CF8EC,exact,Guam Kingfisher
+8880,avibase-F8E58F0F,exact,Mariana Swiftlet
+ABDU,avibase-C732CB10,exact,American Black Duck
+ABFL,avibase-585D0B1A,exact,Asian Brown Flycatcher; code not confirmed by the BBL
+ABMH,avibase-43C9473C,exact,American Black Duck x Mallard hybrid; code not confirmed by the BBL
+ABOW,avibase-6B54759B,exact,American Barn Owl
+ABTO,avibase-2C9B6D93,exact,Abert's Towhee
+ACFL,avibase-2778A3F4,exact,Acadian Flycatcher
+ACGO,avibase-90B3F5BB,exact,Aleutian Cackling Goose
+ACWO,avibase-7E327303,exact,Acorn Woodpecker
+ADWA,avibase-43F4D735,exact,Adelaide's Warbler; code not confirmed by the BBL
+AFCD,avibase-273A4A2F,exact,African Collared-Dove
+AFOW,avibase-ECC6B122,exact,Ashy-faced Owl; code not confirmed by the BBL
+AFSI,avibase-FC6A9CD0,exact,African Silverbill; code not confirmed by the BBL
+AGHE,avibase-86095930,exact,Agami Heron; code not confirmed by the BBL
+AGOS,avibase-AE5956D5,exact,American Goshawk
+AGWT,avibase-DE24B98D,exact,American Green-winged Teal
+AHGU,avibase-60F32AF8,exact,American Herring Gull; code not confirmed by the BBL
+AHJA,avibase-F87415DC,exact,Azure-hooded Jay; code not confirmed by the BBL
+AISP,avibase-B57A7ED2,exact,Ainley's Storm-Petrel; code not confirmed by the BBL
+AKEK,avibase-0F8900D1,exact,Akekee; code not confirmed by the BBL
+AKIA,avibase-DDE78CC9,exact,Akiapolaau; code not confirmed by the BBL
+AKIK,avibase-2CFFFB8A,exact,Akikiki; code not confirmed by the BBL
+AKLW,avibase-452A307F,exact,Arctic/Kamchatka Leaf Warbler; code not confirmed by the BBL
+AKOH,avibase-A643D860,exact,Akohekohe; code not confirmed by the BBL
+ALFL,avibase-33808812,exact,Alder Flycatcher
+ALHU,avibase-C25794D5,exact,Allen's Hummingbird
+ALOR,avibase-1F87083D,exact,Altamira Oriole
+ALSW,avibase-FA1CAD29,exact,Alpine Swift; code not confirmed by the BBL
+ALTE,avibase-BEE4F34A,exact,Aleutian Tern
+ALYE,avibase-AF830626,exact,Altamira Yellowthroat; code not confirmed by the BBL
+AMAU,avibase-09CC6AEA,exact,Amaui; code not confirmed by the BBL
+AMAV,avibase-8EB0C1FA,exact,American Avocet
+AMBI,avibase-13E9F9B4,exact,American Bittern
+AMCO,avibase-4FB248BA,exact,American Coot
+AMCR,avibase-69544B59,exact,American Crow
+AMDI,avibase-A5EC8BF5,exact,American Dipper
+AMFL,avibase-E3FF6313,exact,American Flamingo; code not confirmed by the BBL
+AMGO,avibase-C9ABA616,exact,American Goldfinch
+AMGP,avibase-2143A852,exact,American Golden-Plover
+AMHU,avibase-62AFA922,exact,Amazilia Hummingbird; code not confirmed by the BBL
+AMKE,avibase-20C2214E,exact,American Kestrel
+AMKI,avibase-331DC00B,exact,Amazon Kingfisher; code not confirmed by the BBL
+AMOY,avibase-981CE782,exact,American Oystercatcher
+AMPI,avibase-CDA2E56B,exact,American Pipit
+AMRE,avibase-BED38F50,exact,American Redstart
+AMRO,avibase-D77E4B41,exact,American Robin
+AMWI,avibase-D201EB72,exact,American Wigeon
+AMWO,avibase-F4829920,exact,American Woodcock
+ANCH,avibase-47928606,exact,Antillean Crested Hummingbird; code not confirmed by the BBL
+ANHI,avibase-FBDAE86A,exact,Anhinga
+ANHU,avibase-42393721,exact,Anna's Hummingbird
+ANIA,avibase-55DDF05C,exact,Anianiau; code not confirmed by the BBL
+ANMU,avibase-ACA4FEFE,exact,Ancient Murrelet
+ANNI,avibase-E025D440,exact,Antillean Nighthawk
+ANPI,avibase-72680E64,exact,Antillean Piculet; code not confirmed by the BBL
+ANPS,avibase-C2077AD8,exact,Antillean Palm-Swift; code not confirmed by the BBL
+ANSI,avibase-326347A8,exact,Antillean Siskin; code not confirmed by the BBL
+APAP,avibase-374CF449,exact,Apapane; code not confirmed by the BBL
+APFA,avibase-5EC5BE3F,exact,Aplomado Falcon
+APKI,avibase-A08C5C06,exact,American Pygmy Kingfisher; code not confirmed by the BBL
+ARLO,avibase-CA5852BE,exact,Arctic Loon
+ARRW,avibase-1C941B1C,exact,Arrowhead Warbler; code not confirmed by the BBL
+ARTA,avibase-62E26A11,exact,Azure-rumped Tanager; code not confirmed by the BBL
+ARTE,avibase-BDC5CF80,exact,Arctic Tern
+ARWA,avibase-ECFC7E6C,exact,Arctic Warbler
+ARWO,avibase-0DA5CC35,exact,Arizona Woodpecker
+ASRF,avibase-B150BF7F,exact,Asian Rosy-Finch; code not confirmed by the BBL
+ASSP,avibase-04B43245,exact,Ashy Storm-Petrel; code not confirmed by the BBL
+ATBR,avibase-81A40D31,exact,Atlantic Brant; code not confirmed by the BBL
+ATCH,avibase-C6F07B0B,exact,Ashy-throated Chlorospingus; code not confirmed by the BBL
+ATFL,avibase-E0A04985,exact,Ash-throated Flycatcher
+ATGR,avibase-5B2C899D,exact,Atitlan Grebe; code not confirmed by the BBL
+ATMG,avibase-474AA2CF,exact,Amethyst-throated Mountain-gem; code not confirmed by the BBL
+ATPU,avibase-2771624B,exact,Atlantic Puffin
+ATSP,avibase-2A86F9C9,exact,American Tree Sparrow
+ATTW,avibase-6D2680D0,exact,American Three-toed Woodpecker
+AUOR,avibase-13B1B968,exact,Audubon's Oriole
+AUSH,avibase-06C36D41,exact,Sargasso Shearwater; replaced or other code
+AUWA,avibase-631CB970,exact,Audubon's Warbler
+AWPE,avibase-866903B9,exact,American White Pelican
+AZCH,avibase-822E745E,exact,Azure-crowned Hummingbird; code not confirmed by the BBL
+AZGA,avibase-1CE84B66,exact,Azure Gallinule; code not confirmed by the BBL
+AZRA,avibase-8C41ABD3,exact,Aztec Rail; code not confirmed by the BBL
+AZTH,avibase-2C57FFF5,exact,Aztec Thrush; code not confirmed by the BBL
+BAAN,avibase-484E85E3,exact,Barred Antshrike; code not confirmed by the BBL
+BABE,avibase-69B72BD0,exact,Barred Becard; code not confirmed by the BBL
+BABU,avibase-AA768553,exact,Barbados Bullfinch; code not confirmed by the BBL
+BABW,avibase-DA03B16F,exact,Band-backed Wren; code not confirmed by the BBL
+BACA,avibase-49788670,exact,Bare-crowned Antbird; code not confirmed by the BBL
+BACS,avibase-DAD22BB6,exact,Bachman's Sparrow
+BAEA,avibase-FED3756C,exact,Bald Eagle
+BAFA,avibase-EF9568DE,exact,Bat Falcon; code not confirmed by the BBL
+BAFF,avibase-846E1C25,exact,Barred Forest-Falcon; code not confirmed by the BBL
+BAGO,avibase-9456DEDF,exact,Barrow's Goldeneye
+BAGT,avibase-B005C25F,exact,Blue-and-gold Tanager; code not confirmed by the BBL
+BAHA,avibase-C39D115A,exact,Barred Hawk; code not confirmed by the BBL
+BAHO,avibase-C70AA182,exact,Bahama Oriole; code not confirmed by the BBL
+BAHS,avibase-EB65944A,exact,Bahama Swallow; code not confirmed by the BBL
+BAHW,avibase-25333CB5,exact,Bahama Warbler; code not confirmed by the BBL
+BAIS,avibase-67EFC061,exact,Baird's Sparrow
+BAJU,avibase-ED47BE9D,exact,Baird's Junco; code not confirmed by the BBL
+BAMO,avibase-38C451EA,exact,Bahama Mockingbird
+BANA,avibase-B78F2D6F,exact,Bananaquit; code not confirmed by the BBL
+BANS,avibase-94A1C447,exact,Bank Swallow
+BANU,avibase-71CBBD81,exact,Bahama Nuthatch; code not confirmed by the BBL
+BANW,avibase-6BBBDB1A,exact,Banded Wren; code not confirmed by the BBL
+BAOR,avibase-5110842F,exact,Baltimore Oriole
+BAOW,avibase-BDBB04D5,exact,Barred Owl
+BAPA,avibase-0AD53589,exact,Barred Parakeet; code not confirmed by the BBL
+BAPU,avibase-4B154EA6,exact,Barred Puffbird; code not confirmed by the BBL
+BAQU,avibase-4DE41E52,exact,Banded Quail; code not confirmed by the BBL
+BARG,avibase-3163ED86,exact,Barnacle Goose; code not confirmed by the BBL
+BARS,avibase-58C502EA,exact,Barn Swallow
+BARW,avibase-9346A3C9,exact,Barbuda Warbler; code not confirmed by the BBL
+BASA,avibase-1F1AD154,exact,Baird's Sandpiper
+BASH,avibase-5F555FDD,exact,Barolo Shearwater; code not confirmed by the BBL
+BASO,avibase-1C5C4EBB,exact,Balsas Screech-Owl; code not confirmed by the BBL
+BATE,avibase-63EABB42,exact,Baikal Teal; code not confirmed by the BBL
+BATR,avibase-8FEE6F95,exact,Baird's Trogon; code not confirmed by the BBL
+BAWA,avibase-207491AE,exact,Bachman's Warbler; code not confirmed by the BBL
+BAWB,avibase-635B3BEC,exact,Black-and-white Becard; code not confirmed by the BBL
+BAWH,avibase-9131A970,exact,Black-and-white Hawk-Eagle; code not confirmed by the BBL
+BAWM,avibase-67BFEEF0,exact,Blue-and-white Mockingbird; code not confirmed by the BBL
+BAWO,avibase-00D11273,exact,Bahama Woodstar; code not confirmed by the BBL
+BAWS,avibase-DFFD116E,exact,Blue-and-white Swallow; code not confirmed by the BBL
+BAWW,avibase-4D207AF6,exact,Black-and-white Warbler
+BAYE,avibase-B9A6C6E7,exact,Bahama Yellowthroat; code not confirmed by the BBL
+BAYM,avibase-18AEC353,exact,Blue-and-yellow Macaw; code not confirmed by the BBL
+BAYS,avibase-2AF8DBBD,exact,Black-and-yellow Silky-flycatcher; code not confirmed by the BBL
+BAYT,avibase-96D85716,exact,Black-and-yellow Tanager; code not confirmed by the BBL
+BAYW,avibase-8F45CD3F,exact,Bay Wren; code not confirmed by the BBL
+BBAL,avibase-F9FCB9FF,exact,Black-browed Albatross; code not confirmed by the BBL
+BBCU,avibase-41E9F54B,exact,Black-billed Cuckoo
+BBEH,avibase-76D9954B,exact,Buff-bellied Hummingbird
+BBEW,avibase-9335AB39,exact,Black-bellied Wren; code not confirmed by the BBL
+BBFL,avibase-58AC300F,exact,Buff-breasted Flycatcher
+BBHE,avibase-74368984,exact,Boat-billed Heron; code not confirmed by the BBL
+BBIH,avibase-C29BA985,exact,Broad-billed Hummingbird
+BBIS,avibase-0A14882F,exact,Broad-billed Sandpiper; code not confirmed by the BBL
+BBMA,avibase-640D71AA,exact,Black-billed Magpie
+BBMO,avibase-87A54177,exact,Broad-billed Motmot; code not confirmed by the BBL
+BBNT,avibase-CB874866,exact,Black-billed Nightingale-Thrush; code not confirmed by the BBL
+BBNW,avibase-3459505D,exact,Black-banded Woodcreeper; code not confirmed by the BBL
+BBOR,avibase-6055C1FB,exact,Black-backed Oriole; code not confirmed by the BBL
+BBPL,avibase-27903EF7,exact,Black-bellied Plover
+BBPU,avibase-E2F43007,exact,Black-breasted Puffbird; code not confirmed by the BBL
+BBRC,avibase-AB5C68F1,exact,Bay-breasted Cuckoo; code not confirmed by the BBL
+BBRW,avibase-DF6E7F1C,exact,Buff-breasted Wren; code not confirmed by the BBL
+BBSA,avibase-3A3C62BC,exact,Buff-breasted Sandpiper
+BBSC,avibase-D285B68F,exact,Brown-billed Scythebill; code not confirmed by the BBL
+BBSO,avibase-E4DF8DBE,exact,Brown-backed Solitaire; code not confirmed by the BBL
+BBSP,avibase-ACE8EADE,exact,Black-bellied Storm-Petrel; code not confirmed by the BBL
+BBTO,avibase-DC4EA5F1,exact,Broad-billed Tody; code not confirmed by the BBL
+BBWA,avibase-10C601D3,exact,Bay-breasted Warbler
+BBWD,avibase-C01A22D6,exact,Black-bellied Whistling-Duck
+BBWO,avibase-6BDADC9C,exact,Black-backed Woodpecker
+BBWQ,avibase-C874DFDD,exact,Black-breasted Wood-Quail; code not confirmed by the BBL
+BCAF,avibase-C5DC7CA8,exact,Black-capped Flycatcher; code not confirmed by the BBL
+BCAH,avibase-F6C75582,exact,Blue-capped Hummingbird; code not confirmed by the BBL
+BCAP,avibase-DC49C290,exact,Black-crowned Antpitta; code not confirmed by the BBL
+BCAS,avibase-E61CE100,exact,Black-crowned Antshrike; code not confirmed by the BBL
+BCAT,avibase-820B7430,exact,Black-cheeked Ant-Tanager; code not confirmed by the BBL
+BCAV,avibase-66DCDF47,exact,Brown-capped Vireo; code not confirmed by the BBL
+BCCH,avibase-B1F0CC82,exact,Black-capped Chickadee
+BCCO,avibase-DA45F747,exact,Black-crested Coquette; code not confirmed by the BBL
+BCDO,avibase-878C7D44,exact,Black-capped Donacobius; code not confirmed by the BBL
+BCFL,avibase-FC9E06A0,exact,Brown-crested Flycatcher
+BCGN,avibase-A6C81FC1,exact,Black-capped Gnatcatcher; code not confirmed by the BBL
+BCHA,avibase-37148B74,exact,Black-collared Hawk; code not confirmed by the BBL
+BCHH,avibase-98B261C6,exact,Blue-chested Hummingbird; code not confirmed by the BBL
+BCHJ,avibase-C63A2BBF,exact,Black-chested Jay; code not confirmed by the BBL
+BCHS,avibase-97A80683,exact,Black-chested Sparrow; code not confirmed by the BBL
+BCHU,avibase-4BB4F257,exact,Black-chinned Hummingbird
+BCMA,avibase-9BC43968,exact,Brown-chested Martin; code not confirmed by the BBL
+BCMO,avibase-BB7A884C,exact,Blue-capped Motmot; code not confirmed by the BBL
+BCNH,avibase-6BB94D7E,exact,Black-crowned Night-Heron
+BCNI,avibase-C0F335B7,exact,Buff-collared Nightjar; code not confirmed by the BBL
+BCOF,avibase-0402B179,exact,Bran-colored Flycatcher; code not confirmed by the BBL
+BCOR,avibase-071A4C74,exact,Black-cowled Oriole; code not confirmed by the BBL
+BCPE,avibase-DCD73C3A,exact,Black-capped Petrel; code not confirmed by the BBL
+BCRC,avibase-6BB566A5,exact,Blue-crowned Chlorophonia; code not confirmed by the BBL
+BCRF,avibase-0B90527D,exact,Brown-capped Rosy-Finch
+BCRJ,avibase-F4C0C70B,exact,Bushy-crested Jay; code not confirmed by the BBL
+BCRT,avibase-85750F2B,exact,Black-crowned Tityra; code not confirmed by the BBL
+BCSI,avibase-AD3AEB2F,exact,Black-capped Siskin; code not confirmed by the BBL
+BCSP,avibase-ECC32BD0,exact,Black-chinned Sparrow
+BCSW,avibase-11D863E7,exact,Black-capped Swallow; code not confirmed by the BBL
+BCTE,avibase-15045575,exact,Blue-winged/Cinnamon Teal; code not confirmed by the BBL
+BCTI,avibase-66698D9B,exact,Black-crested Titmouse
+BCTY,avibase-BF566659,exact,Brown-capped Tyrannulet; code not confirmed by the BBL
+BCVI,avibase-DEFD8414,exact,Black-capped Vireo
+BCWA,avibase-3120CFB4,exact,Black-cheeked Warbler; code not confirmed by the BBL
+BCWO,avibase-8078C2CF,exact,Black-cheeked Woodpecker; code not confirmed by the BBL
+BCWP,avibase-AF3E329B,exact,Buffy-crowned Wood-Partridge; code not confirmed by the BBL
+BDOW,avibase-BDBB04D5,exact,Barred Owl; replaced or other code
+BEAH,avibase-B569CB1E,exact,Beautiful Hummingbird; code not confirmed by the BBL
+BEEH,avibase-2AA5F01C,exact,Bee Hummingbird; code not confirmed by the BBL
+BEFL,avibase-560DAEB0,exact,Belted Flycatcher; code not confirmed by the BBL
+BEGU,avibase-2864A5B0,exact,Belcher's Gull
+BEHU,avibase-EDCAC4EA,exact,Berylline Hummingbird; code not confirmed by the BBL
+BEKI,avibase-3558066B,exact,Belted Kingfisher
+BEPE,avibase-F6533C4B,exact,Bermuda Petrel; code not confirmed by the BBL
+BESO,avibase-E474A4C4,exact,Bearded Screech-Owl; code not confirmed by the BBL
+BESP,avibase-87878948,exact,Bell's Sparrow
+BESW,avibase-3D8F0A76,exact,Bewick's Swan; code not confirmed by the BBL
+BETH,avibase-E866F8FA,exact,Bendire's Thrasher
+BETR,avibase-5D9734CE,exact,Beautiful Treerunner; code not confirmed by the BBL
+BEVI,avibase-C3168495,exact,Bell's Vireo
+BEWP,avibase-B2082233,exact,Bearded Wood-Partridge; code not confirmed by the BBL
+BEWQ,avibase-DE957D9D,exact,Black-eared Wood-Quail; code not confirmed by the BBL
+BEWR,avibase-603194D3,exact,Bewick's Wren
+BEYE,avibase-4ADFCCAB,exact,Belding's Yellowthroat; code not confirmed by the BBL
+BFAG,avibase-148C2DD2,exact,Black-faced Grosbeak; code not confirmed by the BBL
+BFAL,avibase-EE8ECB1D,exact,Black-footed Albatross; code not confirmed by the BBL
+BFAN,avibase-7E4EE12D,exact,Black-faced Antthrush; code not confirmed by the BBL
+BFBO,avibase-649F85B5,exact,Blue-footed Booby
+BFFG,avibase-A9CCA8B6,exact,Buff-fronted Foliage-gleaner; code not confirmed by the BBL
+BFGR,avibase-821B971F,exact,Black-faced Grassquit; code not confirmed by the BBL
+BFPA,avibase-D8C977FC,exact,Blue-fronted Parrotlet; code not confirmed by the BBL
+BFQD,avibase-944159C3,exact,Buff-fronted Quail-Dove; code not confirmed by the BBL
+BFSO,avibase-F76226A8,exact,Black-faced Solitaire; code not confirmed by the BBL
+BGDO,avibase-C4C9F313,exact,Blue Ground Dove; code not confirmed by the BBL
+BGGN,avibase-A15C5071,exact,Blue-gray Gnatcatcher
+BGNO,avibase-D021AB6A,exact,Blue-gray Noddy; code not confirmed by the BBL
+BGRA,avibase-C50D59CF,exact,Blue-black Grassquit; code not confirmed by the BBL
+BGRO,avibase-BD833C24,exact,Blue-black Grosbeak; code not confirmed by the BBL
+BGTA,avibase-EFCDB0EC,exact,Blue-gray Tanager; code not confirmed by the BBL
+BHBR,avibase-3772DEC8,exact,Black-headed Brushfinch; code not confirmed by the BBL
+BHCO,avibase-1E1AB415,exact,Brown-headed Cowbird
+BHEP,avibase-FF68945E,exact,Blue-headed Parrot; code not confirmed by the BBL
+BHGR,avibase-824361E5,exact,Black-headed Grosbeak
+BHGU,avibase-FB02DD96,exact,Black-headed Gull
+BHHU,avibase-3DBAC388,exact,Blue-headed Hummingbird; code not confirmed by the BBL
+BHNT,avibase-259F7A06,exact,Black-headed Nightingale-Thrush; code not confirmed by the BBL
+BHNU,avibase-AD7F307B,exact,Brown-headed Nuthatch
+BHOA,avibase-09D24802,exact,Black-hooded Antshrike; code not confirmed by the BBL
+BHOP,avibase-B197D2D1,exact,Brown-hooded Parrot; code not confirmed by the BBL
+BHQD,avibase-F117ED15,exact,Blue-headed Quail-Dove; code not confirmed by the BBL
+BHSA,avibase-9B7AF035,exact,Black-headed Saltator; code not confirmed by the BBL
+BHSI,avibase-47188991,exact,Black-headed Siskin; code not confirmed by the BBL
+BHTA,avibase-AB916568,exact,Bay-headed Tanager; code not confirmed by the BBL
+BHTF,avibase-3951009E,exact,Black-headed Tody-Flycatcher; code not confirmed by the BBL
+BHTR,avibase-9EE5B7C0,exact,Black-headed Trogon; code not confirmed by the BBL
+BHVI,avibase-95DB0943,exact,Blue-headed Vireo
+BIAN,avibase-0351F4F2,exact,Bicolored Antbird; code not confirmed by the BBL
+BIHA,avibase-FB27427B,exact,Bicolored Hawk; code not confirmed by the BBL
+BIOO,avibase-708DC3B5,exact,Bishop's Oo; code not confirmed by the BBL
+BITH,avibase-5E1BED9D,exact,Bicknell's Thrush
+BIWR,avibase-EBFB7E8D,exact,Bicolored Wren; code not confirmed by the BBL
+BLAG,avibase-8C688594,exact,Black Guan; code not confirmed by the BBL
+BLAK,avibase-06D9A2C8,exact,Black Kite; code not confirmed by the BBL
+BLAN,avibase-38B3D501,exact,Black Antshrike; code not confirmed by the BBL
+BLBF,avibase-3AC7C776,exact,Black-billed Flycatcher; code not confirmed by the BBL
+BLBH,avibase-7369E5C3,exact,Black-bellied Hummingbird; code not confirmed by the BBL
+BLBR,avibase-8C09000A,exact,Black Brant; code not confirmed by the BBL
+BLBU,avibase-C65A1784,exact,Blue Bunting; code not confirmed by the BBL
+BLBW,avibase-4168AF09,exact,Blackburnian Warbler
+BLCA,avibase-240F0470,exact,Black Catbird; code not confirmed by the BBL
+BLCO,avibase-206E4EAA,exact,Blue Cotinga; code not confirmed by the BBL
+BLDA,avibase-C72B6A62,exact,Blue Dacnis; code not confirmed by the BBL
+BLFR,avibase-50658B22,exact,Black Francolin; code not confirmed by the BBL
+BLGO,avibase-3B4BA25B,broad,Blue Goose; the blue form
+BLGR,avibase-A7A75EA1,exact,Blue Grosbeak
+BLGU,avibase-B5AA5952,exact,Black Guillemot
+BLHE,avibase-7680293A,exact,Black Hawk-Eagle; code not confirmed by the BBL
+BLJA,avibase-1DA430B8,exact,Blue Jay
+BLKI,avibase-FB4D08F0,exact,Black-legged Kittiwake
+BLMA,avibase-97746C36,exact,Black Mamo; code not confirmed by the BBL
+BLMO,avibase-C4D41592,exact,Blue Mockingbird; code not confirmed by the BBL
+BLNO,avibase-C67DCF31,exact,Black Noddy; code not confirmed by the BBL
+BLOR,avibase-0BA83156,exact,Black Oropendola; code not confirmed by the BBL
+BLOW,avibase-C1134C83,exact,Bare-legged Owl; code not confirmed by the BBL
+BLOY,avibase-BD49DB46,exact,Black Oystercatcher
+BLPH,avibase-B182DED2,exact,Black Phoebe
+BLPW,avibase-544A5E6B,exact,Blackpoll Warbler
+BLRA,avibase-C5DF08E7,exact,Black Rail
+BLRF,avibase-A8F0BE19,exact,Black Rosy-Finch
+BLRW,avibase-D30DC715,exact,Black-rumped Waxbill; code not confirmed by the BBL
+BLSC,avibase-B7B1A5DD,exact,Black Scoter
+BLSE,avibase-49B3835D,exact,Blue Seedeater; code not confirmed by the BBL
+BLSK,avibase-88AB027C,exact,Black Skimmer
+BLSP,avibase-149499C6,exact,Black Storm-Petrel; code not confirmed by the BBL
+BLSW,avibase-7FB66FEB,exact,Black Swift
+BLTE,avibase-115AF02D,exact,Black Tern
+BLTG,avibase-454B5CD5,exact,Black-tailed Godwit; code not confirmed by the BBL
+BLTH,avibase-0C95D04B,exact,Black Thrush; code not confirmed by the BBL
+BLTU,avibase-0413ED30,exact,Black Turnstone
+BLUE,avibase-AFD6FD81,exact,Bluethroat
+BLVU,avibase-4FF7DE80,exact,Black Vulture
+BLWO,avibase-557C100E,exact,Black-and-white Owl; code not confirmed by the BBL
+BMVI,avibase-A505AE50,exact,Blue Mountain Vireo; code not confirmed by the BBL
+BNIB,avibase-5E393799,exact,Buff-necked Ibis; code not confirmed by the BBL
+BNOW,avibase-6B54759B,exact,American Barn Owl; replaced or other code
+BNST,avibase-D543132B,exact,Black-necked Stilt
+BNUM,avibase-DCB1B70D,exact,Bare-necked Umbrellabird; code not confirmed by the BBL
+BOBF,avibase-8118C647,exact,Boat-billed Flycatcher; code not confirmed by the BBL
+BOBO,avibase-F845062F,exact,Bobolink
+BOCH,avibase-68887DE7,exact,Boreal Chickadee
+BOGU,avibase-0337440E,exact,Bonaparte's Gull
+BOOW,avibase-8AB4EAF6,exact,Boreal Owl
+BOPE,avibase-C69447E2,exact,Bonin Petrel; code not confirmed by the BBL
+BOPT,avibase-257BC6C6,exact,Bronze-olive Pygmy-Tyrant; code not confirmed by the BBL
+BOSP,avibase-F4C9CD76,exact,Botteri's Sparrow
+BOWA,avibase-AEF821EC,exact,Bohemian Waxwing
+BOWR,avibase-D2879DA9,exact,Boucard's Wren; code not confirmed by the BBL
+BPLT,avibase-0979B6B9,exact,Black-crowned Palm-Tanager; code not confirmed by the BBL
+BPYE,avibase-4659CFBD,exact,Black-polled Yellowthroat; code not confirmed by the BBL
+BPYT,avibase-F238A131,exact,Black-capped Pygmy-Tyrant; code not confirmed by the BBL
+BRAC,avibase-987A703D,exact,Brandt's Cormorant
+BRAM,avibase-E16B2C03,exact,Brambling; code not confirmed by the BBL
+BRAN,avibase-3E04020B,exact,Brant
+BRAT,avibase-BA09A296,exact,Bright-rumped Attila; code not confirmed by the BBL
+BRBL,avibase-EA5E858A,exact,Brewer's Blackbird
+BRBO,avibase-05520B42,exact,Brown Booby
+BRCR,avibase-BAC33609,exact,Brown Creeper
+BREM,avibase-10787A38,exact,Brace's Emerald; code not confirmed by the BBL
+BREW,avibase-B22EAFC8,exact,Blyth's Reed Warbler; code not confirmed by the BBL
+BRHE,avibase-2ABFB40A,exact,Bronzy Hermit; code not confirmed by the BBL
+BRIS,avibase-08253F98,exact,Bridled Sparrow; code not confirmed by the BBL
+BRJA,avibase-AD6BFD7E,exact,Brown Jay; code not confirmed by the BBL
+BRMA,avibase-142E4CB7,exact,Bronze Mannikin; code not confirmed by the BBL
+BRNO,avibase-A070171E,exact,Brown Noddy; code not confirmed by the BBL
+BROC,avibase-D8310D39,exact,Bronzed Cowbird
+BROS,avibase-E4968582,exact,Brown Shrike; code not confirmed by the BBL
+BRPE,avibase-F59AB6B3,exact,Brown Pelican
+BRQD,avibase-CA7BC4DA,exact,Bridled Quail-Dove; code not confirmed by the BBL
+BRSP,avibase-29967541,exact,Brewer's Sparrow
+BRSW,avibase-AEFB8157,exact,Band-rumped Swift; code not confirmed by the BBL
+BRTE,avibase-E6518B9D,exact,Bridled Tern; code not confirmed by the BBL
+BRTH,avibase-C8F9F2D0,exact,Brown Thrasher
+BRTI,avibase-4CB87DBB,exact,Bridled Titmouse
+BRTR,avibase-9E532090,exact,Brown Trembler; code not confirmed by the BBL
+BRTW,avibase-8D786D76,exact,Brownish Twistwing; code not confirmed by the BBL
+BRVI,avibase-A76C26A1,exact,Brown Violetear; code not confirmed by the BBL
+BRWA,avibase-6ECE73F4,exact,Brewster's Warbler
+BRYS,avibase-4D3C7770,exact,Bryan's Shearwater; code not confirmed by the BBL
+BSSO,avibase-C24A665C,exact,Bare-shanked Screech-Owl; code not confirmed by the BBL
+BSTP,avibase-D3FAE385,exact,Band-rumped Storm-Petrel; code not confirmed by the BBL
+BSTS,avibase-BF9F34F5,exact,Black-striped Sparrow; code not confirmed by the BBL
+BSWO,avibase-B5C72DF0,exact,Black-striped Woodcreeper; code not confirmed by the BBL
+BTAH,avibase-33C0BBAE,exact,Blue-tailed Hummingbird; code not confirmed by the BBL
+BTAT,avibase-2CC8DFAA,exact,Black-tailed Trogon; code not confirmed by the BBL
+BTBA,avibase-DDCF894E,exact,Band-tailed Barbthroat; code not confirmed by the BBL
+BTBO,avibase-2F9C259A,exact,Black-throated Bobwhite; code not confirmed by the BBL
+BTBW,avibase-67B455A7,exact,Black-throated Blue Warbler
+BTCO,avibase-4A9F7370,exact,Black-tipped Cotinga; code not confirmed by the BBL
+BTCU,avibase-2507326E,exact,Bristle-thighed Curlew
+BTFL,avibase-608B8260,exact,Black-tailed Flycatcher; code not confirmed by the BBL
+BTGG,avibase-88213AF2,exact,Black-thighed Grosbeak; code not confirmed by the BBL
+BTGN,avibase-C05CE29C,exact,Black-tailed Gnatcatcher
+BTGO,avibase-9A684C99,exact,Bar-tailed Godwit
+BTGR,avibase-EF47E15D,exact,Boat-tailed Grackle
+BTGU,avibase-2864A5B0,exact,Belcher's Gull; replaced or other code
+BTHU,avibase-AFBD5A5F,exact,Broad-tailed Hummingbird
+BTJA,avibase-642F6054,exact,Black-throated Jay; code not confirmed by the BBL
+BTMA,avibase-BC459FEC,exact,Black-throated Mango; code not confirmed by the BBL
+BTMG,avibase-97FB2BC9,exact,Blue-throated Mountain-gem
+BTMJ,avibase-0E51C3D5,exact,Black-throated Magpie-Jay; code not confirmed by the BBL
+BTMO,avibase-720774A8,exact,Blue-throated Motmot; code not confirmed by the BBL
+BTNW,avibase-9FFEDE99,exact,Black-throated Green Warbler
+BTPA,avibase-C9664259,exact,Brown-throated Parakeet; code not confirmed by the BBL
+BTPI,avibase-31ACA998,exact,Band-tailed Pigeon
+BTPL,avibase-46979A37,exact,Bronze-tailed Plumeleteer; code not confirmed by the BBL
+BTRG,avibase-1939B2C8,exact,Blue-throated Goldentail; code not confirmed by the BBL
+BTSA,avibase-8A80DE66,exact,Buff-throated Saltator; code not confirmed by the BBL
+BTSP,avibase-A0F29F1E,exact,Black-throated Sparrow
+BTST,avibase-1D35BB7C,exact,Black-throated Shrike-Tanager; code not confirmed by the BBL
+BTTH,avibase-9DB9D675,exact,Bare-throated Tiger-Heron; code not confirmed by the BBL
+BTWR,avibase-2258FAE9,exact,Black-throated Wren; code not confirmed by the BBL
+BTYW,avibase-6B7A93C5,exact,Black-throated Gray Warbler
+BUDG,avibase-D17D101A,exact,Budgerigar; code made from the name
+BUFF,avibase-FB738385,exact,Bufflehead
+BUHU,avibase-FDB8FCFF,exact,Bumblebee Hummingbird; code not confirmed by the BBL
+BULS,avibase-83F9C058,exact,Buller's Shearwater; code not confirmed by the BBL
+BUOR,avibase-7E65A952,exact,Bullock's Oriole
+BUOW,avibase-B9EE9676,exact,Burrowing Owl
+BUPE,avibase-058773E4,exact,Bulwer's Petrel; code not confirmed by the BBL
+BURW,avibase-0232E9DC,exact,Buff-rumped Warbler; code not confirmed by the BBL
+BUSH,avibase-AE37ED4D,exact,Bushtit
+BUTU,avibase-74CEB92D,exact,Buffy Tuftedcheek; code not confirmed by the BBL
+BVHU,avibase-0595E528,exact,Blue-vented Hummingbird; code not confirmed by the BBL
+BVOR,avibase-87CD97E1,exact,Black-vented Oriole; code not confirmed by the BBL
+BVSH,avibase-4FC153E1,exact,Black-vented Shearwater; code not confirmed by the BBL
+BWHA,avibase-79F3C681,exact,Broad-winged Hawk
+BWOR,avibase-A7BA7359,exact,Bar-winged Oriole; code not confirmed by the BBL
+BWPE,avibase-AE186136,exact,Black-winged Petrel; code not confirmed by the BBL
+BWST,avibase-3CAEB7CE,exact,Black-winged Stilt; code not confirmed by the BBL
+BWTE,avibase-90E2543E,exact,Blue-winged Teal
+BWVI,avibase-F57ECDC5,exact,Black-whiskered Vireo
+BWWA,avibase-B617FE7D,exact,Blue-winged Warbler
+CAAU,avibase-2CF6D6F6,exact,Cassin's Auklet
+CABW,avibase-29FC8105,exact,Cabanis's Wren; code not confirmed by the BBL
+CACG,avibase-C86F2A24,exact,Minima Cackling Goose; replaced or other code
+CACH,avibase-F941AAD3,exact,Carolina Chickadee
+CACO,avibase-24F14328,exact,California Condor
+CACR,avibase-5627C990,exact,Cassia Crossbill; code not confirmed by the BBL
+CACW,avibase-891F222F,exact,Cactus Wren
+CADO,avibase-401B5C83,exact,Caribbean Dove; code not confirmed by the BBL
+CAEG,avibase-AB1CB216,exact,Western Cattle-Egret; replaced or other code
+CAEL,avibase-14ED46F0,exact,Caribbean Elaenia; code not confirmed by the BBL
+CAEM,avibase-FF34508D,exact,Canivet's Emerald; code not confirmed by the BBL
+CAFI,avibase-AC1E519F,exact,Cassin's Finch
+CAGN,avibase-A0015FD7,exact,California Gnatcatcher
+CAGO,avibase-B59E1863,exact,Canada Goose
+CAGR,avibase-159FB51C,exact,Carib Grackle; code not confirmed by the BBL
+CAGS,avibase-2B98D285,exact,Cabanis's Ground-Sparrow; code not confirmed by the BBL
+CAGU,avibase-7FCE8A43,exact,California Gull
+CAHE,avibase-9A0A9C74,exact,Capped Heron; code not confirmed by the BBL
+CAHU,avibase-5816834E,exact,Calliope Hummingbird
+CAJA,avibase-69A6E32F,exact,Canada Jay
+CAKI,avibase-178B8955,exact,Cassin's Kingbird
+CAKW,avibase-5993D0AB,exact,Canebrake Wren; code not confirmed by the BBL
+CALT,avibase-B745D852,exact,California Towhee
+CAMA,avibase-EF170D7E,exact,Caribbean Martin; code not confirmed by the BBL
+CANT,avibase-FE69A9C4,exact,Canyon Towhee
+CANV,avibase-1929E1E1,exact,Canvasback
+CANW,avibase-EAD14427,exact,Canyon Wren
+CAPA,avibase-90002523,exact,Carolina Parakeet; code not confirmed by the BBL
+CAPO,avibase-0F9969E8,exact,Central American Pygmy-Owl; code not confirmed by the BBL
+CAQU,avibase-F93AC929,exact,California Quail
+CARW,avibase-CB5469E1,exact,Carolina Wren
+CASJ,avibase-151C2B3F,exact,California Scrub-Jay
+CASP,avibase-B58AFD6E,exact,Cassin's Sparrow
+CASW,avibase-79A1EDEC,exact,Cave Swallow
+CATA,avibase-6C96417C,exact,Carmiol's Tanager; code not confirmed by the BBL
+CATE,avibase-BC06BC0D,exact,Caspian Tern
+CATH,avibase-20748450,exact,California Thrasher
+CATY,avibase-87874F97,exact,Cattle Tyrant; code not confirmed by the BBL
+CAVI,avibase-EB0CD5DC,exact,Cassin's Vireo
+CAWA,avibase-F2D675AF,exact,Canada Warbler
+CBAN,avibase-B61DB943,exact,Chestnut-backed Antbird; code not confirmed by the BBL
+CBCC,avibase-1B9B3DE6,exact,Carolina x Black-capped Chickadee hybrid; code not confirmed by the BBL
+CBCH,avibase-FF592882,exact,Chestnut-backed Chickadee
+CBCU,avibase-9580F5D9,exact,Chestnut-bellied Cuckoo; code not confirmed by the BBL
+CBFL,avibase-C143A152,exact,Cinnamon-bellied Flowerpiercer; code not confirmed by the BBL
+CBSA,avibase-F5DE9155,exact,Chestnut-bellied Sandgrouse; code not confirmed by the BBL
+CBTA,avibase-32121D98,exact,Crimson-backed Tanager; code not confirmed by the BBL
+CBTH,avibase-033B53E6,exact,Curve-billed Thrasher
+CBWO,avibase-11F627E8,exact,Crimson-bellied Woodpecker; code not confirmed by the BBL
+CCAW,avibase-F50F4ACE,exact,Chestnut-capped Warbler; code not confirmed by the BBL
+CCBR,avibase-5A24AF5E,exact,Chestnut-capped Brushfinch; code not confirmed by the BBL
+CCGO,avibase-C600B65C,exact,Cackling/Canada Goose; code not confirmed by the BBL
+CCGR,avibase-CCDEDA82,exact,Crimson-collared Grosbeak; code not confirmed by the BBL
+CCHA,avibase-6364E4A5,exact,Common Chaffinch; code not confirmed by the BBL
+CCHI,avibase-F9F4B04D,exact,Common Chiffchaff; code not confirmed by the BBL
+CCLO,avibase-B64C1B1D,exact,Chestnut-collared Longspur
+CCOW,avibase-D354005F,exact,Chestnut-colored Woodpecker; code not confirmed by the BBL
+CCRA,avibase-99B8841E,exact,Common Crane; code not confirmed by the BBL
+CCRW,avibase-E34138C6,exact,Crimson-crested Woodpecker; code not confirmed by the BBL
+CCSP,avibase-486265CF,exact,Clay-colored Sparrow
+CCSW,avibase-50222B1F,exact,Chestnut-collared Swift; code not confirmed by the BBL
+CCTA,avibase-690C5AB4,exact,Crimson-collared Tanager; code not confirmed by the BBL
+CCTH,avibase-B337C841,exact,Clay-colored Thrush; code not confirmed by the BBL
+CCWA,avibase-2BC547FD,exact,Crescent-chested Warbler; code not confirmed by the BBL
+CEDW,avibase-9437D635,exact,Cedar Waxwing
+CERW,avibase-D00EC2C9,exact,Cerulean Warbler
+CFMA,avibase-25BE1729,exact,Chestnut-fronted Macaw; code not confirmed by the BBL
+CFPA,avibase-BB1BD713,exact,Crimson-fronted Parakeet; code not confirmed by the BBL
+CGDO,avibase-F9AED548,exact,Common Ground Dove
+CGWO,avibase-3DC3684D,exact,Cuban Green Woodpecker; code not confirmed by the BBL
+CHAL,avibase-253271CB,exact,Chatham Albatross; code not confirmed by the BBL
+CHAS,avibase-3792D735,exact,Chapman's Swift; code not confirmed by the BBL
+CHEG,avibase-A8E3A3DA,exact,Chinese Egret; code not confirmed by the BBL
+CHEM,avibase-8C7E0086,exact,Coppery-headed Emerald; code not confirmed by the BBL
+CHFG,avibase-3083EA83,exact,Chiriqui Foliage-gleaner; code not confirmed by the BBL
+CHHU,avibase-F3516A3B,exact,Charming Hummingbird; code not confirmed by the BBL
+CHIS,avibase-D188E45C,exact,Chinese Sparrowhawk; code not confirmed by the BBL
+CHME,avibase-F707BD5F,exact,Chihuahuan Meadowlark
+CHMU,avibase-5634598A,exact,Chestnut Munia; code not confirmed by the BBL
+CHOR,avibase-0B4AD6B3,exact,Chestnut-headed Oropendola; code not confirmed by the BBL
+CHPH,avibase-56292AA8,exact,Chinese Pond-Heron; code not confirmed by the BBL
+CHQD,avibase-E9476773,exact,Chiriqui Quail-Dove; code not confirmed by the BBL
+CHRA,avibase-F3B84E07,exact,Chihuahuan Raven
+CHRE,avibase-D988A657,exact,Common/Hoary Redpoll; code not confirmed by the BBL
+CHSH,avibase-EBFA76B4,exact,Christmas Shearwater; code not confirmed by the BBL
+CHSI,avibase-33EB2398,exact,Choco Sirystes; code not confirmed by the BBL
+CHSO,avibase-6880BD07,exact,Choco Screech-Owl; code not confirmed by the BBL
+CHSP,avibase-37E9CCDA,exact,Chipping Sparrow
+CHSW,avibase-C3AD1AFF,exact,Chimney Swift
+CHTA,avibase-7011CE6F,exact,Choco Tapaculo; code not confirmed by the BBL
+CHTI,avibase-2ED97B54,exact,Choco Tinamou; code not confirmed by the BBL
+CHUK,avibase-87CBEBF7,exact,Chukar
+CIHU,avibase-26A37098,exact,Cinnamon Hummingbird; code not confirmed by the BBL
+CIMB,avibase-BBABBA53,exact,Cinnamon Becard; code not confirmed by the BBL
+CIOW,avibase-4B5D0A00,exact,Cinereous Owl; code not confirmed by the BBL
+CIRB,avibase-69D111A7,exact,Cinereous Becard; code not confirmed by the BBL
+CITE,avibase-0E599E6C,exact,Cinnamon Teal
+CITR,avibase-48014ECD,exact,Citreoline Trogon; code not confirmed by the BBL
+CIWA,avibase-5B0295C1,exact,Citrine Wagtail; code not confirmed by the BBL
+CIWO,avibase-9556A2DB,exact,Cinnamon Woodpecker; code not confirmed by the BBL
+CLGR,avibase-D05FFEF7,exact,Clark's Grebe
+CLNU,avibase-D1FC2D6B,exact,Clark's Nutcracker
+CLRA,avibase-E893F98D,exact,Clapper Rail
+CLSW,avibase-F5C181CA,exact,Cliff Swallow
+CLWR,avibase-D80D50B4,exact,Clarion Wren; code not confirmed by the BBL
+CMWA,avibase-DB20CB6B,exact,Cape May Warbler
+COAR,avibase-542B4FCB,exact,Collared Aracari; code not confirmed by the BBL
+COBH,avibase-97FDBB06,exact,Common Black Hawk
+COBO,avibase-AD2B8E99,exact,Cocos Booby
+COCC,avibase-8DCC542B,exact,Cocos Cuckoo; code not confirmed by the BBL
+COCL,avibase-D083FB4D,exact,Common Chlorospingus; code not confirmed by the BBL
+COCT,avibase-78EFB310,exact,Cocoa Thrush; code not confirmed by the BBL
+COCU,avibase-B3D2C3C5,exact,Common Cuckoo; code not confirmed by the BBL
+CODU,avibase-6C8A4060,exact,Comb Duck; code not confirmed by the BBL
+COEI,avibase-B77377EE,exact,Common Eider
+COEM,avibase-3737BCB9,exact,Cozumel Emerald; code not confirmed by the BBL
+COFF,avibase-8217BC4F,exact,Collared Forest-Falcon; code not confirmed by the BBL
+COFI,avibase-82F77F7B,exact,Cocos Finch; code not confirmed by the BBL
+COFL,avibase-6FD04659,exact,Cordilleran Flycatcher
+COGA,avibase-3EF081A8,exact,Common Gallinule
+COGO,avibase-68EA281A,exact,Common Goldeneye
+COGR,avibase-8BBB3255,exact,Common Grackle
+COGU,avibase-00DA9D91,exact,Common Gull; code not confirmed by the BBL
+COHA,avibase-EB98812F,exact,Cooper's Hawk
+COHE,avibase-B49AB613,exact,Cocoi Heron; code not confirmed by the BBL
+COHU,avibase-145F1116,exact,Costa's Hummingbird
+COKI,avibase-0A76713F,exact,Couch's Kingbird
+COLC,avibase-E016F3AC,exact,Colombian Crake; code not confirmed by the BBL
+COLO,avibase-7E022378,exact,Common Loon
+COLW,avibase-82F8890F,exact,Colima Warbler; code not confirmed by the BBL
+COME,avibase-407E2CA8,exact,Common Merganser
+COMG,avibase-18B415D2,exact,Common Greenshank
+COMP,avibase-A96692E0,exact,Common Pochard; code not confirmed by the BBL
+COMS,avibase-5EAB32D3,exact,Common Shelduck; code not confirmed by the BBL
+COMU,avibase-39F29B55,exact,Common Murre
+COMW,avibase-61CB98C0,exact,Common Waxbill; code not confirmed by the BBL
+COMY,avibase-F23A2F38,exact,Common Myna
+CONI,avibase-24E39ACD,exact,Common Nighthawk
+CONW,avibase-0B23929D,exact,Connecticut Warbler
+COPA,avibase-F2CB69EC,exact,Common Pauraque
+COPE,avibase-5C61DD1B,exact,Cook's Petrel; code not confirmed by the BBL
+COPL,avibase-03D0649C,exact,Collared Plover; code not confirmed by the BBL
+COPO,avibase-D621FFC6,exact,Common Poorwill
+COPR,avibase-D56ABB4E,exact,Collared Pratincole; code not confirmed by the BBL
+CORA,avibase-B9B272F4,exact,Common Raven
+CORC,avibase-7E257242,exact,Corn Crake; code not confirmed by the BBL
+CORE,avibase-A2BB98A9,exact,Common Redpoll
+CORO,avibase-3A713345,exact,Common Rosefinch; code not confirmed by the BBL
+COSA,avibase-8548B07E,exact,Common Sandpiper
+COSC,avibase-24698199,exact,Common Scoter; code not confirmed by the BBL
+COSH,avibase-710BB4E6,exact,Cory's Shearwater
+COSN,avibase-9151E0BA,exact,Common Snipe; code not confirmed by the BBL
+COSP,avibase-F341C440,exact,Coiba Spinetail; code not confirmed by the BBL
+COSW,avibase-4E6EF3F9,exact,Common Swift; code not confirmed by the BBL
+COTE,avibase-4D2FF6F1,exact,Common Tern
+COTF,avibase-E3F6238A,exact,Common Tody-Flycatcher; code not confirmed by the BBL
+COTO,avibase-3900E731,exact,Collared Towhee; code not confirmed by the BBL
+COTR,avibase-A1458984,exact,Collared Trogon; code not confirmed by the BBL
+COVI,avibase-080AFDB2,exact,Cozumel Vireo; code not confirmed by the BBL
+COWO,avibase-FF942BA2,exact,Cocoa Woodcreeper; code not confirmed by the BBL
+COYE,avibase-BA4C8A02,exact,Common Yellowthroat
+COZT,avibase-E92F543E,exact,Cozumel Thrasher; code not confirmed by the BBL
+CPAK,avibase-1BABE8A4,exact,Cuban Parakeet; code not confirmed by the BBL
+CPOT,avibase-7333ADB3,exact,Common Potoo; code not confirmed by the BBL
+CPYO,avibase-C831526B,exact,Colima Pygmy-Owl; code not confirmed by the BBL
+CRAU,avibase-3DC4EBB8,exact,Crested Auklet; code not confirmed by the BBL
+CRBO,avibase-5C8A2A0C,exact,Crested Bobwhite; code not confirmed by the BBL
+CRBR,avibase-F17D47AB,exact,Costa Rican Brushfinch; code not confirmed by the BBL
+CRCA,avibase-CFED276F,exact,Crested Caracara
+CREA,avibase-E19434C9,exact,Crested Eagle; code not confirmed by the BBL
+CREH,avibase-D6BFC73A,exact,Common Redshank; code not confirmed by the BBL
+CRET,avibase-06DD9D95,exact,Common Redstart; code not confirmed by the BBL
+CRGU,avibase-01A38979,exact,Crested Guan; code not confirmed by the BBL
+CRHA,avibase-25266E29,exact,Crane Hawk; code not confirmed by the BBL
+CRMU,avibase-E04DDBBB,exact,Craveri's Murrelet; code not confirmed by the BBL
+CROR,avibase-509940AF,exact,Crested Oropendola; code not confirmed by the BBL
+CROW,avibase-4DC2A2BF,exact,Crested Owl; code not confirmed by the BBL
+CRPL,avibase-EDA37B7C,exact,Common Ringed Plover
+CRPO,avibase-B6FBDD30,exact,Costa Rican Pygmy-Owl; code not confirmed by the BBL
+CRQD,avibase-CA19EB97,exact,Crested Quail-Dove; code not confirmed by the BBL
+CRSE,avibase-B720B375,exact,Cinnamon-rumped Seedeater; code not confirmed by the BBL
+CRSW,avibase-7DBCF8E4,exact,Costa Rican Swift; code not confirmed by the BBL
+CRTE,avibase-526978C4,exact,Great Crested Tern; replaced or other code
+CRTH,avibase-F4EE41F5,exact,Crissal Thrasher
+CRWA,avibase-1741B8A7,exact,Costa Rican Warbler; code not confirmed by the BBL
+CRWO,avibase-EE7180C8,exact,Crowned Woodnymph; code not confirmed by the BBL
+CSFL,avibase-1BAC8667,exact,Crowned Slaty Flycatcher; code not confirmed by the BBL
+CSSV,avibase-2F06A9E7,exact,Chestnut-sided Shrike-Vireo; code not confirmed by the BBL
+CSWA,avibase-7AB1229B,exact,Chestnut-sided Warbler
+CTSP,avibase-97AF502B,exact,Cinnamon-tailed Sparrow; code not confirmed by the BBL
+CTST,avibase-CB6DE0FA,exact,Checker-throated Stipplethroat; code not confirmed by the BBL
+CUBH,avibase-048545EA,exact,Cuban Black Hawk; code not confirmed by the BBL
+CUBL,avibase-5716ACB7,exact,Cuban Blackbird; code not confirmed by the BBL
+CUBM,avibase-A5504B38,exact,Cuban Macaw; code not confirmed by the BBL
+CUBU,avibase-76018800,exact,Cuban Bullfinch; code not confirmed by the BBL
+CUCR,avibase-4B69D1CC,exact,Cuban Crow; code not confirmed by the BBL
+CUEM,avibase-1AE81F8C,exact,Cuban Emerald; code not confirmed by the BBL
+CUGN,avibase-70D28286,exact,Cuban Gnatcatcher; code not confirmed by the BBL
+CUGR,avibase-6A8C578A,exact,Cuban Grassquit; code not confirmed by the BBL
+CUMA,avibase-F8039EE7,exact,Cuban Martin; code not confirmed by the BBL
+CUOR,avibase-A965AA91,exact,Cuban Oriole; code not confirmed by the BBL
+CUPE,avibase-8FB6981F,exact,Cuban Pewee; code not confirmed by the BBL
+CUPO,avibase-51EA40FE,exact,Cuban Pygmy-Owl; code not confirmed by the BBL
+CUSA,avibase-143A681C,exact,Curlew Sandpiper; code not confirmed by the BBL
+CUSO,avibase-6FD86A69,exact,Cuban Solitaire; code not confirmed by the BBL
+CUTO,avibase-6C2B1135,exact,Cuban Tody; code not confirmed by the BBL
+CUTR,avibase-0FB04758,exact,Cuban Trogon; code not confirmed by the BBL
+CUVI,avibase-73CF3166,exact,Cuban Vireo; code not confirmed by the BBL
+CVSH,avibase-D6AB20A5,exact,Cape Verde Shearwater; code not confirmed by the BBL
+CWPI,avibase-760F307A,exact,Common Wood Pigeon; code not confirmed by the BBL
+CWWI,avibase-8D3E8871,exact,Chuck-will's-widow
+DAPE,avibase-8D6C036A,exact,Dark Pewee; code not confirmed by the BBL
+DBCU,avibase-5426F64E,exact,Dark-billed Cuckoo; code not confirmed by the BBL
+DBGR,avibase-6B5A5143,exact,Double-banded Graytail; code not confirmed by the BBL
+DBJA,avibase-26E37EC3,exact,Dusky-backed Jacamar; code not confirmed by the BBL
+DCCO,avibase-3AC46C54,exact,Double-crested Cormorant
+DCFL,avibase-3D57A982,exact,Dusky-capped Flycatcher
+DCGO,avibase-F338AA7D,exact,Dusky Canada Goose
+DEJU,avibase-05FF3C9B,exact,Dark-eyed Junco; code not confirmed by the BBL
+DFTA,avibase-D59309B6,exact,Dusky-faced Tanager; code not confirmed by the BBL
+DICK,avibase-592E58CE,exact,Dickcissel
+DMAN,avibase-0145FE4C,exact,Dull-mantled Antbird; code not confirmed by the BBL
+DOGU,avibase-683C03D9,exact,Dolphin Gull
+DOVE,avibase-B0932D89,exact,Dovekie; code not confirmed by the BBL
+DOWO,avibase-1B2A6386,exact,Downy Woodpecker
+DSFL,avibase-BCB683C2,exact,Dark-sided Flycatcher; code not confirmed by the BBL
+DSTK,avibase-984EC0A0,exact,Double-striped Thick-knee; code not confirmed by the BBL
+DTKI,avibase-E640A953,exact,Double-toothed Kite; code not confirmed by the BBL
+DUAN,avibase-7064BD02,exact,Dusky Antbird; code not confirmed by the BBL
+DUFL,avibase-499FFF98,exact,Dusky Flycatcher
+DUGR,avibase-A55D83A9,exact,Dusky Grouse
+DUHU,avibase-F0258298,exact,Dusky Hummingbird; code not confirmed by the BBL
+DUNI,avibase-67D59645,exact,Dusky Nightjar; code not confirmed by the BBL
+DUNL,avibase-15369E8E,exact,Dunlin
+DUPI,avibase-A057002F,exact,Dusky Pigeon; code not confirmed by the BBL
+DUTH,avibase-E3B69278,exact,Dusky Thrush; code not confirmed by the BBL
+DUWA,avibase-96819591,exact,Dusky Warbler; code not confirmed by the BBL
+DWAN,avibase-49D57DF3,exact,Dot-winged Antwren; code not confirmed by the BBL
+DWCU,avibase-F0677C4B,exact,Dwarf Cuckoo; code not confirmed by the BBL
+DWJA,avibase-945C18FA,exact,Dwarf Jay; code not confirmed by the BBL
+DWVI,avibase-CFAA6365,exact,Dwarf Vireo; code not confirmed by the BBL
+EABL,avibase-A8347C7D,exact,Eastern Bluebird
+EACT,avibase-FD0EC029,exact,Eastern Chat-Tanager; code not confirmed by the BBL
+EADO,avibase-71958FA9,exact,Eared Dove; code not confirmed by the BBL
+EAGR,avibase-32DCEC14,exact,Eared Grebe
+EAKI,avibase-082D833C,exact,Eastern Kingbird
+EAME,avibase-8CD66855,exact,Eastern Meadowlark
+EAPH,avibase-62CA2AF8,exact,Eastern Phoebe
+EAPO,avibase-4175CC34,exact,Eared Poorwill; code not confirmed by the BBL
+EAQU,avibase-83AB5D3D,exact,Eared Quetzal; code not confirmed by the BBL
+EASO,avibase-A69062C8,exact,Eastern Screech-Owl
+EATO,avibase-6090278A,exact,Eastern Towhee
+EAWP,avibase-9891BF73,exact,Eastern Wood-Pewee
+ECHU,avibase-B3F5E5E2,exact,Emerald-chinned Hummingbird; code not confirmed by the BBL
+EGGO,avibase-DA2F24E3,exact,Egyptian Goose; code not confirmed by the BBL
+EGWT,avibase-115F04DD,exact,Eurasian Green-winged Teal; code not confirmed by the BBL
+EHOB,avibase-E91E287A,exact,Eurasian Hobby; code not confirmed by the BBL
+ELEU,avibase-35A15369,exact,Elegant Euphonia; code not confirmed by the BBL
+ELOW,avibase-D74BA965,exact,Elf Owl
+ELQU,avibase-71FBF8D4,exact,Elegant Quail; code not confirmed by the BBL
+ELTE,avibase-3F9E1C51,exact,Elegant Tern
+ELTR,avibase-C5BEA9D9,exact,Elegant Trogon
+EMGO,avibase-1E6F0F8D,exact,Emperor Goose
+EMTA,avibase-C8B9D4AE,exact,Emerald Tanager; code not confirmed by the BBL
+ERFL,avibase-25B7AC2F,exact,Eye-ringed Flatbill; code not confirmed by the BBL
+ESBD,avibase-E21470F9,exact,Eastern Spot-billed Duck; code not confirmed by the BBL
+ESCU,avibase-FB9305DB,exact,Eskimo Curlew; code not confirmed by the BBL
+ETSP,avibase-C22FBF8D,exact,Eurasian Tree Sparrow
+EUBB,avibase-88BB4F2A,exact,Eurasian Blackbird; code not confirmed by the BBL
+EUBC,avibase-61F9065B,exact,Eurasian Blackcap; code not confirmed by the BBL
+EUBU,avibase-24764DC7,exact,Eurasian Bullfinch; code not confirmed by the BBL
+EUCD,avibase-0C1EFC9B,exact,Eurasian Collared-Dove; code not confirmed by the BBL
+EUCO,avibase-B682B2A9,exact,Eurasian Coot; code not confirmed by the BBL
+EUCU,avibase-3BB5CBA6,exact,Eurasian Curlew; code not confirmed by the BBL
+EUDO,avibase-20BE9DF1,exact,Eurasian Dotterel; code not confirmed by the BBL
+EUFL,avibase-C150D25D,exact,Euler's Flycatcher; code not confirmed by the BBL
+EUGO,avibase-59353A05,exact,European Goldfinch
+EUGP,avibase-25A20BA6,exact,European Golden-Plover; code not confirmed by the BBL
+EUJA,avibase-D4C32F8E,exact,Eurasian Jackdaw; code not confirmed by the BBL
+EUKE,avibase-2DAB45B8,exact,Eurasian Kestrel; code not confirmed by the BBL
+EUOY,avibase-ED663165,exact,Eurasian Oystercatcher; code not confirmed by the BBL
+EURO,avibase-E68C3C70,exact,European Robin; code not confirmed by the BBL
+EURS,avibase-A0A584C1,exact,Eurasian Spoonbill; code not confirmed by the BBL
+EUSI,avibase-9820CECA,exact,Eurasian Siskin; code not confirmed by the BBL
+EUSK,avibase-ED2AC04E,exact,Eurasian Skylark
+EUSP,avibase-E1638A37,exact,European Storm-Petrel; code not confirmed by the BBL
+EUST,avibase-94A44032,exact,European Starling
+EUTD,avibase-5788552B,exact,European Turtle-Dove; code not confirmed by the BBL
+EUWI,avibase-15EE0D36,exact,Eurasian Wigeon
+EUWO,avibase-BFE14290,exact,Eurasian Woodcock; code not confirmed by the BBL
+EUWR,avibase-B2E6AB9F,exact,Eurasian Wryneck; code not confirmed by the BBL
+EVGR,avibase-C6B5497C,exact,Evening Grosbeak
+EWCS,avibase-873DDCD2,exact,Eastern White-crowned Sparrow
+EWHO,avibase-A7119ADF,exact,Eastern Wattled Honeyeater
+EWME,avibase-7D31DA28,exact,Eastern/Western Meadowlark; code not confirmed by the BBL
+EWPW,avibase-1A09655B,exact,Eastern Whip-poor-will
+EWWA,avibase-369BAA3C,exact,Elfin-woods Warbler; code not confirmed by the BBL
+EYTH,avibase-6E24CCD1,exact,Eyebrowed Thrush; code not confirmed by the BBL
+EYWA,avibase-5487B650,exact,Eastern Yellow Wagtail
+FAAN,avibase-86C7F489,exact,Fasciated Antshrike; code not confirmed by the BBL
+FADU,avibase-978D4485,exact,Falcated Duck; code not confirmed by the BBL
+FBAR,avibase-9230DF7D,exact,Fiery-billed Aracari; code not confirmed by the BBL
+FBVI,avibase-D25FD07A,exact,Flat-billed Vireo; code not confirmed by the BBL
+FCTA,avibase-3C3C23CA,exact,Flame-colored Tanager; code not confirmed by the BBL
+FECU,avibase-DAF8F22B,exact,Far Eastern Curlew; code not confirmed by the BBL
+FEFL,avibase-B4C26D42,exact,Fernandina's Flicker; code not confirmed by the BBL
+FEHA,avibase-BA9191BC,exact,Ferruginous Hawk
+FEPO,avibase-40EB82DA,exact,Ferruginous Pygmy-Owl
+FFSH,avibase-08F22F84,exact,Flesh-footed Shearwater; code not confirmed by the BBL
+FICR,avibase-43E56D2C,exact,Fish Crow
+FIEL,avibase-D120D5A0,exact,Fieldfare; code not confirmed by the BBL
+FISP,avibase-E23F6DE0,exact,Field Sparrow
+FLFL,avibase-E8E65DD3,exact,Flammulated Flycatcher; code not confirmed by the BBL
+FLIN,avibase-03C21CAF,exact,Flicker Intergrade
+FLOW,avibase-1BF907B6,exact,Flammulated Owl
+FLSJ,avibase-D78D24B9,exact,Florida Scrub-Jay
+FOEL,avibase-54EC5236,exact,Forest Elaenia; code not confirmed by the BBL
+FOSP,avibase-3A7B1F59,exact,Fox Sparrow
+FOTE,avibase-D13B9122,exact,Forster's Tern
+FOTH,avibase-D2B2A4AF,exact,Forest Thrush; code not confirmed by the BBL
+FRGU,avibase-57C93A74,exact,Franklin's Gull
+FRTA,avibase-BCF7B722,exact,Flame-rumped Tanager; code not confirmed by the BBL
+FSSP,avibase-8C954D4E,exact,Five-striped Sparrow; code not confirmed by the BBL
+FTFL,avibase-A2510EF4,exact,Fork-tailed Flycatcher
+FTHE,avibase-4F6C5988,exact,Fasciated Tiger-Heron; code not confirmed by the BBL
+FTHU,avibase-09E88F83,exact,Fiery-throated Hummingbird; code not confirmed by the BBL
+FTHW,avibase-03561EAE,exact,Flame-throated Warbler; code not confirmed by the BBL
+FTSP,avibase-DD814006,exact,Fork-tailed Storm-Petrel; code not confirmed by the BBL
+FTWA,avibase-C35381D0,exact,Fan-tailed Warbler; code not confirmed by the BBL
+FUOW,avibase-E3E227D2,exact,Fulvous Owl; code not confirmed by the BBL
+FUWD,avibase-9A60617E,exact,Fulvous Whistling-Duck
+FVEU,avibase-0676F27A,exact,Fulvous-vented Euphonia; code not confirmed by the BBL
+GABU,avibase-CAE909E3,exact,Greater Antillean Bullfinch; code not confirmed by the BBL
+GADW,avibase-C235A4D7,exact,Gadwall
+GAEM,avibase-C99DAFD1,exact,Garden Emerald; code not confirmed by the BBL
+GAGR,avibase-E941AD9F,exact,Greater Antillean Grackle; code not confirmed by the BBL
+GAGT,avibase-8298ABC5,exact,Gray-and-gold Tanager; code not confirmed by the BBL
+GANT,avibase-0776F498,exact,Great Antshrike; code not confirmed by the BBL
+GAPE,avibase-0DF68A87,exact,Galapagos Petrel; code not confirmed by the BBL
+GAQU,avibase-C1ED9F86,exact,Gambel's Quail
+GARG,avibase-F577BA0F,exact,Garganey; code not confirmed by the BBL
+GARK,avibase-5900955B,exact,Green-and-rufous Kingfisher; code not confirmed by the BBL
+GASH,avibase-5FE42C6D,exact,Galapagos Shearwater; code not confirmed by the BBL
+GATH,avibase-AD61E929,exact,Garnet-throated Hummingbird; code not confirmed by the BBL
+GBAN,avibase-C5B34740,exact,Groove-billed Ani
+GBAT,avibase-1A965D60,exact,Gray-backed Tern; code not confirmed by the BBL
+GBBG,avibase-E826E9F3,exact,Great Black-backed Gull
+GBCH,avibase-5288BFA0,exact,Golden-browed Chlorophonia; code not confirmed by the BBL
+GBCR,avibase-8ABC8268,exact,Gray-breasted Crake; code not confirmed by the BBL
+GBEH,avibase-707547BB,exact,Gray-bellied Hawk; code not confirmed by the BBL
+GBFL,avibase-D460A5CB,exact,Golden-bellied Flycatcher; code not confirmed by the BBL
+GBHA,avibase-EE908632,exact,Great Black Hawk; code not confirmed by the BBL
+GBHE,avibase-93694BB5,exact,Great Blue Heron
+GBMG,avibase-4EF75683,exact,Green-breasted Mountain-gem; code not confirmed by the BBL
+GBSP,avibase-8FDDD147,exact,Green-backed Sparrow; code not confirmed by the BBL
+GBTE,avibase-87168739,exact,Gull-billed Tern
+GBWA,avibase-BFB6CAFA,exact,Golden-browed Warbler; code not confirmed by the BBL
+GBWO,avibase-9CE9EDF7,exact,Gray-breasted Woodpecker; code not confirmed by the BBL
+GBWR,avibase-5AEBD293,exact,Gray-barred Wren; code not confirmed by the BBL
+GBWW,avibase-57420691,exact,Gray-breasted Wood-Wren; code not confirmed by the BBL
+GCAF,avibase-DCCFF7D4,exact,Gray-capped Flycatcher; code not confirmed by the BBL
+GCAT,avibase-25D8B98B,exact,Grand Cayman Thrush; code not confirmed by the BBL
+GCBE,avibase-1E00CDF2,exact,Gray-collared Becard; code not confirmed by the BBL
+GCBR,avibase-826BF290,exact,Green-crowned Brilliant; code not confirmed by the BBL
+GCBT,avibase-6519222D,exact,Gray-cheeked/Bicknell's Thrush; code not confirmed by the BBL
+GCCU,avibase-618790D9,exact,Gray-capped Cuckoo; code not confirmed by the BBL
+GCDO,avibase-34B0DFFA,exact,Gray-chested Dove; code not confirmed by the BBL
+GCEM,avibase-05C96F92,exact,Golden-crowned Emerald; code not confirmed by the BBL
+GCFL,avibase-8D6D5F2B,exact,Great Crested Flycatcher
+GCHW,avibase-100C01C4,exact,Golden-cheeked Woodpecker; code not confirmed by the BBL
+GCKI,avibase-154BCCAE,exact,Golden-crowned Kinglet
+GCMA,avibase-84F26B47,exact,Golden-collared Manakin; code not confirmed by the BBL
+GCNU,avibase-DCC2CCEB,exact,Gray-cheeked Nunlet; code not confirmed by the BBL
+GCPT,avibase-D3C190C7,exact,Gray-crowned Palm-Tanager; code not confirmed by the BBL
+GCRF,avibase-029491CD,exact,Gray-crowned Rosy-Finch
+GCRS,avibase-E411C4C0,exact,Golden-crowned Spadebill; code not confirmed by the BBL
+GCRW,avibase-E15EEACD,exact,Golden-crowned Warbler; code not confirmed by the BBL
+GCSP,avibase-BD61BDEC,exact,Golden-crowned Sparrow
+GCTE,avibase-526978C4,exact,Great Crested Tern
+GCTH,avibase-B904BB22,exact,Gray-cheeked Thrush
+GCWA,avibase-8A35BFD6,exact,Golden-cheeked Warbler
+GCWR,avibase-A52752EF,exact,Gray-cowled Wood-Rail; code not confirmed by the BBL
+GCYE,avibase-2A09CA67,exact,Gray-crowned Yellowthroat; code not confirmed by the BBL
+GFGR,avibase-05336066,exact,Golden-fronted Greenlet; code not confirmed by the BBL
+GFHU,avibase-4E14B87E,exact,Green-fronted Hummingbird; code not confirmed by the BBL
+GFLY,avibase-DFF4AD06,exact,Grenada Flycatcher; code not confirmed by the BBL
+GFPE,avibase-DF92B7F9,exact,Gray-faced Petrel; code not confirmed by the BBL
+GFQD,avibase-947E8D75,exact,Gray-fronted Quail-Dove; code not confirmed by the BBL
+GFRL,avibase-0EB01930,exact,Green-fronted Lancebill; code not confirmed by the BBL
+GFWO,avibase-88C719E5,exact,Golden-fronted Woodpecker
+GGMA,avibase-8C233878,exact,Great Green Macaw; code not confirmed by the BBL
+GGOW,avibase-FA36ABE5,exact,Great Gray Owl
+GGWO,avibase-3EB825D5,exact,Golden-green Woodpecker; code not confirmed by the BBL
+GHCH,avibase-67504FA2,exact,Gray-headed Chickadee; code not confirmed by the BBL
+GHDO,avibase-A2066DD0,exact,Gray-headed Dove; code not confirmed by the BBL
+GHEC,avibase-3760C5DC,exact,Gray-headed Chachalaca; code not confirmed by the BBL
+GHET,avibase-05296BB4,exact,Gray-headed Tanager; code not confirmed by the BBL
+GHGU,avibase-6EB497FA,exact,Gray-hooded Gull; code not confirmed by the BBL
+GHJU,avibase-D068B5FE,exact,Gray-headed Junco
+GHKI,avibase-C2A2B363,exact,Gray-headed Kite; code not confirmed by the BBL
+GHMA,avibase-1C713394,exact,Golden-headed Manakin; code not confirmed by the BBL
+GHOT,avibase-C8C30E94,exact,Golden-hooded Tanager; code not confirmed by the BBL
+GHOW,avibase-AC8B8FC6,exact,Great Horned Owl
+GHPI,avibase-8CED4737,exact,Gray-headed Piprites; code not confirmed by the BBL
+GHQU,avibase-A9525D74,exact,Golden-headed Quetzal; code not confirmed by the BBL
+GICO,avibase-91375A56,exact,Giant Cowbird; code not confirmed by the BBL
+GIFL,avibase-28E5D551,exact,Gilded Flicker
+GIKI,avibase-26D5D80F,exact,Giant Kingbird; code not confirmed by the BBL
+GIWO,avibase-377525FA,exact,Gila Woodpecker
+GIWR,avibase-ECCBDBAF,exact,Giant Wren; code not confirmed by the BBL
+GKIN,avibase-ED7D6741,exact,Green Kingfisher
+GKIS,avibase-9C883C7B,exact,Great Kiskadee
+GLGU,avibase-A59FA446,exact,Glaucous Gull
+GLHA,avibase-4ECE179D,exact,Gray-lined Hawk; code not confirmed by the BBL
+GLIB,avibase-D4540F88,exact,Glossy Ibis
+GLTH,avibase-DA7DAB3E,exact,Glow-throated Hummingbird; code not confirmed by the BBL
+GMAG,avibase-03680018,exact,Green Mango; code not confirmed by the BBL
+GMAK,avibase-A0E54EB9,exact,Green Manakin; code not confirmed by the BBL
+GMKI,avibase-4D9CF8EC,exact,Guam Kingfisher; replaced or other code
+GNBM,avibase-3625DE61,exact,Green-breasted Mango; code not confirmed by the BBL
+GNLA,avibase-75BA8D16,exact,Greater Necklaced Laughingthrush; code not confirmed by the BBL
+GNTA,avibase-7F583873,exact,Green-naped Tanager; code not confirmed by the BBL
+GNWO,avibase-CF141866,exact,Golden-naped Woodpecker; code not confirmed by the BBL
+GOCF,avibase-BB58F50E,exact,Golden-crowned Flycatcher; code not confirmed by the BBL
+GOEA,avibase-5F8E7CA8,exact,Golden Eagle
+GOSW,avibase-21BA7041,exact,Golden Swallow; code not confirmed by the BBL
+GOVI,avibase-CCF80099,exact,Golden Vireo; code not confirmed by the BBL
+GOWO,avibase-1161239F,exact,Golden-olive Woodpecker; code not confirmed by the BBL
+GRAF,avibase-B1C204EC,exact,Gray Francolin; code not confirmed by the BBL
+GRAH,avibase-6429024D,exact,Gray Heron; code not confirmed by the BBL
+GRAK,avibase-F5388B5E,exact,Gray Kingbird
+GRAM,avibase-8FE1196F,exact,Greater Amakihi; code not confirmed by the BBL
+GRAP,avibase-C013A20E,exact,Gray Partridge
+GRAT,avibase-A3E0C737,exact,Gray Thrasher; code not confirmed by the BBL
+GRAU,avibase-57D2F32E,exact,Great Auk; code not confirmed by the BBL
+GRAW,avibase-AE073221,exact,Gray Wagtail; code not confirmed by the BBL
+GRBU,avibase-DB4D5342,exact,Gray Bunting; code not confirmed by the BBL
+GRCA,avibase-95B77F08,exact,Gray Catbird
+GRCO,avibase-3DF5C587,exact,Great Cormorant
+GRCU,avibase-BA8A14D2,exact,Great Curassow; code not confirmed by the BBL
+GRCW,avibase-161DCA9C,exact,Gray-crowned Woodpecker; code not confirmed by the BBL
+GRDO,avibase-4A922076,exact,Grenada Dove; code not confirmed by the BBL
+GREF,avibase-788EBCAB,exact,Great Frigatebird; code not confirmed by the BBL
+GREG,avibase-49D9148A,exact,Great Egret
+GREH,avibase-5C47DAE8,exact,Green Hermit; code not confirmed by the BBL
+GREJ,avibase-268D9909,exact,Great Jacamar; code not confirmed by the BBL
+GREL,avibase-F219499B,exact,Greenish Elaenia; code not confirmed by the BBL
+GREP,avibase-67D6698A,exact,Green Parakeet; code not confirmed by the BBL
+GRET,avibase-88B5FB8A,exact,Green Thorntail; code not confirmed by the BBL
+GRFL,avibase-DACF7A98,exact,Gray Flycatcher
+GRGO,avibase-4AED44E8,exact,Graylag Goose; code not confirmed by the BBL
+GRGU,avibase-804CCA3A,exact,Gray Gull; code not confirmed by the BBL
+GRHA,avibase-943AA4FB,exact,Gray Hawk
+GRHE,avibase-86D45B8F,exact,Green Heron
+GRHO,avibase-64E4030B,exact,Green Honeycreeper; code not confirmed by the BBL
+GRIB,avibase-08DD4E80,exact,Green Ibis; code not confirmed by the BBL
+GRJA,avibase-361B447A,exact,Green Jay
+GRKF,avibase-58F9A637,exact,Greater Koa-Finch; code not confirmed by the BBL
+GRKN,avibase-09C51FA9,exact,Great Knot; code not confirmed by the BBL
+GRLC,avibase-D59B5B68,exact,Great Lizard-Cuckoo; code not confirmed by the BBL
+GRNI,avibase-7A2734EB,exact,Gray Nightjar; code not confirmed by the BBL
+GRPC,avibase-F59448B7,exact,Greater Prairie-Chicken
+GRPE,avibase-4CAD4149,exact,Greater Pewee
+GRPO,avibase-EBEFFDBF,exact,Great Potoo; code not confirmed by the BBL
+GRPU,avibase-A10F06E5,exact,Greenish Puffleg; code not confirmed by the BBL
+GRRO,avibase-DB5DABCF,exact,Greater Roadrunner
+GRSA,avibase-A7B17EFC,exact,Green Sandpiper; code not confirmed by the BBL
+GRSC,avibase-25C94A8F,exact,Greater Scaup
+GRSF,avibase-18003191,exact,Gray Silky-flycatcher; code not confirmed by the BBL
+GRSG,avibase-B7E467E2,exact,Greater Sage-Grouse
+GRSH,avibase-8B879DFA,exact,Great Shearwater; code not confirmed by the BBL
+GRSK,avibase-BB041C6E,exact,Great Skua; code not confirmed by the BBL
+GRSP,avibase-5BFFE091,exact,Grasshopper Sparrow
+GRSV,avibase-1A8BAFCA,exact,Green Shrike-Vireo; code not confirmed by the BBL
+GRSW,avibase-0F898234,exact,Gray-rumped Swift; code not confirmed by the BBL
+GRTA,avibase-0DD11B75,exact,Greater Ani; code not confirmed by the BBL
+GRTI,avibase-42D72AE1,exact,Great Tinamou; code not confirmed by the BBL
+GRTR,avibase-65229424,exact,Gray Trembler; code not confirmed by the BBL
+GRUP,avibase-E43CCCA6,exact,Green-rumped Parrotlet; code not confirmed by the BBL
+GRVI,avibase-48DBE76D,exact,Gray Vireo
+GRWA,avibase-946DCF53,exact,Grace's Warbler
+GRWR,avibase-CB4C1514,exact,Grass Wren; code not confirmed by the BBL
+GRYE,avibase-6EB81C98,exact,Greater Yellowlegs
+GRYF,avibase-85C6D2E5,exact,Grassland Yellow-Finch; code not confirmed by the BBL
+GSAP,avibase-98B9C10B,exact,Greater Sand-Plover; code not confirmed by the BBL
+GSBR,avibase-86466110,exact,Green-striped Brushfinch; code not confirmed by the BBL
+GSFL,avibase-B4FF5927,exact,Gray-streaked Flycatcher; code not confirmed by the BBL
+GSTS,avibase-88679F12,exact,Great Swallow-tailed Swift; code not confirmed by the BBL
+GSWO,avibase-D754DB85,exact,Great Spotted Woodpecker; code not confirmed by the BBL
+GTCA,avibase-C68FB697,exact,Green-throated Carib; code not confirmed by the BBL
+GTCH,avibase-695C0322,exact,Gray-throated Chat; code not confirmed by the BBL
+GTGR,avibase-5CBA3391,exact,Great-tailed Grackle
+GTLE,avibase-217490B5,exact,Gray-throated Leaftosser; code not confirmed by the BBL
+GTMG,avibase-9A164FA0,exact,Green-throated Mountain-gem; code not confirmed by the BBL
+GTTA,avibase-29256A38,exact,Gray-tailed Tattler; code not confirmed by the BBL
+GTTO,avibase-45D829B3,exact,Green-tailed Towhee
+GTWA,avibase-CE22ADAB,exact,Green-tailed Warbler; code not confirmed by the BBL
+GUCA,avibase-38DF393D,exact,Guadalupe Caracara; code not confirmed by the BBL
+GUHA,avibase-0EDF5A1C,exact,Gundlach's Hawk; code not confirmed by the BBL
+GUJU,avibase-31EB349A,exact,Guadalupe Junco; code not confirmed by the BBL
+GUKI,avibase-4D9CF8EC,exact,Guam Kingfisher
+GUMU,avibase-2A8D086D,exact,Guadalupe Murrelet; code not confirmed by the BBL
+GUSG,avibase-7071D403,exact,Gunnison Sage-Grouse
+GUSP,avibase-6FC4B715,exact,Guadalupe Storm-Petrel; code not confirmed by the BBL
+GUTY,avibase-236A79C7,exact,Guatemalan Tyrannulet; code not confirmed by the BBL
+GUWO,avibase-21DB707D,exact,Guadeloupe Woodpecker; code not confirmed by the BBL
+GVIO,avibase-B9BA2058,exact,Mexican Violetear
+GWCS,avibase-DCA59B9B,exact,Gambel's White-crowned Sparrow
+GWFG,avibase-466E9077,exact,Greater White-fronted Goose
+GWGU,avibase-03AC32BA,exact,Glaucous-winged Gull
+GWHE,avibase-B337D50F,exact,Great White Heron; code not confirmed by the BBL
+GWWA,avibase-83F326C8,exact,Golden-winged Warbler
+GYBM,avibase-ECA64B18,exact,Gray-breasted Martin; code not confirmed by the BBL
+GYRF,avibase-E19252A7,exact,Gyrfalcon
+HAAK,avibase-B690DF97,exact,Hawaii Akepa; code not confirmed by the BBL
+HAAM,avibase-ABB15738,exact,Hawaii Amakihi; code not confirmed by the BBL
+HACO,avibase-5E3BDB15,exact,Hawaiian Coot; code not confirmed by the BBL
+HADU,avibase-BCBD2EAE,exact,Harlequin Duck
+HAEA,avibase-4D324C9C,exact,Harpy Eagle; code not confirmed by the BBL
+HAEL,avibase-0E48C9D0,exact,Hawaii Elepaio; code not confirmed by the BBL
+HAFL,avibase-1EB2595E,exact,Hammond's Flycatcher
+HAGA,avibase-F3E763F3,exact,Hawaiian Gallinule; code not confirmed by the BBL
+HAGO,avibase-EDB18078,exact,Hawaiian Goose; code not confirmed by the BBL
+HALH,avibase-655FD895,exact,Harlan's Hawk; code not confirmed by the BBL
+HAMA,avibase-D7D0A5F1,exact,Hawaii Mamo; code not confirmed by the BBL
+HAOO,avibase-07958FE0,exact,Hawaii Oo; code not confirmed by the BBL
+HAPE,avibase-E4AFFBF2,exact,Hawaiian Petrel; code not confirmed by the BBL
+HARA,avibase-FC472EB7,exact,Hawaiian Rail; code not confirmed by the BBL
+HASH,avibase-FBED1927,exact,Harris's Hawk
+HASP,avibase-DDAF0666,exact,Harris's Sparrow
+HAST,avibase-312A6569,exact,Hawaiian Stilt; code not confirmed by the BBL
+HAWD,avibase-250EA983,exact,Hawaiian Duck; code not confirmed by the BBL
+HAWF,avibase-84E1F114,exact,Hawfinch; code not confirmed by the BBL
+HAWH,avibase-7B3AB998,exact,Hawaiian Hawk; code not confirmed by the BBL
+HAWO,avibase-9D06AF89,exact,Hairy Woodpecker
+HAWR,avibase-5F71C217,exact,Happy Wren; code not confirmed by the BBL
+HBKI,avibase-DCB3560C,exact,Hook-billed Kite
+HCRE,avibase-DD65F272,exact,Hawaii Creeper; code not confirmed by the BBL
+HCRO,avibase-2CDECD36,exact,Hawaiian Crow; code not confirmed by the BBL
+HCRW,avibase-F13D8350,exact,Hooded Crow; code not confirmed by the BBL
+HDFL,avibase-22909A77,exact,Hammond's/Dusky Flycatcher; code not confirmed by the BBL
+HEEG,avibase-6996D540,exact,Heermann's Gull
+HELG,avibase-1044B438,exact,Helmeted Guineafowl; code not confirmed by the BBL
+HEPE,avibase-6C348817,exact,Herald Petrel; code not confirmed by the BBL
+HERG,avibase-0468B0B6,close,Herring Gull; the species before it was split
+HESP,avibase-CDA2F827,exact,Henslow's Sparrow
+HETA,avibase-083E787F,exact,Hepatic Tanager
+HETH,avibase-B01E8BD4,exact,Hermit Thrush
+HEWA,avibase-0EB07C12,exact,Hermit Warbler
+HICR,avibase-30E7CF04,exact,Hispaniolan Crossbill; code not confirmed by the BBL
+HIEM,avibase-DD88EB5A,exact,Hispaniolan Emerald; code not confirmed by the BBL
+HIGU,avibase-E627D25F,exact,Highland Guan; code not confirmed by the BBL
+HILC,avibase-C6180718,exact,Hispaniolan Lizard-Cuckoo; code not confirmed by the BBL
+HIOR,avibase-4760A99A,exact,Hispaniolan Oriole; code not confirmed by the BBL
+HIPE,avibase-37895593,exact,Hispaniolan Pewee; code not confirmed by the BBL
+HISN,avibase-AC2DD69D,exact,Himalayan Snowcock; code not confirmed by the BBL
+HISP,avibase-E5BFABA7,exact,Hispaniolan Spindalis; code not confirmed by the BBL
+HITI,avibase-66C31E09,exact,Highland Tinamou; code not confirmed by the BBL
+HITR,avibase-D0BAA2BA,exact,Hispaniolan Trogon; code not confirmed by the BBL
+HIWO,avibase-3E7320BD,exact,Hispaniolan Woodpecker; code not confirmed by the BBL
+HOEM,avibase-B1DACE3B,exact,Honduran Emerald; code not confirmed by the BBL
+HOFI,avibase-89431E9F,exact,House Finch
+HOGR,avibase-018B3169,exact,Horned Grebe
+HOGU,avibase-9584A5CA,exact,Horned Guan; code not confirmed by the BBL
+HOLA,avibase-FC0A1D95,exact,Horned Lark
+HOME,avibase-60E6081E,exact,Hooded Merganser
+HOOG,avibase-5C079E0C,exact,Hooded Grosbeak; code not confirmed by the BBL
+HOOR,avibase-526A3692,exact,Hooded Oriole
+HOPU,avibase-24111FA5,exact,Horned Puffin
+HORE,avibase-D23A3F75,exact,Hoary Redpoll
+HOSP,avibase-240E3390,exact,House Sparrow
+HOWA,avibase-15EB3000,exact,Hooded Warbler
+HOWO,avibase-5EE1961C,exact,Hoffmann's Woodpecker; code not confirmed by the BBL
+HOWR,avibase-46A74E57,close,Unidentified House Wren; replaced or other code
+HOYE,avibase-24ED5D5C,exact,Hooded Yellowthroat; code not confirmed by the BBL
+HPAK,avibase-FA662936,exact,Hispaniolan Parakeet; code not confirmed by the BBL
+HUGO,avibase-93013964,exact,Hudsonian Godwit
+HUSA,avibase-8BF8D468,exact,Humboldt's Sapphire; code not confirmed by the BBL
+HUVI,avibase-1BDF5C00,exact,Hutton's Vireo
+HYIB,avibase-42C0A953,close,Hybrid Ibis; the parents are not given
+IBIW,avibase-34734838,exact,Ivory-billed Woodcreeper; code not confirmed by the BBL
+IBWO,avibase-86E7578A,exact,Ivory-billed Woodpecker; code not confirmed by the BBL
+ICGU,avibase-FB4FCB27,exact,Iceland Gull
+IIWI,avibase-A71C0CB7,exact,Iiwi; code not confirmed by the BBL
+IMWO,avibase-4D0B7931,exact,Imperial Woodpecker; code not confirmed by the BBL
+INBU,avibase-043F337A,exact,Indigo Bunting
+INDO,avibase-BFE74235,exact,Inca Dove
+INPE,avibase-A8C34DC9,exact,Indian Peafowl
+INSI,avibase-C03E353A,exact,Indian Silverbill; code not confirmed by the BBL
+INTE,avibase-FF6C3B9C,exact,Inca Tern; code not confirmed by the BBL
+INWO,avibase-0CE9F483,exact,Inagua Woodstar; code not confirmed by the BBL
+IPSP,avibase-710D51E9,exact,Ipswich Sparrow; code not confirmed by the BBL
+ISCA,avibase-191B68BC,exact,Island Canary; code not confirmed by the BBL
+ISSJ,avibase-0B136C63,exact,Island Scrub-Jay
+ISWR,avibase-B5E5DF75,exact,Isthmian Wren; code not confirmed by the BBL
+IVGU,avibase-FED91A1F,exact,Ivory Gull; code not confirmed by the BBL
+JABE,avibase-7D41A02F,exact,Jamaican Becard; code not confirmed by the BBL
+JABI,avibase-49BD1F79,exact,Jabiru; code not confirmed by the BBL
+JABL,avibase-F8918F08,exact,Jamaican Blackbird; code not confirmed by the BBL
+JABW,avibase-7D1FD35D,exact,Japanese Bush-Warbler; code not confirmed by the BBL
+JACR,avibase-58AEF90C,exact,Jamaican Crow; code not confirmed by the BBL
+JAEL,avibase-321B1AA0,exact,Jamaican Elaenia; code not confirmed by the BBL
+JAEU,avibase-2F99B3B8,exact,Jamaican Euphonia; code not confirmed by the BBL
+JALC,avibase-ECDCF2B9,exact,Jamaican Lizard-Cuckoo; code not confirmed by the BBL
+JAMA,avibase-99EDC044,exact,Jamaican Mango; code not confirmed by the BBL
+JAMS,avibase-611D2C6B,exact,Jamaican Spindalis; code not confirmed by the BBL
+JAOR,avibase-4690E0C3,exact,Jamaican Oriole; code not confirmed by the BBL
+JAOW,avibase-F85D5EC3,exact,Jamaican Owl; code not confirmed by the BBL
+JAPA,avibase-07EC934E,exact,Jamaican Pauraque; code not confirmed by the BBL
+JAPE,avibase-BBBAE4D2,exact,Jamaican Pewee; code not confirmed by the BBL
+JAQU,avibase-110CF425,exact,Japanese Quail; code not confirmed by the BBL
+JASN,avibase-1A15F0C6,exact,Jack Snipe; code not confirmed by the BBL
+JASP,avibase-549BEA0C,exact,Java Sparrow; code not confirmed by the BBL
+JATO,avibase-F9828C2A,exact,Jamaican Tody; code not confirmed by the BBL
+JAVI,avibase-E57A8704,exact,Jamaican Vireo; code not confirmed by the BBL
+JAWO,avibase-55134E01,exact,Jamaican Woodpecker; code not confirmed by the BBL
+JEAN,avibase-88A9D9C5,exact,Jet Antbird; code not confirmed by the BBL
+JFPE,avibase-DC2BA23B,exact,Juan Fernandez Petrel; code not confirmed by the BBL
+JOPE,avibase-F501ED18,exact,Jouanin's Petrel; code not confirmed by the BBL
+JUTI,avibase-E366AB90,exact,Juniper Titmouse
+KAAK,avibase-B50DDCA2,exact,Kauai Akialoa; code not confirmed by the BBL
+KAAM,avibase-5305B509,exact,Kauai Amakihi; code not confirmed by the BBL
+KAEL,avibase-0E7C7C85,exact,Kauai Elepaio; code not confirmed by the BBL
+KAKA,avibase-3DB0103D,exact,Kakawahie; code not confirmed by the BBL
+KAMA,avibase-2641F161,exact,Kamao; code not confirmed by the BBL
+KANU,avibase-FBE9861A,exact,Kauai Nukupuu; code not confirmed by the BBL
+KAOO,avibase-D4D46BE5,exact,Kauai Oo; code not confirmed by the BBL
+KAPH,avibase-93A17734,exact,Kalij Pheasant; code not confirmed by the BBL
+KBMO,avibase-A8FEEA01,exact,Keel-billed Motmot; code not confirmed by the BBL
+KBTO,avibase-BB0FBBA4,exact,Keel-billed Toucan; code not confirmed by the BBL
+KEGU,avibase-E6536E4E,exact,Kelp Gull
+KEPE,avibase-889232C7,exact,Kermadec Petrel; code not confirmed by the BBL
+KEWA,avibase-8C105C3C,exact,Kentucky Warbler
+KIEI,avibase-F3D74914,exact,King Eider
+KILL,avibase-BCF9A19A,exact,Killdeer
+KIMU,avibase-7AD855E2,exact,Kittlitz's Murrelet
+KIOE,avibase-511F5AF7,exact,Kioea; code not confirmed by the BBL
+KIRA,avibase-0BB84341,exact,King Rail
+KIVU,avibase-9306DA2F,exact,King Vulture; code not confirmed by the BBL
+KIWA,avibase-B9A2B7CC,exact,Kirtland's Warbler
+KLWA,avibase-CF467708,exact,Kamchatka Leaf Warbler; code not confirmed by the BBL
+KOGR,avibase-16AF165D,exact,Kona Grosbeak; code not confirmed by the BBL
+KUGU,avibase-0C55DFCC,exact,Kumlien's Gull; code not confirmed by the BBL
+KWQD,avibase-913CBCDF,exact,Key West Quail-Dove; code not confirmed by the BBL
+LAAL,avibase-98FB6D4B,exact,Laysan Albatross
+LABD,avibase-80897D19,exact,Labrador Duck; code not confirmed by the BBL
+LAFA,avibase-24C90C1A,exact,Laughing Falcon; code not confirmed by the BBL
+LAFI,avibase-AFEB17B8,exact,Laysan Finch; code not confirmed by the BBL
+LAFL,avibase-DBF55732,exact,Lesser Antillean Flycatcher; code not confirmed by the BBL
+LAGO,avibase-C27D9E26,exact,Lawrence's Goldfinch
+LAGU,avibase-6CDC3C9C,exact,Laughing Gull
+LALO,avibase-3534E4CE,exact,Lapland Longspur
+LAMO,avibase-BF431930,exact,Lanceolated Monklet; code not confirmed by the BBL
+LANB,avibase-B371AC33,exact,Lesser Antillean Bullfinch; code not confirmed by the BBL
+LANH,avibase-544B1381,exact,Lanai Hookbill; code not confirmed by the BBL
+LANW,avibase-10A37318,exact,Lanceolated Warbler; code not confirmed by the BBL
+LAPE,avibase-6C5E4245,exact,Lesser Antillean Pewee; code not confirmed by the BBL
+LARA,avibase-2699DCAF,exact,Laysan Rail; code not confirmed by the BBL
+LARB,avibase-938C5572,exact,Lark Bunting
+LASA,avibase-D09BB873,exact,Lesser Antillean Saltator; code not confirmed by the BBL
+LASP,avibase-78509A5D,exact,Lark Sparrow
+LASW,avibase-0E688C13,exact,Lesser Antillean Swift; code not confirmed by the BBL
+LATA,avibase-0006C3E8,exact,Lesser Antillean Tanager; code not confirmed by the BBL
+LATM,avibase-1987669E,exact,Lance-tailed Manakin; code not confirmed by the BBL
+LAVW,avibase-174BFAB6,exact,Lavender Waxbill; code not confirmed by the BBL
+LAWA,avibase-362AF07B,exact,Lawrence's Warbler
+LAYD,avibase-3F444E5A,exact,Laysan Duck; code not confirmed by the BBL
+LAYH,avibase-4309F417,exact,Laysan Honeycreeper; code not confirmed by the BBL
+LAZB,avibase-9F67F3AF,exact,Lazuli Bunting
+LBBG,avibase-2D52E3A5,exact,Lesser Black-backed Gull
+LBCU,avibase-5284C27B,exact,Long-billed Curlew
+LBDO,avibase-CB343E43,exact,Long-billed Dowitcher
+LBGN,avibase-32BF3F02,exact,Long-billed Gnatwren; code not confirmed by the BBL
+LBHE,avibase-11512CF4,exact,Little Blue Heron
+LBIH,avibase-E2EAB55E,exact,Long-billed Hermit; code not confirmed by the BBL
+LBMU,avibase-0518820F,exact,Long-billed Murrelet; code not confirmed by the BBL
+LBSF,avibase-2824A1D9,exact,Large-billed Seed-Finch; code not confirmed by the BBL
+LBST,avibase-7DB659EF,exact,Long-billed Starthroat; code not confirmed by the BBL
+LBTE,avibase-C3C30D03,exact,Large-billed Tern; code not confirmed by the BBL
+LBTH,avibase-6CB9F53A,exact,Long-billed Thrasher
+LBVI,avibase-96D32EE5,exact,Least Bell's Vireo; code not confirmed by the BBL
+LBWO,avibase-2CE418F2,exact,Ladder-backed Woodpecker
+LCGO,avibase-D44C5CFA,close,Large Canada Goose
+LCSP,avibase-B656B15D,exact,LeConte's Sparrow
+LCTH,avibase-6DF504ED,exact,LeConte's Thrasher
+LEAK,avibase-67049C23,exact,Lesser Akialoa; code not confirmed by the BBL
+LEAU,avibase-044509DA,exact,Least Auklet; code not confirmed by the BBL
+LEBI,avibase-0B361ED8,exact,Least Bittern
+LEEL,avibase-6AC0CC9E,exact,Lesser Elaenia; code not confirmed by the BBL
+LEFL,avibase-F5837054,exact,Least Flycatcher
+LEFR,avibase-09ED7E92,exact,Lesser Frigatebird; code not confirmed by the BBL
+LEGC,avibase-BE08306A,exact,Lesser Ground-Cuckoo; code not confirmed by the BBL
+LEGO,avibase-CD5C21CA,exact,Lesser Goldfinch
+LEGR,avibase-267BDB86,exact,Least Grebe
+LEKF,avibase-8C3D2DCA,exact,Lesser Koa-Finch; code not confirmed by the BBL
+LEKI,avibase-5B0BE8AD,exact,Lesser Kiskadee; code not confirmed by the BBL
+LEMO,avibase-AAADA063,exact,Lesson's Motmot; code not confirmed by the BBL
+LENI,avibase-9690689D,exact,Lesser Nighthawk
+LEOW,avibase-FC4D40D2,exact,Long-eared Owl
+LEPA,avibase-5E7F4216,exact,Least Pauraque; code not confirmed by the BBL
+LEPC,avibase-CFFD1491,exact,Lesser Prairie-Chicken
+LERE,avibase-D41F1614,exact,Lesser Redpoll; code not confirmed by the BBL
+LERO,avibase-531820DD,exact,Lesser Roadrunner; code not confirmed by the BBL
+LESA,avibase-A47B0BD4,exact,Least Sandpiper
+LESC,avibase-50566E50,exact,Lesser Scaup
+LESG,avibase-58274D5F,exact,Lesser Greenlet; code not confirmed by the BBL
+LESP,avibase-C5FB15C6,exact,Leach's Storm-Petrel
+LETE,avibase-BE78E765,exact,Least Tern
+LEVI,avibase-94CB63F7,exact,Lesser Violetear; code not confirmed by the BBL
+LEWH,avibase-0DCD05BE,exact,Lesser Whitethroat; code not confirmed by the BBL
+LEWO,avibase-E7C9A1F5,exact,Lewis's Woodpecker
+LEYE,avibase-2C7A2673,exact,Lesser Yellowlegs
+LFFI,avibase-EF23B33C,exact,Large-footed Finch; code not confirmed by the BBL
+LIBI,avibase-7AAD57AC,exact,Little Bittern; code not confirmed by the BBL
+LIBU,avibase-1866F80E,exact,Little Bunting; code not confirmed by the BBL
+LICU,avibase-C00E1EB8,exact,Little Curlew; code not confirmed by the BBL
+LIEG,avibase-F2858F9F,exact,Little Egret
+LIFG,avibase-93B02145,exact,Lineated Foliage-gleaner; code not confirmed by the BBL
+LIGU,avibase-F89FD6E3,exact,Little Gull
+LIMP,avibase-5D864313,exact,Limpkin
+LISE,avibase-7B104DA6,exact,Lined Seedeater; code not confirmed by the BBL
+LISP,avibase-AF49F890,exact,Lincoln's Sparrow
+LIST,avibase-9936FF4A,exact,Little Stint; code not confirmed by the BBL
+LITC,avibase-07DD8007,exact,Little Cuckoo; code not confirmed by the BBL
+LITE,avibase-17310BF0,exact,Little Tern; code not confirmed by the BBL
+LITI,avibase-39DD9DD7,exact,Little Tinamou; code not confirmed by the BBL
+LIWO,avibase-3CD8FECC,exact,Lineated Woodpecker; code not confirmed by the BBL
+LLBU,avibase-CC65921F,exact,Long-legged Buzzard; code not confirmed by the BBL
+LMAL,avibase-1819ECCE,exact,Light-mantled Albatross; code not confirmed by the BBL
+LOCO,avibase-6D5FE7C8,exact,Lovely Cotinga; code not confirmed by the BBL
+LOKI,avibase-7E0CD776,exact,Loggerhead Kingbird; code not confirmed by the BBL
+LOSH,avibase-36171C2B,exact,Loggerhead Shrike
+LOTM,avibase-F4A5EA23,exact,Long-tailed Manakin; code not confirmed by the BBL
+LOWA,avibase-7AB0F3A4,exact,Louisiana Waterthrush
+LRPL,avibase-35EC3BBF,exact,Little Ringed Plover; code not confirmed by the BBL
+LRSP,avibase-66DA1FB3,exact,Siberian Sand-Plover; replaced or other code
+LSAP,avibase-8A4C4629,exact,Lesser Sand-Plover; code not confirmed by the BBL
+LSFL,avibase-A7BEC2BF,exact,La Sagra's Flycatcher; code not confirmed by the BBL
+LSGO,avibase-3B4BA25B,exact,Lesser Snow Goose
+LSTA,avibase-A66397C6,exact,Lemon-spectacled Tanager; code not confirmed by the BBL
+LSTH,avibase-24058626,exact,La Selle Thrush; code not confirmed by the BBL
+LSTP,avibase-183CC218,exact,Least Storm-Petrel; code not confirmed by the BBL
+LSTS,avibase-9E39F33E,exact,Lesser Swallow-tailed Swift; code not confirmed by the BBL
+LTDU,avibase-AF0C7BDE,exact,Long-tailed Duck
+LTJA,avibase-1D446440,exact,Long-tailed Jaeger
+LTSF,avibase-12D30D1A,exact,Long-tailed Silky-flycatcher; code not confirmed by the BBL
+LTST,avibase-7D629288,exact,Long-toed Stint; code not confirmed by the BBL
+LTTR,avibase-9DFCC417,exact,Lattice-tailed Trogon; code not confirmed by the BBL
+LTTY,avibase-3EB54C47,exact,Long-tailed Tyrant; code not confirmed by the BBL
+LTWP,avibase-B6A6A4A0,exact,Long-tailed Wood-Partridge; code not confirmed by the BBL
+LUHU,avibase-AB658C2D,exact,Lucifer Hummingbird
+LUWA,avibase-E8EB3C96,exact,Lucy's Warbler
+LWFG,avibase-184D2329,exact,Lesser White-fronted Goose; code not confirmed by the BBL
+LWHA,avibase-07E22FE2,exact,Long-winged Harrier; code not confirmed by the BBL
+LYHV,avibase-4807686B,exact,Lesser Yellow-headed Vulture; code not confirmed by the BBL
+MAAK,avibase-8904189E,exact,Maui Akepa; code not confirmed by the BBL
+MAAL,avibase-D94752EA,exact,Maui Alauahio; code not confirmed by the BBL
+MAAN,avibase-9E2E1D37,exact,Mayan Antthrush; code not confirmed by the BBL
+MABO,avibase-22D1B4A2,exact,Masked Booby
+MACU,avibase-84F096F7,exact,Mangrove Cuckoo
+MADU,avibase-98C6F885,exact,Masked Duck; code not confirmed by the BBL
+MAFR,avibase-8AA3B42E,exact,Magnificent Frigatebird
+MAGO,avibase-249AE8DF,exact,Marbled Godwit
+MAGU,avibase-683C03D9,exact,Dolphin Gull; replaced or other code
+MAHU,avibase-837E6B04,exact,Mangrove Hummingbird; code not confirmed by the BBL
+MALL,avibase-85625D75,exact,Mallard
+MAMU,avibase-31557374,exact,Marbled Murrelet
+MANS,avibase-DBF8F78C,exact,Mangrove Swallow; code not confirmed by the BBL
+MANU,avibase-43F17FD6,exact,Maui Nukupuu; code not confirmed by the BBL
+MAOR,avibase-ED0ABA39,exact,Martinique Oriole; code not confirmed by the BBL
+MAPA,avibase-99A702C3,exact,Maui Parrotbill; code not confirmed by the BBL
+MARA,avibase-89DB7F74,exact,Mangrove Rail; code not confirmed by the BBL
+MASA,avibase-15CF9352,exact,Marsh Sandpiper; code not confirmed by the BBL
+MASH,avibase-5AEDC002,exact,Manx Shearwater
+MASO,avibase-024EB09F,exact,Middle American Screech-Owl; code not confirmed by the BBL
+MASP,avibase-326E50B4,exact,Markham's Storm-Petrel; code not confirmed by the BBL
+MAST,avibase-4AB9F632,exact,Maguari Stork; code not confirmed by the BBL
+MASW,avibase-F8E58F0F,exact,Mariana Swiftlet
+MATI,avibase-EA93E0B1,exact,Masked Tityra; code not confirmed by the BBL
+MAVI,avibase-A1FD40E8,exact,Mangrove Vireo; code not confirmed by the BBL
+MAWA,avibase-1E82CE1E,exact,Magnolia Warbler
+MAWQ,avibase-B41E681C,exact,Marbled Wood-Quail; code not confirmed by the BBL
+MAWR,avibase-787E0536,exact,Marsh Wren; the species before it was split
+MBDH,avibase-43C9473C,exact,Mallard x American Black Duck hybrid
+MCGD,avibase-B3FE23FB,exact,Maroon-chested Ground Dove; code not confirmed by the BBL
+MCGO,avibase-C86F2A24,exact,Minima Cackling Goose
+MCLO,avibase-61E5A0E3,exact,McCown's Longspur
+MCTY,avibase-17E6282F,exact,Mouse-colored Tyrannulet; code not confirmed by the BBL
+MEBL,avibase-19784EAF,exact,Melodious Blackbird; code not confirmed by the BBL
+MECH,avibase-E0270E9E,exact,Mexican Chickadee
+MEDU,avibase-42CF45FE,exact,Mexican Duck; code not confirmed by the BBL
+MEGU,avibase-0C290EA6,exact,Unidentified Mew Gull; replaced or other code
+MEHE,avibase-64C06E6B,exact,Mexican Hermit; code not confirmed by the BBL
+MEJA,avibase-56B8CE7A,exact,Mexican Jay
+MEPI,avibase-14873249,exact,Meadow Pipit; code not confirmed by the BBL
+MERL,avibase-F3DA111C,exact,Merlin
+MESH,avibase-FAF780DF,exact,Mexican Sheartail; code not confirmed by the BBL
+MEVI,avibase-B9BA2058,exact,Mexican Violetear; code not confirmed by the BBL
+MEWO,avibase-E5800BE4,exact,Mexican Woodnymph; code not confirmed by the BBL
+MEXP,avibase-64E60FBC,exact,Mexican Parrotlet; code not confirmed by the BBL
+MFPA,avibase-277579A3,exact,Maroon-fronted Parrot; code not confirmed by the BBL
+MGRW,avibase-3200EE86,exact,Middendorff's Grasshopper Warbler; code not confirmed by the BBL
+MGSW,avibase-F8E58F0F,exact,Mariana Swiftlet; replaced or other code
+MGWA,avibase-85106518,exact,MacGillivray's Warbler
+MICK,avibase-18B6E8CF,exact,Pohnpei Kingfisher; replaced or other code
+MIKI,avibase-ACFC8EB6,exact,Mississippi Kite
+MILL,avibase-C3F75059,exact,Millerbird; code not confirmed by the BBL
+MIMA,avibase-50C9E950,exact,Military Macaw; code not confirmed by the BBL
+MIMO,avibase-45B5DE59,exact,Micronesian Myzomela; replaced or other code
+MIMY,avibase-45B5DE59,exact,Micronesian Myzomela
+MIPA,avibase-8DE71518,exact,Mitred Parakeet; code not confirmed by the BBL
+MITH,avibase-A95B43F1,exact,Mistle Thrush; code not confirmed by the BBL
+MITY,avibase-15047280,exact,Mistletoe Tyrannulet; code not confirmed by the BBL
+MKBU,avibase-85BA79C0,exact,McKay's Bunting; code not confirmed by the BBL
+MNAK,avibase-CA33F844,exact,Maui-nui Akialoa; code not confirmed by the BBL
+MOAN,avibase-20E51271,exact,Moustached Antwren; code not confirmed by the BBL
+MOBL,avibase-97B870B4,exact,Mountain Bluebird
+MOCH,avibase-DE0971C1,exact,Mountain Chickadee
+MODO,avibase-00124D98,exact,Mourning Dove
+MODU,avibase-697B933E,exact,Mottled Duck
+MOEL,avibase-97AD0B38,exact,Mountain Elaenia; code not confirmed by the BBL
+MONQ,avibase-6A641ED7,exact,Montezuma Quail
+MOOW,avibase-192FC14D,exact,Mottled Owl; code not confirmed by the BBL
+MOPA,avibase-35810386,exact,Monk Parakeet
+MOPE,avibase-B829AC03,exact,Mottled Petrel; code not confirmed by the BBL
+MOPL,avibase-1FFFEF4E,exact,Mountain Plover
+MORI,avibase-80F9BE4B,exact,Montserrat Oriole; code not confirmed by the BBL
+MORO,avibase-156BF650,exact,Montezuma Oropendola; code not confirmed by the BBL
+MOSE,avibase-7ADA5AD0,exact,Morelet's Seedeater; code not confirmed by the BBL
+MOTH,avibase-8E286BF9,exact,Mountain Thrush; code not confirmed by the BBL
+MOTR,avibase-5792B7B2,exact,Mountain Trogon; code not confirmed by the BBL
+MOUQ,avibase-171E91FF,exact,Mountain Quail
+MOWA,avibase-1A0096F2,exact,Mourning Warbler
+MRFA,avibase-2F3E70A0,exact,Micronesian Rufous Fantail
+MTWO,avibase-B1AABA96,exact,Magenta-throated Woodstar; code not confirmed by the BBL
+MUDU,avibase-8DE14046,exact,Muscovy Duck; code not confirmed by the BBL
+MUFL,avibase-0557B8E5,exact,Mugimaki Flycatcher; code not confirmed by the BBL
+MUPE,avibase-32AC75A8,exact,Murphy's Petrel; code not confirmed by the BBL
+MUSW,avibase-694C127A,exact,Mute Swan
+MWCS,avibase-9D921D07,exact,Mountain White-crowned Sparrow
+MWPW,avibase-CED2468C,exact,Mexican Whip-poor-will
+MYWA,avibase-524C7116,exact,"Myrtle Warbler; Memo 109 prints 6570, which is Magnolia Warbler"
+NABO,avibase-0C4DB4A5,exact,Nazca Booby; code not confirmed by the BBL
+NAFL,avibase-DEA1FD2E,exact,Narcissus Flycatcher; code not confirmed by the BBL
+NAPA,avibase-8B85CB2C,exact,Nanday Parakeet; code not confirmed by the BBL
+NAWA,avibase-183E5F90,exact,Nashville Warbler
+NAWR,avibase-68A90F93,exact,Nava's Wren; code not confirmed by the BBL
+NBTO,avibase-293EAE9A,exact,Narrow-billed Tody; code not confirmed by the BBL
+NECO,avibase-56036504,exact,Neotropic Cormorant
+NESH,avibase-445A0B00,exact,Newell's Shearwater; code not confirmed by the BBL
+NESP,avibase-727D994F,exact,Nelson's Sparrow
+NFIN,avibase-03C21CAF,exact,Northern Flicker Intergrade; code not confirmed by the BBL
+NHOW,avibase-C2018A5D,exact,Northern Hawk Owl
+NHWR,avibase-A4F5C5C8,exact,Northern House Wren
+NIFI,avibase-DB422AD0,exact,Nihoa Finch; code not confirmed by the BBL
+NIGR,avibase-D1DD7CD0,exact,Nicaraguan Grackle; code not confirmed by the BBL
+NISF,avibase-3AAEDDCF,exact,Nicaraguan Seed-Finch; code not confirmed by the BBL
+NIWR,avibase-85F08EC1,exact,Nightingale Wren; code not confirmed by the BBL
+NOBB,avibase-A6052ECB,exact,Northern Boobook; code not confirmed by the BBL
+NOBE,avibase-81FE137C,exact,Northern Bentbill; code not confirmed by the BBL
+NOBO,avibase-91CCBC71,exact,Northern Bobwhite
+NOBT,avibase-FD5DACEE,exact,Northern Beardless-Tyrannulet
+NOBW,avibase-89B7BA8E,exact,Northern Barred-Woodcreeper; code not confirmed by the BBL
+NOCA,avibase-4E74AE22,exact,Northern Cardinal
+NOET,avibase-20DB2669,exact,Northern Emerald-Toucanet; code not confirmed by the BBL
+NOFL,avibase-FF9D71AF,exact,Northern Flicker; code not confirmed by the BBL
+NOFU,avibase-049D9AEA,exact,Northern Fulmar
+NOGA,avibase-534FB490,exact,Northern Gannet
+NOGO,avibase-420850D6,exact,Unspecified Northern Goshawk
+NOHA,avibase-A091D50A,exact,Northern Harrier
+NOJA,avibase-3E6F686E,exact,Northern Jacana; code not confirmed by the BBL
+NOLA,avibase-F029489A,exact,Northern Lapwing; code not confirmed by the BBL
+NOMO,avibase-7EFF698D,exact,Northern Mockingbird
+NOPA,avibase-41062654,exact,Northern Parula
+NOPI,avibase-56CCA717,exact,Northern Pintail
+NOPO,avibase-8D2303B0,exact,Northern Pygmy-Owl
+NORP,avibase-5F312992,exact,Northern Potoo; code not confirmed by the BBL
+NOSC,avibase-BB758322,exact,Northern Schiffornis; code not confirmed by the BBL
+NOSF,avibase-1C60CF96,exact,Northern Scrub-Flycatcher; code not confirmed by the BBL
+NOWA,avibase-709AF716,exact,Northern Waterthrush
+NOWH,avibase-DF526047,exact,Northern Wheatear
+NRBI,avibase-3D122849,exact,Northern Red Bishop; code not confirmed by the BBL
+NRWS,avibase-2C1981BB,exact,Northern Rough-winged Swallow
+NSHO,avibase-ED4CE8E7,exact,Northern Shoveler
+NSHR,avibase-76158864,exact,Northern Shrike
+NSWO,avibase-26BA25EF,exact,Northern Saw-whet Owl
+NUFL,avibase-C7BFBA64,exact,Nutting's Flycatcher; code not confirmed by the BBL
+NUWO,avibase-FA087E52,exact,Nuttall's Woodpecker
+NWCS,avibase-DCFA4CBC,exact,Nuttall's White-crowned Sparrow
+OAAL,avibase-9BD21181,exact,Oahu Alauahio; code not confirmed by the BBL
+OAAM,avibase-0A603DFD,exact,Oahu Amakihi; code not confirmed by the BBL
+OAEL,avibase-E2F7F6EC,exact,Oahu Elepaio; code not confirmed by the BBL
+OAKE,avibase-AF12BC31,exact,Oahu Akepa; code not confirmed by the BBL
+OAKI,avibase-F131E02A,exact,Oahu Akialoa; code not confirmed by the BBL
+OANU,avibase-2019D40E,exact,Oahu Nukupuu; code not confirmed by the BBL
+OAOO,avibase-A9D4B4FA,exact,Oahu Oo; code not confirmed by the BBL
+OASP,avibase-D787A400,exact,Oaxaca Sparrow; code not confirmed by the BBL
+OATI,avibase-715D4DDE,exact,Oak Titmouse
+OBAE,avibase-C3FD23AB,exact,Olive-backed Euphonia; code not confirmed by the BBL
+OBAN,avibase-051DF113,exact,Ochre-breasted Antpitta; code not confirmed by the BBL
+OBBU,avibase-FCD5D1E4,exact,Orange-breasted Bunting; code not confirmed by the BBL
+OBEE,avibase-2D1A6C0F,exact,Orange-bellied Euphonia; code not confirmed by the BBL
+OBFA,avibase-FF019083,exact,Orange-breasted Falcon; code not confirmed by the BBL
+OBFL,avibase-0EFCDBB8,exact,Ochre-bellied Flycatcher; code not confirmed by the BBL
+OBNT,avibase-7FC3681F,exact,Orange-billed Nightingale-Thrush; code not confirmed by the BBL
+OBPI,avibase-25F7AF65,exact,Olive-backed Pipit; code not confirmed by the BBL
+OBQD,avibase-BB65071B,exact,Olive-backed Quail-Dove; code not confirmed by the BBL
+OBSP,avibase-DDB56D82,exact,Orange-billed Sparrow; code not confirmed by the BBL
+OCAN,avibase-C2AB74DB,exact,Ocellated Antbird; code not confirmed by the BBL
+OCAW,avibase-45C2A0F6,exact,Olive-capped Warbler; code not confirmed by the BBL
+OCBE,avibase-5B66BF7C,exact,One-colored Becard; code not confirmed by the BBL
+OCCR,avibase-0B09BDCD,exact,Ocellated Crake; code not confirmed by the BBL
+OCHW,avibase-1E79A7D7,exact,Orange-cheeked Waxbill; code not confirmed by the BBL
+OCMA,avibase-3C01B44C,exact,Orange-collared Manakin; code not confirmed by the BBL
+OCOR,avibase-A27737B7,exact,Orange-crowned Oriole; code not confirmed by the BBL
+OCPA,avibase-C360AA2F,exact,Orange-chinned Parakeet; code not confirmed by the BBL
+OCPE,avibase-EBB848CD,exact,Ochraceous Pewee; code not confirmed by the BBL
+OCPO,avibase-F546974F,exact,Ocellated Poorwill; code not confirmed by the BBL
+OCQU,avibase-A5DA64FF,exact,Ocellated Quail; code not confirmed by the BBL
+OCTH,avibase-624FDE60,exact,Ocellated Thrasher; code not confirmed by the BBL
+OCTU,avibase-729BEC33,exact,Ocellated Turkey; code not confirmed by the BBL
+OCWA,avibase-FFF61080,exact,Orange-crowned Warbler
+OCWR,avibase-2E21DCF1,exact,Ochraceous Wren; code not confirmed by the BBL
+OCYE,avibase-D7815419,exact,Olive-crowned Yellowthroat; code not confirmed by the BBL
+OFPA,avibase-71F8EC07,exact,Orange-fronted Parakeet; code not confirmed by the BBL
+OILB,avibase-A820F165,exact,Oilbird; code not confirmed by the BBL
+OLOM,avibase-C52EFB11,exact,Olomao; code not confirmed by the BBL
+OLPI,avibase-B190788A,exact,Olivaceous Piculet; code not confirmed by the BBL
+OLSP,avibase-EF18C1EC,exact,Olive Sparrow
+OLWA,avibase-9D945327,exact,Olive Warbler
+OLWO,avibase-5DE4409C,exact,Olivaceous Woodcreeper; code not confirmed by the BBL
+OMAO,avibase-A1C41A3F,exact,Omao; code not confirmed by the BBL
+ORAN,avibase-0B691E17,exact,Orangequit; code not confirmed by the BBL
+ORAO,avibase-CC30267C,exact,Orange Oriole; code not confirmed by the BBL
+ORCU,avibase-6A735030,exact,Oriental Cuckoo; code not confirmed by the BBL
+ORGO,avibase-FA5A25B2,exact,Orinoco Goose; code not confirmed by the BBL
+ORGR,avibase-684A6610,exact,Oriental Greenfinch; code not confirmed by the BBL
+ORHE,avibase-EA4FB522,exact,Ornate Hawk-Eagle; code not confirmed by the BBL
+ORJU,avibase-F52F581B,exact,Oregon Junco
+OROR,avibase-000482C9,exact,Orchard Oriole
+ORPL,avibase-02091964,exact,Oriental Plover; code not confirmed by the BBL
+ORPR,avibase-3222F80F,exact,Oriental Pratincole; code not confirmed by the BBL
+ORSO,avibase-DD855E67,exact,Oriental Scops-Owl; code not confirmed by the BBL
+ORTD,avibase-6658BAC5,exact,Oriental Turtle-Dove; code not confirmed by the BBL
+ORWA,avibase-F40FB0E8,exact,Oriente Warbler; code not confirmed by the BBL
+OSFL,avibase-951C150C,exact,Olive-sided Flycatcher
+OSPR,avibase-1327AC55,exact,Osprey
+OSTF,avibase-E25CB1F1,exact,Olive-striped Flycatcher; code not confirmed by the BBL
+OTPA,avibase-31172F88,exact,Olive-throated Parakeet; code not confirmed by the BBL
+OU,avibase-AC2EDFEE,exact,Ou; code not confirmed by the BBL
+OVEN,avibase-CEA5B6AA,exact,Ovenbird
+PAAN,avibase-9E1460BD,exact,Pacific Antwren; code not confirmed by the BBL
+PAAU,avibase-2B46719D,exact,Parakeet Auklet; code not confirmed by the BBL
+PABU,avibase-0BDB87DE,exact,Painted Bunting
+PACP,avibase-5871A963,exact,Pacific Parakeet; code not confirmed by the BBL
+PAFL,avibase-2A2A4A6F,exact,Panama Flycatcher; code not confirmed by the BBL
+PAGP,avibase-07C11CF3,exact,Pacific Golden-Plover
+PAGU,avibase-EF930CDC,exact,Pallas's Gull; code not confirmed by the BBL
+PAIP,avibase-BDCBDAC0,exact,Painted Parakeet; code not confirmed by the BBL
+PAJA,avibase-39086887,exact,Parasitic Jaeger
+PALB,avibase-C6D6D547,exact,Pallas's Bunting; code not confirmed by the BBL
+PALI,avibase-6B31D099,exact,Palila; code not confirmed by the BBL
+PALM,avibase-A274284B,exact,Palmchat; code not confirmed by the BBL
+PALO,avibase-B7D7EF23,exact,Pacific Loon
+PAPE,avibase-DB67DB1F,exact,Parkinson's Petrel; code not confirmed by the BBL
+PAPI,avibase-D397FE25,exact,Passenger Pigeon; code not confirmed by the BBL
+PARE,avibase-3255D987,exact,Painted Redstart
+PARO,avibase-68DF5AB7,exact,Pallas's Rosefinch; code not confirmed by the BBL
+PASO,avibase-3D44C5CD,exact,Pacific Screech-Owl; code not confirmed by the BBL
+PATA,avibase-5EADEFF0,exact,Palm Tanager; code not confirmed by the BBL
+PAWR,avibase-CF5B7A9D,exact,Pacific Wren
+PBBA,avibase-B27828B0,exact,Prong-billed Barbet; code not confirmed by the BBL
+PBCR,avibase-993DE54F,exact,Paint-billed Crake; code not confirmed by the BBL
+PBCU,avibase-BBA3CB9A,exact,Pearly-breasted Cuckoo; code not confirmed by the BBL
+PBFI,avibase-5CCF7540,exact,Peg-billed Finch; code not confirmed by the BBL
+PBGD,avibase-37691FA2,exact,Plain-breasted Ground Dove; code not confirmed by the BBL
+PBGR,avibase-9A8E55D0,exact,Pied-billed Grebe
+PBHE,avibase-0636BA02,exact,Pale-bellied Hermit; code not confirmed by the BBL
+PBIW,avibase-A208D32B,exact,Pale-billed Woodpecker; code not confirmed by the BBL
+PBJA,avibase-97E7CC5E,exact,Purplish-backed Jay; code not confirmed by the BBL
+PBQD,avibase-DCC794E5,exact,Purplish-backed Quail-Dove; code not confirmed by the BBL
+PBRW,avibase-A31278C7,exact,Plain-brown Woodcreeper; code not confirmed by the BBL
+PBSP,avibase-346286FC,exact,Pale-breasted Spinetail; code not confirmed by the BBL
+PCFA,avibase-B70BC2CB,exact,Purple-crowned Fairy; code not confirmed by the BBL
+PCST,avibase-CFE2C8C8,exact,Plain-capped Starthroat; code not confirmed by the BBL
+PCTA,avibase-6E314A86,exact,Plain-colored Tanager; code not confirmed by the BBL
+PEBO,avibase-AD43BCD9,exact,Peruvian Booby; code not confirmed by the BBL
+PECO,avibase-A429B5B8,exact,Pelagic Cormorant
+PEFA,avibase-47E58408,exact,Peregrine Falcon
+PEKI,avibase-D36BA361,exact,Pearl Kite; code not confirmed by the BBL
+PEPI,avibase-9DC4CC54,exact,Pechora Pipit; code not confirmed by the BBL
+PEPT,avibase-CD3601B0,exact,Pale-eyed Pygmy-Tyrant; code not confirmed by the BBL
+PESA,avibase-ACC99F35,exact,Pectoral Sandpiper
+PETH,avibase-C2A16FAE,exact,Pearly-eyed Thrasher; code not confirmed by the BBL
+PFGO,avibase-AFA7EE74,exact,Pink-footed Goose; code not confirmed by the BBL
+PFSH,avibase-9A77D2B0,exact,Pink-footed Shearwater; code not confirmed by the BBL
+PGWA,avibase-4C3CF429,exact,Pallas's Grasshopper Warbler; code not confirmed by the BBL
+PHAI,avibase-BD929CBC,exact,Phainopepla
+PHCU,avibase-D3951510,exact,Pheasant Cuckoo; code not confirmed by the BBL
+PHVI,avibase-447A1BA5,exact,Philadelphia Vireo
+PHWA,avibase-5AA39FDF,exact,Pink-headed Warbler; code not confirmed by the BBL
+PIBI,avibase-A3E4F16C,exact,Pinnated Bittern; code not confirmed by the BBL
+PIBU,avibase-43EF3EA7,exact,Pine Bunting; code not confirmed by the BBL
+PICH,avibase-2F0F98C2,exact,Pirre Chlorospingus; code not confirmed by the BBL
+PIGR,avibase-83AC4DAD,exact,Pine Grosbeak
+PIGU,avibase-2F5DF476,exact,Pigeon Guillemot
+PIHU,avibase-1AA6F28B,exact,Pirre Hummingbird; code not confirmed by the BBL
+PIJA,avibase-A6905B3C,exact,Pinyon Jay
+PILF,avibase-0C9DC0D7,exact,Pileated Flycatcher; code not confirmed by the BBL
+PINF,avibase-010B758B,exact,Pine Flycatcher; code not confirmed by the BBL
+PIPL,avibase-671B69FE,exact,Piping Plover
+PIPU,avibase-70D5AC76,exact,Pied Puffbird; code not confirmed by the BBL
+PIRF,avibase-9971C83E,exact,Piratic Flycatcher; code not confirmed by the BBL
+PIRW,avibase-F0D7DABD,exact,Pirre Warbler; code not confirmed by the BBL
+PISI,avibase-B48335B1,exact,Pine Siskin
+PIWA,avibase-6283E61E,exact,Pine Warbler
+PIWH,avibase-2FB34D83,exact,Pied Wheatear; code not confirmed by the BBL
+PIWO,avibase-00635FF9,exact,Pileated Woodpecker
+PIWT,avibase-131BC7FC,exact,Pied Water-Tyrant; code not confirmed by the BBL
+PLAN,avibase-90AD65F2,exact,Plain Antvireo; code not confirmed by the BBL
+PLAP,avibase-C4BD9E16,exact,Plain Pigeon; code not confirmed by the BBL
+PLCH,avibase-F4F49CCB,exact,Plain Chachalaca
+PLEW,avibase-943E36CA,exact,Pallas's Leaf Warbler; code not confirmed by the BBL
+PLHA,avibase-A6775D0C,exact,Plumbeous Hawk; code not confirmed by the BBL
+PLKI,avibase-5A97BF27,exact,Plumbeous Kite; code not confirmed by the BBL
+PLUP,avibase-CD161B09,exact,Plumbeous Pigeon; code not confirmed by the BBL
+PLUW,avibase-F630DE1F,exact,Plumbeous Warbler; code not confirmed by the BBL
+PLVI,avibase-1BB9C864,exact,Plumbeous Vireo
+POJA,avibase-7CB8F5B7,exact,Pomarine Jaeger
+POKI,avibase-18B6E8CF,exact,Pohnpei Kingfisher
+POUL,avibase-9AC8AEA8,exact,Poo-uli; code not confirmed by the BBL
+PRAW,avibase-E36325FA,exact,Prairie Warbler
+PRBU,avibase-A234D566,exact,Puerto Rican Bullfinch; code not confirmed by the BBL
+PREM,avibase-E985A051,exact,Puerto Rican Emerald; code not confirmed by the BBL
+PRFA,avibase-BBFF0963,exact,Prairie Falcon
+PRFL,avibase-FCF63BDD,exact,Puerto Rican Flycatcher; code not confirmed by the BBL
+PRIO,avibase-80A077C8,exact,Puerto Rican Owl; code not confirmed by the BBL
+PRLC,avibase-3B78A0C9,exact,Puerto Rican Lizard-Cuckoo; code not confirmed by the BBL
+PRNI,avibase-56DB04E7,exact,Puerto Rican Nightjar; code not confirmed by the BBL
+PROR,avibase-05284D57,exact,Puerto Rican Oriole; code not confirmed by the BBL
+PROW,avibase-4D08EE7E,exact,Prothonotary Warbler
+PRPE,avibase-F654D59E,exact,Providence Petrel; code not confirmed by the BBL
+PRPK,avibase-759ED874,exact,Puerto Rican Parakeet; code not confirmed by the BBL
+PRSO,avibase-80A077C8,exact,Puerto Rican Owl; replaced or other code
+PRSP,avibase-5B4FFF78,exact,Puerto Rican Spindalis; code not confirmed by the BBL
+PRTA,avibase-055C562F,exact,Puerto Rican Tanager; code not confirmed by the BBL
+PRTO,avibase-BB5B94D9,exact,Puerto Rican Tody; code not confirmed by the BBL
+PRVI,avibase-F32AC037,exact,Puerto Rican Vireo; code not confirmed by the BBL
+PRWO,avibase-B63209E6,exact,Puerto Rican Woodpecker; code not confirmed by the BBL
+PSFL,avibase-44A20283,exact,Pacific-slope Flycatcher
+PSJU,avibase-14244BD3,exact,Pink-sided Junco
+PSWS,avibase-9D5921BF,exact,Puget Sound White-crowned Sparrow
+PTCA,avibase-BFD2BE29,exact,Purple-throated Carib; code not confirmed by the BBL
+PTFR,avibase-183649E5,exact,Purple-throated Fruitcrow; code not confirmed by the BBL
+PTMG,avibase-C3F849E6,exact,Purple-throated Mountain-gem; code not confirmed by the BBL
+PTSN,avibase-EE61E2CA,exact,Pin-tailed Snipe; code not confirmed by the BBL
+PTWH,avibase-673E66F0,exact,Pin-tailed Whydah; code not confirmed by the BBL
+PTWO,avibase-A6345E7E,exact,Purple-throated Woodstar; code not confirmed by the BBL
+PUAI,avibase-62B955D3,exact,Puaiohi; code not confirmed by the BBL
+PUFI,avibase-B4EE123D,exact,Purple Finch
+PUGA,avibase-72A4F8EB,exact,Purple Gallinule
+PUHE,avibase-3395DCF1,exact,Purple Heron; code not confirmed by the BBL
+PUHO,avibase-A0A7D1B2,exact,Purple Honeycreeper; code not confirmed by the BBL
+PUMA,avibase-ACB9D1C6,exact,Purple Martin
+PURO,avibase-80A077C8,exact,Puerto Rican Owl
+PUSA,avibase-0A0B8431,exact,Purple Sandpiper
+PVPI,avibase-A8908194,exact,Pale-vented Pigeon; code not confirmed by the BBL
+PVTH,avibase-E124336D,exact,Pale-vented Thrush; code not confirmed by the BBL
+PWWR,avibase-AA0B316D,exact,Pacific/Winter Wren; code not confirmed by the BBL
+PYNU,avibase-BD0914CB,exact,Pygmy Nuthatch
+PYRR,avibase-DE21A6BE,exact,Pyrrhuloxia
+RAGM,avibase-5DBFB188,exact,Red-and-green Macaw; code not confirmed by the BBL
+RAWW,avibase-0A9020EB,exact,Rufous-and-white Wren; code not confirmed by the BBL
+RAZO,avibase-64F4DD81,exact,Razorbill
+RBAN,avibase-54D73240,exact,Rufous-breasted Antthrush; code not confirmed by the BBL
+RBBU,avibase-00634D72,exact,Rose-bellied Bunting; code not confirmed by the BBL
+RBEC,avibase-1C856C25,exact,Rufous-bellied Chachalaca; code not confirmed by the BBL
+RBGR,avibase-7C2FCB13,exact,Rose-breasted Grosbeak
+RBGU,avibase-23863F65,exact,Ring-billed Gull
+RBHE,avibase-2486FC78,exact,Rufous-breasted Hermit; code not confirmed by the BBL
+RBJU,avibase-D2C6266F,exact,Red-backed Junco; code not confirmed by the BBL
+RBLE,avibase-E147E79E,exact,Red-billed Leiothrix; code not confirmed by the BBL
+RBME,avibase-8DB64266,exact,Red-breasted Merganser
+RBNU,avibase-0716A71C,exact,Red-breasted Nuthatch
+RBPE,avibase-8776BD04,exact,Rufous-browed Peppershrike; code not confirmed by the BBL
+RBPI,avibase-F8174D40,exact,Red-billed Pigeon
+RBRC,avibase-7A55B797,exact,Red-breasted Chat; code not confirmed by the BBL
+RBRM,avibase-5E08EF73,exact,Red-breasted Meadowlark; code not confirmed by the BBL
+RBRO,avibase-3F04DF41,exact,Rufous-backed Robin; code not confirmed by the BBL
+RBSA,avibase-52F63879,exact,Red-breasted Sapsucker
+RBSC,avibase-D5961A8E,exact,Red-billed Scythebill; code not confirmed by the BBL
+RBSE,avibase-96944A78,exact,Ruddy-breasted Seedeater; code not confirmed by the BBL
+RBSH,avibase-F2CEFD1A,exact,Red-backed Shrike; code not confirmed by the BBL
+RBSP,avibase-FFBBA594,exact,Rufous-breasted Spinetail; code not confirmed by the BBL
+RBSW,avibase-13450F63,exact,Rufous-breasted Wren; code not confirmed by the BBL
+RBTR,avibase-7EE005BD,exact,Red-billed Tropicbird; code not confirmed by the BBL
+RBTY,avibase-DD6FEA78,exact,Rufous-browed Tyrannulet; code not confirmed by the BBL
+RBWO,avibase-078557F2,exact,Red-bellied Woodpecker
+RBWW,avibase-D37C40FA,exact,Rufous-browed Wren; code not confirmed by the BBL
+RCAT,avibase-C9041130,exact,Red-crowned Ant-Tanager; code not confirmed by the BBL
+RCBR,avibase-FB47A4AE,exact,Rufous-capped Brushfinch; code not confirmed by the BBL
+RCCA,avibase-03CE3B88,exact,Red-crested Cardinal; code not confirmed by the BBL
+RCGO,avibase-CB6F1CBC,exact,Richardson's Cackling Goose
+RCGS,avibase-876C97F1,exact,Rusty-crowned Ground-Sparrow; code not confirmed by the BBL
+RCKI,avibase-B60B1166,exact,Ruby-crowned Kinglet
+RCMA,avibase-AB0B75D8,exact,Red-capped Manakin; code not confirmed by the BBL
+RCNT,avibase-AE3380AF,exact,Ruddy-capped Nightingale-Thrush; code not confirmed by the BBL
+RCOS,avibase-A7280FF0,exact,Rufous-collared Sparrow; code not confirmed by the BBL
+RCPA,avibase-B1595124,exact,Red-crowned Parrot
+RCQD,avibase-1751C006,exact,Russet-crowned Quail-Dove; code not confirmed by the BBL
+RCRC,avibase-043F6C71,exact,Rufous-crested Coquette; code not confirmed by the BBL
+RCRO,avibase-3DD40BBD,exact,Rufous-collared Robin; code not confirmed by the BBL
+RCRW,avibase-6F6D0E72,exact,Red-crowned Woodpecker; code not confirmed by the BBL
+RCSP,avibase-7784B060,exact,Rufous-crowned Sparrow
+RCWA,avibase-AC24B6B5,exact,Rufous-capped Warbler; code not confirmed by the BBL
+RCWO,avibase-0BFCAE79,exact,Red-cockaded Woodpecker
+RDTF,avibase-B226B93B,exact,Ruddy-tailed Flycatcher; code not confirmed by the BBL
+REAV,avibase-F30FC757,exact,Red Avadavat; code not confirmed by the BBL
+REBU,avibase-C0B97874,exact,Reed Bunting; code not confirmed by the BBL
+RECR,avibase-135564AA,exact,Red Crossbill
+REDH,avibase-3072CC16,exact,Redhead
+REDP,avibase-B6C8DDB2,exact,Redpoll
+REDW,avibase-A8A85BCF,exact,Redwing; code not confirmed by the BBL
+REEG,avibase-D8A24A3E,exact,Reddish Egret
+REJU,avibase-3749777E,exact,Red Junglefowl; code not confirmed by the BBL
+REKN,avibase-B5CE8FAD,exact,Red Knot
+REPH,avibase-18A19380,exact,Red Phalarope; code not confirmed by the BBL
+REQU,avibase-1F414281,exact,Resplendent Quetzal; code not confirmed by the BBL
+RESI,avibase-8B583CC8,exact,Red Siskin; code not confirmed by the BBL
+REVI,avibase-847717E2,exact,Red-eyed Vireo
+REWA,avibase-EA8F2DDC,exact,Red Warbler; code not confirmed by the BBL
+RFBL,avibase-E54B8DEE,exact,Red-flanked Bluetail; code not confirmed by the BBL
+RFBO,avibase-0A4609D1,exact,Red-footed Booby; code not confirmed by the BBL
+RFCO,avibase-05DDE8C1,exact,Red-faced Cormorant; code not confirmed by the BBL
+RFFA,avibase-997A9437,exact,Red-footed Falcon; code not confirmed by the BBL
+RFLO,avibase-31C03CB8,exact,Rosy-faced Lovebird; code not confirmed by the BBL
+RFPA,avibase-F30DC53E,exact,Red-fronted Parrotlet; code not confirmed by the BBL
+RFSP,avibase-6D00ECAF,exact,Red-faced Spinetail; code not confirmed by the BBL
+RFTF,avibase-DBD0D60A,exact,Rufous-tailed Flycatcher; code not confirmed by the BBL
+RFWA,avibase-B18D3F08,exact,Red-faced Warbler
+RGDO,avibase-ADD11A5F,exact,Ruddy Ground Dove
+RHAU,avibase-53D94597,exact,Rhinoceros Auklet
+RHBA,avibase-81825EC2,exact,Red-headed Barbet; code not confirmed by the BBL
+RHTA,avibase-26AED277,exact,Red-headed Tanager; code not confirmed by the BBL
+RHWO,avibase-448D91B7,exact,Red-headed Woodpecker
+RIHA,avibase-AE294FD9,exact,Ridgway's Hawk; code not confirmed by the BBL
+RIHU,avibase-29019748,exact,Rivoli's Hummingbird
+RIKI,avibase-5EFB075F,exact,Ringed Kingfisher
+RISP,avibase-5F5C5FD3,exact,Ringed Storm-Petrel; code not confirmed by the BBL
+RIWA,avibase-2B020CA0,exact,River Warbler; code not confirmed by the BBL
+RIWR,avibase-085440D8,exact,Riverside Wren; code not confirmed by the BBL
+RLHA,avibase-90B13ACF,exact,Rough-legged Hawk
+RLHO,avibase-5A126D27,exact,Red-legged Honeycreeper; code not confirmed by the BBL
+RLKI,avibase-58B576ED,exact,Red-legged Kittiwake; code not confirmed by the BBL
+RLTY,avibase-F61CF239,exact,Rough-legged Tyrannulet; code not confirmed by the BBL
+RMFL,avibase-B384278C,exact,Rusty-margined Flycatcher; code not confirmed by the BBL
+RMOT,avibase-435AB47D,exact,Rufous Motmot; code not confirmed by the BBL
+RMOU,avibase-229BCEE1,exact,Rufous Mourner; code not confirmed by the BBL
+RNDU,avibase-0783A7EA,exact,Ring-necked Duck
+RNEP,avibase-2FA39DCD,exact,Ring-necked Pheasant
+RNGR,avibase-1CBD2CED,exact,Red-necked Grebe
+RNPH,avibase-E6F3BA54,exact,Red-necked Phalarope
+RNSA,avibase-20F4B01D,exact,Red-naped Sapsucker
+RNST,avibase-BBDF2F1B,exact,Red-necked Stint
+RNWR,avibase-4EAFBF4C,exact,Rufous-necked Wood-Rail; code not confirmed by the BBL
+ROGO,avibase-7A24F57F,exact,Ross's Goose
+ROGU,avibase-4CD353D2,exact,Ross's Gull
+ROHA,avibase-C39CC0F2,exact,Roadside Hawk; code not confirmed by the BBL
+ROOK,avibase-1078FFEA,exact,Rook; code not confirmed by the BBL
+ROPI,avibase-BBA263C2,exact,Rock Pigeon
+ROPT,avibase-79B161B7,exact,Rock Ptarmigan
+ROSA,avibase-C5971E25,exact,Rock Sandpiper
+ROSP,avibase-70924157,exact,Roseate Spoonbill
+ROST,avibase-74236837,exact,Roseate Tern
+ROTT,avibase-358DFBA2,exact,Rosy Thrush-Tanager; code not confirmed by the BBL
+ROWR,avibase-76DF73A9,exact,Rock Wren
+ROYT,avibase-719935EF,exact,Royal Tern
+RRAN,avibase-3F65C962,exact,Rufous-rumped Antwren; code not confirmed by the BBL
+RRPA,avibase-6B1CFC3C,exact,Rose-ringed Parakeet
+RRWO,avibase-CB586CF6,exact,Red-rumped Woodpecker; code not confirmed by the BBL
+RSBL,avibase-06132304,exact,Red-shouldered Blackbird; code not confirmed by the BBL
+RSFL,avibase-6CC34F06,exact,Red-shafted Flicker
+RSHA,avibase-EA4D6C0B,exact,Red-shouldered Hawk
+RSTO,avibase-D994DDC9,exact,Rufous-sided Towhee; code not confirmed by the BBL
+RSWR,avibase-29D34534,exact,Russet-naped Wood-Rail; code not confirmed by the BBL
+RTAH,avibase-7739D5A5,exact,Rufous-tailed Hummingbird; code not confirmed by the BBL
+RTAP,avibase-05E3F3DF,exact,Ring-tailed Pigeon; code not confirmed by the BBL
+RTAT,avibase-8DD1FA55,exact,Red-throated Ant-Tanager; code not confirmed by the BBL
+RTBE,avibase-D7CCEB96,exact,Rose-throated Becard
+RTCA,avibase-104A2994,exact,Red-throated Caracara; code not confirmed by the BBL
+RTHA,avibase-536A5157,exact,Red-tailed Hawk
+RTHE,avibase-435D9988,exact,Rufescent Tiger-Heron; code not confirmed by the BBL
+RTHU,avibase-DEC3D8D0,exact,Ruby-throated Hummingbird
+RTJA,avibase-2EE639E9,exact,Rufous-tailed Jacamar; code not confirmed by the BBL
+RTLO,avibase-6C50988A,exact,Red-throated Loon
+RTOH,avibase-0ED012F9,exact,Ruby-topaz Hummingbird; code not confirmed by the BBL
+RTPI,avibase-319D044A,exact,Red-throated Pipit
+RTRO,avibase-9C056398,exact,Rufous-tailed Robin; code not confirmed by the BBL
+RTSO,avibase-FE142904,exact,Rufous-throated Solitaire; code not confirmed by the BBL
+RTTA,avibase-34CA36B2,exact,Rose-throated Tanager; code not confirmed by the BBL
+RTTR,avibase-C412CD62,exact,Red-tailed Tropicbird; code not confirmed by the BBL
+RUAN,avibase-EE472B65,exact,Russet Antshrike; code not confirmed by the BBL
+RUBL,avibase-5F77FED5,exact,Rusty Blackbird
+RUBU,avibase-DA9746CE,exact,Rustic Bunting; code not confirmed by the BBL
+RUCR,avibase-E75C88E2,exact,Ruddy Crake; code not confirmed by the BBL
+RUDP,avibase-F4F72BD9,exact,Ruddy Pigeon; code not confirmed by the BBL
+RUDU,avibase-675EEA7F,exact,Ruddy Duck
+RUFA,avibase-2F3E70A0,exact,Micronesian Rufous Fantail; replaced or other code
+RUFF,avibase-2DABF98F,exact,Ruff
+RUFG,avibase-B8BC2370,exact,Ruddy Foliage-gleaner; code not confirmed by the BBL
+RUFP,avibase-EF5C2BE1,exact,Rufous Piha; code not confirmed by the BBL
+RUGR,avibase-6D2B5CDA,exact,Ruffed Grouse
+RUHU,avibase-1E1B6D19,exact,Rufous Hummingbird
+RUNI,avibase-F331D204,exact,Rufous Nightjar; code not confirmed by the BBL
+RUNT,avibase-EFA53F7D,exact,Russet Nightingale-Thrush; code not confirmed by the BBL
+RUQD,avibase-4817EC01,exact,Ruddy Quail-Dove; code not confirmed by the BBL
+RUSA,avibase-BA9F2935,exact,Rufous Sabrewing; code not confirmed by the BBL
+RUSH,avibase-1F9D883E,exact,Ruddy Shelduck; code not confirmed by the BBL
+RUSP,avibase-B1BE75EB,exact,Rusty Sparrow; code not confirmed by the BBL
+RUTR,avibase-8FF7B7BB,exact,Ruddy Treerunner; code not confirmed by the BBL
+RUTU,avibase-DC3050A9,exact,Ruddy Turnstone
+RUWO,avibase-A36EA748,exact,Ruddy Woodcreeper; code not confirmed by the BBL
+RVBU,avibase-95F3F185,exact,Red-vented Bulbul; code not confirmed by the BBL
+RVCH,avibase-E6447877,exact,Rufous-vented Chachalaca; code not confirmed by the BBL
+RVGC,avibase-28261C35,exact,Rufous-vented Ground-Cuckoo; code not confirmed by the BBL
+RWBL,avibase-C86D078E,exact,Red-winged Blackbird
+RWBU,avibase-F9E37510,exact,Red-whiskered Bulbul; code not confirmed by the BBL
+RWSC,avibase-32718B62,exact,Russet-winged Schiffornis; code not confirmed by the BBL
+RWSP,avibase-FC84F301,exact,Rufous-winged Sparrow
+RWTA,avibase-7C975BC2,exact,Rufous-winged Tanager; code not confirmed by the BBL
+RWWO,avibase-F68D8D7F,exact,Rufous-winged Woodpecker; code not confirmed by the BBL
+SAAL,avibase-25428EB1,exact,Salvin's Albatross; code not confirmed by the BBL
+SABS,avibase-55572EBE,exact,Sagebrush Sparrow
+SACR,avibase-E196D6F9,exact,Sandhill Crane
+SAFI,avibase-A5AA0BEC,exact,Saffron Finch; code not confirmed by the BBL
+SAFL,avibase-D0DB8932,exact,Sad Flycatcher; code not confirmed by the BBL
+SAGS,avibase-81ED2EDB,exact,Sage Sparrow; code not confirmed by the BBL
+SAGU,avibase-86182656,exact,Sabine's Gull
+SAHA,avibase-BAA762A5,exact,Savanna Hawk; code not confirmed by the BBL
+SALS,avibase-79C9C8C4,exact,Saltmarsh Sparrow
+SAND,avibase-06B9BD24,exact,Sanderling
+SAPA,avibase-D2A3B070,exact,Sapayoa; code not confirmed by the BBL
+SAPH,avibase-28669A3D,exact,Say's Phoebe
+SASH,avibase-06C36D41,exact,Sargasso Shearwater
+SATE,avibase-F7504353,exact,Sandwich Tern
+SATH,avibase-F6DF700B,exact,Sage Thrasher
+SAVI,avibase-27936203,exact,San Andres Vireo; code not confirmed by the BBL
+SAVS,avibase-31CE00C7,exact,Savannah Sparrow
+SBAG,avibase-456C7FAE,exact,Slaty-backed Gull
+SBAN,avibase-469BC7B8,exact,Smooth-billed Ani
+SBAO,avibase-DA089C8E,exact,Streak-backed Oriole; code not confirmed by the BBL
+SBBG,avibase-E6536E4E,exact,Kelp Gull; replaced or other code
+SBCU,avibase-7A35DE81,exact,Slender-billed Curlew; code not confirmed by the BBL
+SBDO,avibase-4A3B2CFF,exact,Short-billed Dowitcher
+SBEH,avibase-A5F5E555,exact,Snowy-bellied Hummingbird; code not confirmed by the BBL
+SBEL,avibase-93E59B5B,exact,Small-billed Elaenia
+SBFF,avibase-553F3A66,exact,Slaty-backed Forest-Falcon; code not confirmed by the BBL
+SBFL,avibase-9DBB70D5,exact,Sulphur-bellied Flycatcher
+SBGR,avibase-C19704C9,exact,Slender-billed Grackle; code not confirmed by the BBL
+SBIG,avibase-342F6965,exact,Short-billed Gull; code not confirmed by the BBL
+SBJA,avibase-DB6DC76D,exact,San Blas Jay; code not confirmed by the BBL
+SBKI,avibase-58078CCA,exact,Slender-billed Kite; code not confirmed by the BBL
+SBMU,avibase-6D4F72B1,exact,Scaly-breasted Munia
+SBNT,avibase-345A1B6E,exact,Slaty-backed Nightingale-Thrush; code not confirmed by the BBL
+SBOR,avibase-D8B8C2B9,exact,Spot-breasted Oriole
+SBPI,avibase-1D706BD0,exact,Short-billed Pigeon; code not confirmed by the BBL
+SBRH,avibase-058A126E,exact,Scaly-breasted Hummingbird; code not confirmed by the BBL
+SBRO,avibase-A8AA7E19,exact,Siberian Blue Robin; code not confirmed by the BBL
+SBSA,avibase-3FC8CA50,exact,Spoon-billed Sandpiper; code not confirmed by the BBL
+SBTA,avibase-D9B6353E,exact,Scarlet-browed Tanager; code not confirmed by the BBL
+SBTH,avibase-C146593B,exact,Scaly-breasted Thrasher; code not confirmed by the BBL
+SBTI,avibase-5183B60E,exact,Slaty-breasted Tinamou; code not confirmed by the BBL
+SBTR,avibase-127A8868,exact,Streak-breasted Treehunter; code not confirmed by the BBL
+SBTS,avibase-BEA50A11,exact,Stub-tailed Spadebill; code not confirmed by the BBL
+SBWP,avibase-897E43C8,exact,Spot-breasted Woodpecker; code not confirmed by the BBL
+SCAA,avibase-2DCEE578,exact,Scaled Antpitta; code not confirmed by the BBL
+SCBA,avibase-CE90F9E3,exact,Spot-crowned Barbet; code not confirmed by the BBL
+SCBW,avibase-A7667D10,exact,Scaly-breasted Wren; code not confirmed by the BBL
+SCCH,avibase-66F20774,exact,Sooty-capped Chlorospingus; code not confirmed by the BBL
+SCCO,avibase-B4FBA85D,exact,Short-crested Coquette; code not confirmed by the BBL
+SCGO,avibase-C600B65C,broad,Small Canada/Cackling Goose
+SCHA,avibase-FC8137F0,exact,Streak-chested Antpitta; code not confirmed by the BBL
+SCHT,avibase-62437D68,exact,Spangle-cheeked Tanager; code not confirmed by the BBL
+SCHU,avibase-81D324D0,exact,Scintillant Hummingbird; code not confirmed by the BBL
+SCHW,avibase-5C2BF5D0,exact,Stripe-cheeked Woodpecker; code not confirmed by the BBL
+SCIB,avibase-45039A43,exact,Scarlet Ibis; code not confirmed by the BBL
+SCJU,avibase-7C3C67B0,exact,Slate-colored Junco
+SCMA,avibase-5B015EDA,exact,Scarlet Macaw; code not confirmed by the BBL
+SCMU,avibase-85FE327B,exact,Scripps's Murrelet; code not confirmed by the BBL
+SCOG,avibase-1D797D4D,exact,Slate-colored Grosbeak; code not confirmed by the BBL
+SCOR,avibase-9EE6D524,exact,Scott's Oriole
+SCPI,avibase-3EAF0903,exact,Scaled Pigeon; code not confirmed by the BBL
+SCPT,avibase-ACC831CF,exact,Scale-crested Pygmy-Tyrant; code not confirmed by the BBL
+SCQU,avibase-C46EEE59,exact,Scaled Quail
+SCRG,avibase-8D6D0F25,exact,Scrub Greenlet; code not confirmed by the BBL
+SCRT,avibase-CF8B8AB4,exact,Scarlet-rumped Tanager; code not confirmed by the BBL
+SCRW,avibase-633AC48E,exact,Spot-crowned Woodcreeper; code not confirmed by the BBL
+SCSE,avibase-6DA5E4F4,exact,Slate-colored Seedeater; code not confirmed by the BBL
+SCSH,avibase-CA4D268D,exact,Scopoli's Shearwater
+SCSO,avibase-E294A36A,exact,Slate-colored Solitaire; code not confirmed by the BBL
+SCTA,avibase-42101632,exact,Scarlet Tanager
+SECF,avibase-61EA91A8,exact,Sepia-capped Flycatcher; code not confirmed by the BBL
+SEHA,avibase-B4B9A3B4,exact,Semiplumbeous Hawk; code not confirmed by the BBL
+SEMW,avibase-21F464DE,exact,Semper's Warbler; code not confirmed by the BBL
+SEOW,avibase-8F123A11,exact,Short-eared Owl
+SEPL,avibase-95E28A57,exact,Semipalmated Plover
+SESA,avibase-F35821AA,exact,Semipalmated Sandpiper
+SESP,avibase-0F81304F,exact,Seaside Sparrow
+SEUP,avibase-C29CE0E7,exact,Scrub Euphonia; code not confirmed by the BBL
+SEWA,avibase-FED5AED5,exact,Sedge Warbler; code not confirmed by the BBL
+SEWR,avibase-43D33E03,exact,Sedge Wren
+SFAN,avibase-181C3DF9,exact,Spiny-faced Antshrike; code not confirmed by the BBL
+SFFI,avibase-214F5851,exact,Sooty-faced Finch; code not confirmed by the BBL
+SFSW,avibase-258B1B37,exact,Spot-fronted Swift; code not confirmed by the BBL
+SFTA,avibase-BFDA7B0D,exact,Silvery-fronted Tapaculo; code not confirmed by the BBL
+SGBW,avibase-9C163605,exact,Straight-billed Woodcreeper; code not confirmed by the BBL
+SHAL,avibase-87797B47,close,White-capped Albatross; replaced or other code
+SHAR,avibase-BE501122,exact,Sharpbill; code not confirmed by the BBL
+SHCO,avibase-AA779804,exact,Shiny Cowbird
+SHHO,avibase-D2EF7CEA,exact,Shining Honeycreeper; code not confirmed by the BBL
+SHPA,avibase-3F7F7C19,exact,Saffron-headed Parrot; code not confirmed by the BBL
+SHSP,avibase-B0C2CA36,exact,Stripe-headed Sparrow; code not confirmed by the BBL
+SHTF,avibase-579EA7EA,exact,Slate-headed Tody-Flycatcher; code not confirmed by the BBL
+SHTH,avibase-D3D0C21B,exact,Sapphire-throated Hummingbird; code not confirmed by the BBL
+SHTN,avibase-518ADDBC,exact,Short-tailed Nighthawk; code not confirmed by the BBL
+SHTY,avibase-54373895,exact,Sooty-headed Tyrannulet; code not confirmed by the BBL
+SHWO,avibase-65EA1A08,exact,Streak-headed Woodcreeper; code not confirmed by the BBL
+SHWR,avibase-123847EA,exact,Sooty-headed Wren; code not confirmed by the BBL
+SIAC,avibase-D3220040,exact,Siberian Accentor; code not confirmed by the BBL
+SIBW,avibase-535B0642,exact,Stripe-breasted Wren; code not confirmed by the BBL
+SICR,avibase-A1C7E620,exact,Sinaloa Crow; code not confirmed by the BBL
+SIMA,avibase-0C028E2E,exact,Sinaloa Martin; code not confirmed by the BBL
+SIQU,avibase-CDF3BB98,exact,Singing Quail; code not confirmed by the BBL
+SIRU,avibase-786B0F98,exact,Siberian Rubythroat; code not confirmed by the BBL
+SISP,avibase-66DA1FB3,exact,Siberian Sand-Plover
+SISW,avibase-C2288064,exact,Sick's Swift; code not confirmed by the BBL
+SIWR,avibase-7F9FC6F3,exact,Sinaloa Wren; code not confirmed by the BBL
+SKBU,avibase-67910FCD,exact,St. Kitts Bullfinch; code not confirmed by the BBL
+SKTH,avibase-8BDFE96C,exact,Sparkling-tailed Hummingbird; code not confirmed by the BBL
+SLAN,avibase-CF8A3394,exact,Slaty Antwren; code not confirmed by the BBL
+SLBF,avibase-AAE04558,exact,St. Lucia Black Finch; code not confirmed by the BBL
+SLCF,avibase-16C172E1,exact,Slaty-capped Flycatcher; code not confirmed by the BBL
+SLFI,avibase-48CC8086,exact,Slaty Finch; code not confirmed by the BBL
+SLFL,avibase-ECCF2395,exact,Slaty Flowerpiercer; code not confirmed by the BBL
+SLOR,avibase-B196BC41,exact,St. Lucia Oriole; code not confirmed by the BBL
+SLSH,avibase-FF6D92AA,exact,Slender Sheartail; code not confirmed by the BBL
+SLSP,avibase-4826C507,exact,Slaty Spinetail; code not confirmed by the BBL
+SLVI,avibase-5C84E2D2,exact,Slaty Vireo; code not confirmed by the BBL
+SLWA,avibase-180A3B77,exact,St. Lucia Warbler; code not confirmed by the BBL
+SMBW,avibase-5481FBB2,exact,Smoky-brown Woodpecker; code not confirmed by the BBL
+SMEW,avibase-F1F52036,exact,Smew; code not confirmed by the BBL
+SMLO,avibase-D307C9A0,exact,Smith's Longspur
+SMSP,avibase-BCDBE331,exact,Sierra Madre Sparrow; code not confirmed by the BBL
+SNBU,avibase-9BEBC025,exact,Snow Bunting
+SNBW,avibase-6B0B2885,exact,Strong-billed Woodcreeper; code not confirmed by the BBL
+SNCO,avibase-353F2DD3,exact,Snowy Cotinga; code not confirmed by the BBL
+SNEG,avibase-AA7901D8,exact,Snowy Egret
+SNKI,avibase-6E4430A8,exact,Snail Kite
+SNOC,avibase-B99E16AF,exact,Snowcap; code not confirmed by the BBL
+SNOW,avibase-5B23B360,exact,Snowy Owl
+SNPI,avibase-D15BB73D,exact,Scaly-naped Pigeon; code not confirmed by the BBL
+SNPL,avibase-F012ED4B,exact,Snowy Plover
+SOBE,avibase-709BBA1D,exact,Southern Bentbill; code not confirmed by the BBL
+SOBW,avibase-18253ACC,exact,Spot-breasted Wren; code not confirmed by the BBL
+SOCW,avibase-5AB5707F,exact,Socorro Wren; code not confirmed by the BBL
+SODO,avibase-5428D897,exact,Socorro Dove; code not confirmed by the BBL
+SOEA,avibase-5C9AF2BE,exact,Solitary Eagle; code not confirmed by the BBL
+SOFL,avibase-468B520C,exact,Social Flycatcher; code not confirmed by the BBL
+SOGR,avibase-E4A5B66A,exact,Sooty Grouse
+SOHW,avibase-A41F1360,exact,Southern House-Wren; code not confirmed by the BBL
+SOLA,avibase-AE459A9B,exact,Southern Lapwing; code not confirmed by the BBL
+SOMA,avibase-AF527712,exact,Southern Martin; code not confirmed by the BBL
+SOMO,avibase-53B8B2E8,exact,Socorro Mockingbird; code not confirmed by the BBL
+SONW,avibase-AC56BC49,exact,Song Wren; code not confirmed by the BBL
+SOOT,avibase-C43110B3,exact,Sooty Thrush; code not confirmed by the BBL
+SOPA,avibase-BACDCFE2,exact,Socorro Parakeet; code not confirmed by the BBL
+SORA,avibase-2CC21529,exact,Sora
+SOSA,avibase-D4A73324,exact,Solitary Sandpiper
+SOSH,avibase-1725B07D,exact,Sooty Shearwater; code not confirmed by the BBL
+SOSN,avibase-F6B72EAF,exact,Solitary Snipe; code not confirmed by the BBL
+SOSP,avibase-A5F09E05,exact,Song Sparrow
+SOTE,avibase-3E7F825D,exact,Sooty Tern; code not confirmed by the BBL
+SOTH,avibase-D929EB21,exact,Song Thrush; code not confirmed by the BBL
+SOVI,avibase-048F1F04,exact,Solitary Vireo; code not confirmed by the BBL
+SPAN,avibase-87EC4643,exact,Spotted Antbird; code not confirmed by the BBL
+SPBA,avibase-B023E378,exact,Spotted Barbtail; code not confirmed by the BBL
+SPCA,avibase-D8D88AC0,exact,Spot-crowned Antvireo; code not confirmed by the BBL
+SPCE,avibase-41B85100,exact,Spot-crowned Euphonia; code not confirmed by the BBL
+SPCR,avibase-460708F9,exact,Spotted Crake; code not confirmed by the BBL
+SPDO,avibase-C8EF4F36,exact,Spotted Dove
+SPEI,avibase-7D8BF5CC,exact,Spectacled Eider; code not confirmed by the BBL
+SPEO,avibase-BA3C3A5C,exact,Spectacled Owl; code not confirmed by the BBL
+SPFL,avibase-B142856F,exact,Spotted Flycatcher; code not confirmed by the BBL
+SPGR,avibase-4BCA4FFF,exact,Spruce Grouse
+SPMO,avibase-7609CE39,exact,Speckled Mourner; code not confirmed by the BBL
+SPOW,avibase-9B26D30B,exact,Unspecified Spotted Owl; replaced or other code
+SPPA,avibase-44585D05,exact,Spectacled Parrotlet; code not confirmed by the BBL
+SPPI,avibase-BF380B5D,exact,Sprague's Pipit
+SPRA,avibase-E202D760,exact,Spotted Rail; code not confirmed by the BBL
+SPRE,avibase-0895DD84,exact,Spotted Redshank; code not confirmed by the BBL
+SPSA,avibase-0D88C072,exact,Spotted Sandpiper
+SPSK,avibase-7D1A9D5C,exact,South Polar Skua; code not confirmed by the BBL
+SPTA,avibase-14DFDF9F,exact,Speckled Tanager; code not confirmed by the BBL
+SPTH,avibase-F697CCD2,exact,Spectacled Thrush; code not confirmed by the BBL
+SPTN,avibase-28045DA0,exact,Spot-tailed Nightjar; code not confirmed by the BBL
+SPTO,avibase-58E25701,exact,Spotted Towhee
+SPTS,avibase-A0A67A81,exact,Sharp-tailed Sandpiper
+SPWO,avibase-9FBAF868,exact,Spotted Woodcreeper; code not confirmed by the BBL
+SPWQ,avibase-B0E77189,exact,Spotted Wood-Quail; code not confirmed by the BBL
+SPWR,avibase-B77A0E9A,exact,Spotted Wren; code not confirmed by the BBL
+SRCA,avibase-73399D4E,exact,Scarlet-rumped Cacique; code not confirmed by the BBL
+SRFL,avibase-40F33966,exact,Sulphur-rumped Flycatcher; code not confirmed by the BBL
+SRGH,avibase-4026C894,exact,Snow x Ross's Goose hybrid
+SRGO,avibase-594A12EF,exact,Snow/Ross's Goose; code not confirmed by the BBL
+SRWS,avibase-EE5B7812,exact,Southern Rough-winged Swallow; code not confirmed by the BBL
+SSAL,avibase-4875898E,exact,Streaked Saltator; code not confirmed by the BBL
+SSHA,avibase-3B024163,exact,Sharp-shinned Hawk
+SSPA,avibase-A0B9829C,exact,Striped Sparrow; code not confirmed by the BBL
+SSTP,avibase-80DE8670,exact,Swinhoe's Storm-Petrel; code not confirmed by the BBL
+STAL,avibase-B5565AD8,exact,Short-tailed Albatross; code not confirmed by the BBL
+STCA,avibase-28CB49C7,exact,Streak-crowned Antvireo; code not confirmed by the BBL
+STCU,avibase-505739E9,exact,Striped Cuckoo; code not confirmed by the BBL
+STCW,avibase-97F0A2DF,exact,Strickland's Woodpecker; code not confirmed by the BBL
+STDA,avibase-223EB3AD,exact,Scarlet-thighed Dacnis; code not confirmed by the BBL
+STEI,avibase-BA07D016,exact,Steller's Eider; code not confirmed by the BBL
+STFG,avibase-C9861D7F,exact,Scaly-throated Foliage-gleaner; code not confirmed by the BBL
+STFL,avibase-6F65F82B,exact,Scissor-tailed Flycatcher
+STGN,avibase-07742DD4,exact,Slate-throated Gnatcatcher; code not confirmed by the BBL
+STGR,avibase-861CBBDA,exact,Sharp-tailed Grouse
+STGU,avibase-07357A25,exact,Swallow-tailed Gull; code not confirmed by the BBL
+STHA,avibase-81463CC0,exact,Short-tailed Hawk
+STHJ,avibase-A804CFF2,exact,Silvery-throated Jay; code not confirmed by the BBL
+STHM,avibase-67E2FF53,exact,Stripe-tailed Hummingbird; code not confirmed by the BBL
+STHR,avibase-2FF56FC2,exact,Stripe-throated Hermit; code not confirmed by the BBL
+STJA,avibase-2225D685,exact,Steller's Jay
+STKI,avibase-1BAC6645,exact,Swallow-tailed Kite
+STLE,avibase-8A2B456C,exact,Scaly-throated Leaftosser; code not confirmed by the BBL
+STOF,avibase-638BF4C5,exact,Stolid Flycatcher; code not confirmed by the BBL
+STOW,avibase-C1EAF183,exact,Stygian Owl; code not confirmed by the BBL
+STPE,avibase-0F0F66EF,exact,Stejneger's Petrel; code not confirmed by the BBL
+STRF,avibase-D94C6177,exact,Streaked Flycatcher; code not confirmed by the BBL
+STRH,avibase-67ADD2E3,exact,Striated Heron; code not confirmed by the BBL
+STRO,avibase-849E5AD2,exact,Striped Owl; code not confirmed by the BBL
+STRS,avibase-13B165A3,exact,Streaked Shearwater; code not confirmed by the BBL
+STSA,avibase-ECDE73F2,exact,Stilt Sandpiper
+STSC,avibase-1A601D86,exact,Stejneger's Scoter; code not confirmed by the BBL
+STSE,avibase-C481FB24,exact,Steller's Sea-Eagle; code not confirmed by the BBL
+STSP,avibase-48938DFC,exact,Unidentified Sharp-tailed Sparrow; replaced or other code
+STST,avibase-79B462A5,exact,Sharp-tailed Streamcreeper; code not confirmed by the BBL
+STSW,avibase-5368983F,exact,Short-tailed Swift; code not confirmed by the BBL
+STTA,avibase-E3DA11F1,exact,Silver-throated Tanager; code not confirmed by the BBL
+STTR,avibase-E676EACD,exact,Slaty-tailed Trogon; code not confirmed by the BBL
+STTS,avibase-60825BF6,exact,Short-tailed Shearwater; code not confirmed by the BBL
+STWR,avibase-6CD673F3,exact,Stripe-throated Wren; code not confirmed by the BBL
+STXE,avibase-D55A3901,exact,Streaked Xenops; code not confirmed by the BBL
+SUNB,avibase-900C590B,exact,Sunbittern; code not confirmed by the BBL
+SUNG,avibase-097FAA36,exact,Sungrebe; code not confirmed by the BBL
+SURF,avibase-11CF8C9A,exact,Surfbird
+SURT,avibase-8004723E,exact,Sulphur-rumped Tanager; code not confirmed by the BBL
+SUSC,avibase-624078BA,exact,Surf Scoter
+SUTA,avibase-891798D9,exact,Summer Tanager
+SUWR,avibase-A88A7607,exact,Sumichrast's Wren; code not confirmed by the BBL
+SWFG,avibase-C1A0DE39,exact,Slaty-winged Foliage-gleaner; code not confirmed by the BBL
+SWFL,avibase-82F17648,exact,Southwestern Willow Flycatcher; code not confirmed by the BBL
+SWHA,avibase-DE473F42,exact,Swainson's Hawk
+SWPA,avibase-854F3163,exact,Sulphur-winged Parakeet; code not confirmed by the BBL
+SWSP,avibase-4E192262,exact,Swamp Sparrow
+SWTA,avibase-EB9B653A,exact,Swallow Tanager; code not confirmed by the BBL
+SWTH,avibase-E53FC25C,exact,Swainson's Thrush
+SWWA,avibase-D3624203,exact,Swainson's Warbler
+TABG,avibase-BDB497A3,exact,Taiga Bean-Goose; code not confirmed by the BBL
+TACH,avibase-433EF57B,exact,Tacarcuna Chlorospingus; code not confirmed by the BBL
+TACR,avibase-AFDBC76B,exact,Tamaulipas Crow; code not confirmed by the BBL
+TAFL,avibase-99985173,exact,Taiga Flycatcher; code not confirmed by the BBL
+TAHU,avibase-8FAFB437,exact,Talamanca Hummingbird; code not confirmed by the BBL
+TAPE,avibase-FCFBB7D9,exact,Tahiti Petrel; code not confirmed by the BBL
+TAPO,avibase-7081C015,exact,Tamaulipas Pygmy-Owl; code not confirmed by the BBL
+TATA,avibase-DC8FE9A9,exact,Tacarcuna Tapaculo; code not confirmed by the BBL
+TAWA,avibase-5A1D54E9,exact,Tacarcuna Warbler; code not confirmed by the BBL
+TAWQ,avibase-0E67D7FC,exact,Tacarcuna Wood-Quail; code not confirmed by the BBL
+TBEU,avibase-F1D2C345,exact,Thick-billed Euphonia; code not confirmed by the BBL
+TBFL,avibase-9C468DC3,exact,Tawny-breasted Flycatcher; code not confirmed by the BBL
+TBHU,avibase-E82816C6,exact,Tooth-billed Hummingbird; code not confirmed by the BBL
+TBKI,avibase-097B0525,exact,Thick-billed Kingbird
+TBLO,avibase-61E5A0E3,exact,Thick-billed Longspur; code not confirmed by the BBL
+TBMO,avibase-8564E262,exact,Turquoise-browed Motmot; code not confirmed by the BBL
+TBMU,avibase-B70B5840,exact,Thick-billed Murre
+TBPA,avibase-6D621EA2,exact,Thick-billed Parrot; code not confirmed by the BBL
+TBSF,avibase-64EDEAE0,exact,Thick-billed Seed-Finch; code not confirmed by the BBL
+TBVI,avibase-AEA614AF,exact,Thick-billed Vireo; code not confirmed by the BBL
+TBWA,avibase-213C212A,exact,Thick-billed Warbler; code not confirmed by the BBL
+TCEU,avibase-3737630E,exact,Tawny-capped Euphonia; code not confirmed by the BBL
+TCFL,avibase-0203FCD8,exact,Tawny-chested Flycatcher; code not confirmed by the BBL
+TCGO,avibase-DA8A7869,exact,Taverner's Cackling Goose
+TCNI,avibase-100B2E32,exact,Tawny-collared Nightjar; code not confirmed by the BBL
+TCTA,avibase-D145C517,exact,Tawny-crested Tanager; code not confirmed by the BBL
+TESA,avibase-6D5992EE,exact,Terek Sandpiper; code not confirmed by the BBL
+TEST,avibase-5ACF7FB3,exact,Temminck's Stint; code not confirmed by the BBL
+TEWA,avibase-D204A930,exact,Tennessee Warbler
+TFGN,avibase-0AA19250,exact,Tawny-faced Gnatwren; code not confirmed by the BBL
+TFQU,avibase-8A792FFC,exact,Tawny-faced Quail; code not confirmed by the BBL
+THAN,avibase-FF02D7B1,exact,Thicket Antpitta; code not confirmed by the BBL
+THGU,avibase-69E83944,exact,Thayer's Gull; code not confirmed by the BBL
+THTI,avibase-AAB5CEED,exact,Thicket Tinamou; code not confirmed by the BBL
+TIHA,avibase-F23F7695,exact,Tiny Hawk; code not confirmed by the BBL
+TIWR,avibase-A3B57560,exact,Timberline Wren; code not confirmed by the BBL
+TKGU,avibase-EE7F1EF9,exact,Thayer's/Kumlien's Gull; code not confirmed by the BBL
+TOMO,avibase-64360684,exact,Tody Motmot; code not confirmed by the BBL
+TOSH,avibase-85EB0CC4,exact,Townsend's Shearwater; code not confirmed by the BBL
+TOSO,avibase-5459228D,exact,Townsend's Solitaire
+TOSP,avibase-C794DCC7,exact,Townsend's Storm-Petrel; code not confirmed by the BBL
+TOTY,avibase-F42A1296,exact,Torrent Tyrannulet; code not confirmed by the BBL
+TOWA,avibase-F6C6C3F7,exact,Townsend's Warbler
+TRBL,avibase-80285D5C,exact,Tricolored Blackbird
+TRES,avibase-BBA2F9DF,exact,Tree Swallow
+TRFL,avibase-92771AAF,exact,Traill's Flycatcher; number not confirmed by the BBL
+TRHE,avibase-031409C7,exact,Tricolored Heron
+TRJA,avibase-8A6D655E,exact,Transvolcanic Jay; code not confirmed by the BBL
+TRKI,avibase-BB6B236F,exact,Tropical Kingbird
+TRMO,avibase-1281617B,exact,Tropical Mockingbird; code not confirmed by the BBL
+TRMU,avibase-937B5409,exact,Tricolored Munia; code not confirmed by the BBL
+TRPA,avibase-4926BC8C,exact,Tropical Parula
+TRPE,avibase-8116523B,exact,Trindade Petrel; code not confirmed by the BBL
+TRPI,avibase-365F5E97,exact,Tree Pipit; code not confirmed by the BBL
+TRSO,avibase-E2B40A6E,exact,Tropical Screech-Owl; code not confirmed by the BBL
+TRSP,avibase-EDF95934,exact,Tristram's Storm-Petrel; code not confirmed by the BBL
+TRUS,avibase-B86C504C,exact,Trumpeter Swan
+TSBL,avibase-0A232F2A,exact,Tawny-shouldered Blackbird; code not confirmed by the BBL
+TUBG,avibase-AD849FCB,exact,Tundra Bean-Goose; code not confirmed by the BBL
+TUCO,avibase-EADC7DCB,exact,Turquoise Cotinga; code not confirmed by the BBL
+TUDU,avibase-67CEA1C1,exact,Tufted Duck
+TUJA,avibase-735CC47C,exact,Tufted Jay; code not confirmed by the BBL
+TUPU,avibase-F7937349,exact,Tufted Puffin
+TUQD,avibase-3A16532D,exact,Tuxtla Quail-Dove; code not confirmed by the BBL
+TUSW,avibase-0BCBA6B9,exact,Tundra Swan
+TUTI,avibase-B488AB70,exact,Tufted Titmouse
+TUVU,avibase-36B3872D,exact,Turkey Vulture
+TWBE,avibase-7818C61C,exact,Three-wattled Bellbird; code not confirmed by the BBL
+TWWO,avibase-635B57DB,exact,Tawny-winged Woodcreeper; code not confirmed by the BBL
+UAHA,avibase-6A133F40,exact,Unidentified Accipiter Hawk; code not confirmed by the BBL
+UAIH,avibase-E35F8B09,exact,Ula-ai-hawane; code not confirmed by the BBL
+UBBO,avibase-5EC21767,exact,Unidentified Brown Booby (Cocos/Brown)
+UCSH,avibase-FF3D837A,exact,Unidentified Cory's Shearwater (Scopoli's/Cory's)
+UDEJ,avibase-05FF3C9B,exact,Unspecified Dark-eyed Junco
+UEFL,avibase-A1F323F5,exact,Unidentified Empidonax Flycatcher; code not confirmed by the BBL
+UHFI,avibase-28204FB9,exact,Unidentified Haemorhous Finch; code not confirmed by the BBL
+UHWR,avibase-46A74E57,close,Unidentified House Wren; the house wrens before the split
+UMGU,avibase-0C290EA6,exact,Unidentified Mew Gull
+UNBI,avibase-AF0D818A,exact,Unidentified Bird; code not confirmed by the BBL
+UNBL,avibase-D572AE1C,exact,Unidentified Blackbird; code not confirmed by the BBL
+UNCR,avibase-764AAC8A,exact,Unidentified Crow; code not confirmed by the BBL
+UNDO,avibase-87298A18,exact,Unidentified Dowitcher; code not confirmed by the BBL
+UNDU,avibase-D7BF5045,exact,Unidentified Duck; code not confirmed by the BBL
+UNFL,avibase-FF9D71AF,exact,Unspecified Northern Flicker
+UNGO,avibase-A0148BE3,exact,Unidentified Goose; code not confirmed by the BBL
+UNHA,avibase-84E0CEF2,exact,Unidentified Hawk; code not confirmed by the BBL
+UNHU,avibase-868D4D43,exact,Unidentified Hummingbird; code not confirmed by the BBL
+UNIB,avibase-0F3218D7,exact,Unidentified Ibis
+UNIC,avibase-C25C4DCB,exact,Uniform Crake; code not confirmed by the BBL
+UNJA,avibase-9E9E1171,exact,Unicolored Jay; code not confirmed by the BBL
+UNLG,avibase-E8FAD0BB,exact,Unidentified Larus Gull; code not confirmed by the BBL
+UNOW,avibase-4850C24A,exact,Unidentified Owl; code not confirmed by the BBL
+UNPE,avibase-2748E1D2,exact,Unidentified Pewee; code not confirmed by the BBL
+UNRE,avibase-B6C8DDB2,exact,Redpoll; replaced or other code
+UNSA,avibase-CBAD2EBE,exact,Unidentified Sapsucker; code not confirmed by the BBL
+UNSP,avibase-081D9B25,exact,Unidentified Sparrow; code not confirmed by the BBL
+UNSW,avibase-55CCEE2D,exact,Unidentified Swallow; code not confirmed by the BBL
+UNTE,avibase-093E93E1,exact,Unidentified Teal
+UNTH,avibase-91E92828,exact,Unidentified Thrush; code not confirmed by the BBL
+UNWA,avibase-62BC6EC7,exact,Unidentified Warbler; code not confirmed by the BBL
+UNWO,avibase-EF4617E8,exact,Unidentified Woodpecker; code not confirmed by the BBL
+UNWR,avibase-D81CDBB1,exact,Unidentified Wren; code not confirmed by the BBL
+UPCH,avibase-AADA059D,exact,Unidentified Poecile Chickadee; code not confirmed by the BBL
+UPSA,avibase-BF1DA86E,exact,Upland Sandpiper
+UPTA,avibase-1F7E09D1,exact,Unidentified Piranga Tanager; code not confirmed by the BBL
+UPWA,avibase-4AAEF549,exact,Unspecified Palm Warbler
+USHU,avibase-77567086,exact,Unidentified Selasphorus Hummingbird; code not confirmed by the BBL
+USOW,avibase-9B26D30B,exact,Unspecified Spotted Owl
+USTP,avibase-48938DFC,exact,Unidentified Sharp-tailed Sparrow
+USWO,avibase-6439759F,exact,Unspotted Saw-whet Owl; code not confirmed by the BBL
+UWCS,avibase-8601A467,exact,Unspecified White-crowned Sparrow
+UWSJ,avibase-D9741E94,exact,Unspecified Western Scrub-Jay
+UYRW,avibase-BC5A9498,exact,Unspecified Yellow-rumped Warbler
+VABU,avibase-1680EFDE,exact,Varied Bunting
+VAFL,avibase-BD902263,exact,Variegated Flycatcher; code not confirmed by the BBL
+VASE,avibase-53BF86BF,exact,Variable Seedeater; code not confirmed by the BBL
+VASO,avibase-6EFA5695,exact,Varied Solitaire; code not confirmed by the BBL
+VASW,avibase-1775ED98,exact,Vaux's Swift
+VATH,avibase-58312873,exact,Varied Thrush
+VBHU,avibase-F730C44E,exact,Violet-bellied Hummingbird; code not confirmed by the BBL
+VCAH,avibase-2CF120F2,exact,Violet-capped Hummingbird; code not confirmed by the BBL
+VCHU,avibase-824C89C3,exact,Violet-crowned Hummingbird
+VEER,avibase-0B8F4EE6,exact,Veery
+VEFL,avibase-1456993D,exact,Vermilion Flycatcher
+VEHU,avibase-84644567,exact,Vervain Hummingbird; code not confirmed by the BBL
+VEMA,avibase-24DDBD0D,exact,Veraguan Mango; code not confirmed by the BBL
+VERD,avibase-A5EFA84D,exact,Verdin
+VESC,avibase-BAF44E36,exact,Velvet Scoter; code not confirmed by the BBL
+VESP,avibase-3647E146,exact,Vesper Sparrow
+VETR,avibase-B7C6DEB5,exact,Venezuelan Troupial; code not confirmed by the BBL
+VGSW,avibase-75DC49AD,exact,Violet-green Swallow
+VHHU,avibase-CFA062CB,exact,Violet-headed Hummingbird; code not confirmed by the BBL
+VIDA,avibase-B433F5E3,exact,Viridian Dacnis; code not confirmed by the BBL
+VIQD,avibase-39197875,exact,Violaceous Quail-Dove; code not confirmed by the BBL
+VIRA,avibase-87705CC4,exact,Virginia Rail
+VISA,avibase-66CE8345,exact,Violet Sabrewing; code not confirmed by the BBL
+VITW,avibase-5574D3D5,exact,Vitelline Warbler; code not confirmed by the BBL
+VIWA,avibase-A97F14D0,exact,Virginia's Warbler
+VIWE,avibase-E8AA9E1C,exact,Village Weaver; code not confirmed by the BBL
+VOHU,avibase-BBA56D2E,exact,Volcano Hummingbird; code not confirmed by the BBL
+VOJU,avibase-22A64474,exact,Volcano Junco; code not confirmed by the BBL
+WAHO,avibase-A7119ADF,exact,Eastern Wattled Honeyeater; replaced or other code
+WAJA,avibase-D324ED7D,exact,Wattled Jacana; code not confirmed by the BBL
+WATA,avibase-13854B6E,exact,Wandering Tattler
+WAVA,avibase-1BC289CB,exact,Waved Albatross; code not confirmed by the BBL
+WAVI,avibase-66AA469C,exact,Warbling Vireo; the species before it was split
+WAWE,avibase-D0E2DCAD,exact,Warbling White-eye; code not confirmed by the BBL
+WBAA,avibase-913CC0AD,exact,Wing-banded Antbird; code not confirmed by the BBL
+WBCH,avibase-36D6CAB7,exact,White-bellied Chachalaca; code not confirmed by the BBL
+WBEA,avibase-40373FE1,exact,White-bellied Antbird; code not confirmed by the BBL
+WBEM,avibase-D6040531,exact,White-bellied Emerald; code not confirmed by the BBL
+WBGN,avibase-70A56DCB,exact,White-browed Gnatcatcher; code not confirmed by the BBL
+WBMG,avibase-2A90E635,exact,White-bellied Mountain-gem; code not confirmed by the BBL
+WBNU,avibase-19CCBBD2,exact,White-breasted Nuthatch
+WBWO,avibase-B7517CD1,exact,Wedge-billed Woodcreeper; code not confirmed by the BBL
+WBWR,avibase-E4E3CB1F,exact,White-bellied Wren; code not confirmed by the BBL
+WBWW,avibase-3563183F,exact,White-breasted Wood-Wren; code not confirmed by the BBL
+WCAL,avibase-87797B47,close,White-capped Albatross
+WCCO,avibase-277C3C50,exact,White-crested Coquette; code not confirmed by the BBL
+WCEL,avibase-611C997C,exact,White-crested Elaenia; code not confirmed by the BBL
+WCHP,avibase-D2F97D13,exact,White-cheeked Pintail; code not confirmed by the BBL
+WCHS,avibase-0770CE13,exact,White-chinned Swift; code not confirmed by the BBL
+WCOM,avibase-9DF85999,exact,White-collared Manakin; code not confirmed by the BBL
+WCPA,avibase-F1202D11,exact,White-crowned Parrot; code not confirmed by the BBL
+WCPE,avibase-35EB45A0,exact,White-chinned Petrel; code not confirmed by the BBL
+WCPI,avibase-5F571C8A,exact,White-crowned Pigeon
+WCRM,avibase-1C833562,exact,White-crowned Manakin; code not confirmed by the BBL
+WCSW,avibase-88D7E68D,exact,White-collared Swift; code not confirmed by the BBL
+WCTH,avibase-A786A6B2,exact,White-chinned Thrush; code not confirmed by the BBL
+WEBL,avibase-AC2B812A,exact,Western Bluebird
+WECE,avibase-AB1CB216,exact,Western Cattle-Egret
+WECO,avibase-5198F288,exact,White-eared Conebill; code not confirmed by the BBL
+WECT,avibase-2C4E4A3C,exact,Western Chat-Tanager; code not confirmed by the BBL
+WEFL,avibase-B12B8816,exact,Western Flycatcher
+WEGR,avibase-C6E1197B,exact,Western Grebe
+WEGS,avibase-10596E74,exact,White-eared Ground-Sparrow; code not confirmed by the BBL
+WEGU,avibase-575A3E3B,exact,Western Gull
+WEHU,avibase-D49E0B95,exact,White-eared Hummingbird; code not confirmed by the BBL
+WEKI,avibase-2281F1C7,exact,Western Kingbird
+WEME,avibase-4A5B4883,exact,Western Meadowlark
+WERH,avibase-DF32B1F9,exact,Western Reef-Heron; code not confirmed by the BBL
+WESA,avibase-01060BFD,exact,Western Sandpiper
+WESJ,avibase-D9741E94,exact,Unspecified Western Scrub-Jay; replaced or other code
+WESO,avibase-89F8B6F5,exact,Western Screech-Owl
+WESP,avibase-AA587D5F,exact,Western Spindalis; code not confirmed by the BBL
+WETA,avibase-0ADA5F17,exact,Western Tanager
+WETH,avibase-0CAD32A5,exact,White-eyed Thrush; code not confirmed by the BBL
+WEVI,avibase-D97F93CC,exact,White-eyed Vireo
+WEWA,avibase-295C4CD6,exact,Worm-eating Warbler
+WEWP,avibase-F6CA75F0,exact,Western Wood-Pewee
+WFAQ,avibase-AE2BFE95,exact,White-faced Quail-Dove; code not confirmed by the BBL
+WFGS,avibase-36359AD1,exact,White-faced Ground-Sparrow; code not confirmed by the BBL
+WFIB,avibase-FD2B0309,exact,White-faced Ibis
+WFLA,avibase-76C308FC,exact,White-flanked Antwren; code not confirmed by the BBL
+WFNU,avibase-567942CC,exact,White-fronted Nunbird; code not confirmed by the BBL
+WFRQ,avibase-6200936B,exact,White-fronted Quail-Dove; code not confirmed by the BBL
+WFSP,avibase-E9DF118E,exact,White-faced Storm-Petrel; code not confirmed by the BBL
+WFSW,avibase-DD9CB478,exact,White-fronted Swift; code not confirmed by the BBL
+WFWD,avibase-A534AFEA,exact,White-faced Whistling-Duck; code not confirmed by the BBL
+WHAU,avibase-E3893615,exact,Whiskered Auklet; code not confirmed by the BBL
+WHCR,avibase-B87D744D,exact,Whooping Crane
+WHHA,avibase-E35448DE,exact,White Hawk; code not confirmed by the BBL
+WHHE,avibase-D3CAA0B6,exact,Whistling Heron; code not confirmed by the BBL
+WHIB,avibase-74EDE3CA,exact,White Ibis
+WHIM,avibase-F9305BAA,close,Whimbrel; the species before it was split
+WHIW,avibase-95AC2035,exact,Whistling Warbler; code not confirmed by the BBL
+WHMO,avibase-0DB8CE98,exact,Whooping Motmot; code not confirmed by the BBL
+WHOS,avibase-BDDB5670,exact,Whooper Swan; code not confirmed by the BBL
+WHSO,avibase-2E2B24EB,exact,Whiskered Screech-Owl
+WHST,avibase-7AB4E42B,exact,Whiskered Tern; code not confirmed by the BBL
+WHSW,avibase-D611DD41,exact,Whistling Swan; code not confirmed by the BBL
+WHTH,avibase-8E267A26,exact,White's Thrush; code not confirmed by the BBL
+WHWA,avibase-400E032C,exact,White Wagtail
+WHWO,avibase-6C74415D,exact,White-headed Woodpecker
+WHWR,avibase-75EAF2CA,exact,White-headed Wren; code not confirmed by the BBL
+WIFL,avibase-5BC4E0EF,exact,Willow Flycatcher
+WILL,avibase-E7A14E91,exact,Willet; the species before it was split
+WILW,avibase-88F4B969,exact,Willow Warbler; code not confirmed by the BBL
+WIPH,avibase-667C6969,exact,Wilson's Phalarope
+WIPL,avibase-654D660C,exact,Wilson's Plover
+WIPT,avibase-6CCEAF5D,exact,Willow Ptarmigan
+WISA,avibase-28A4DA76,exact,Williamson's Sapsucker
+WISN,avibase-F5C8516D,exact,Wilson's Snipe
+WISP,avibase-D295D249,exact,Wilson's Storm-Petrel; code not confirmed by the BBL
+WITU,avibase-9C5ED06A,exact,Wild Turkey
+WIWA,avibase-1F09CCCC,exact,Wilson's Warbler
+WIWD,avibase-DC65FCE7,exact,West Indian Whistling-Duck; code not confirmed by the BBL
+WIWO,avibase-0B09B2B5,exact,West Indian Woodpecker; code not confirmed by the BBL
+WIWR,avibase-C757BD95,exact,Winter Wren
+WLGN,avibase-50735F3E,exact,White-lored Gnatcatcher; code not confirmed by the BBL
+WLTA,avibase-ED7DE021,exact,White-lined Tanager; code not confirmed by the BBL
+WMCH,avibase-98FC9EB9,exact,West Mexican Chachalaca; code not confirmed by the BBL
+WMEU,avibase-07FE7263,exact,West Mexican Euphonia; code not confirmed by the BBL
+WMHA,avibase-E2A19474,exact,Western Marsh Harrier; code not confirmed by the BBL
+WNBR,avibase-BED7D8CC,exact,White-naped Brushfinch; code not confirmed by the BBL
+WNCR,avibase-CC4B3F51,exact,White-necked Crow; code not confirmed by the BBL
+WNJA,avibase-80DA0464,exact,White-necked Jacobin; code not confirmed by the BBL
+WNPE,avibase-754775F5,exact,White-necked Petrel; code not confirmed by the BBL
+WNPU,avibase-6CC108F6,exact,White-necked Puffbird; code not confirmed by the BBL
+WNSW,avibase-6CDEB3D1,exact,White-naped Swift; code not confirmed by the BBL
+WODU,avibase-27B2749A,exact,Wood Duck
+WOSA,avibase-8E67DC5F,exact,Wood Sandpiper; code not confirmed by the BBL
+WOSJ,avibase-EC9E9745,exact,Woodhouse's Scrub-Jay
+WOSP,avibase-3B25CBE3,exact,Worthen's Sparrow; code not confirmed by the BBL
+WOST,avibase-19196211,exact,Wood Stork
+WOTH,avibase-8E1D9327,exact,Wood Thrush
+WOWA,avibase-572C4C7F,exact,Wood Warbler; code not confirmed by the BBL
+WPWA,avibase-BFE4314B,exact,Western Palm Warbler
+WREN,avibase-989B57D8,exact,Wrentit
+WRET,avibase-1A2164E0,exact,Wrenthrush; code not confirmed by the BBL
+WRFL,avibase-FEE77420,exact,White-ringed Flycatcher; code not confirmed by the BBL
+WRMA,avibase-DED4C1C1,exact,White-ruffed Manakin; code not confirmed by the BBL
+WRSA,avibase-153BA306,exact,White-rumped Sandpiper
+WRSH,avibase-0E5168F9,exact,White-rumped Shama; code not confirmed by the BBL
+WRSP,avibase-7BE70E1F,exact,Wedge-rumped Storm-Petrel; code not confirmed by the BBL
+WSTA,avibase-47CB5669,exact,White-shouldered Tanager; code not confirmed by the BBL
+WSWO,avibase-21A260F2,exact,White-striped Woodcreeper; code not confirmed by the BBL
+WTAH,avibase-A972DFB2,exact,White-tailed Hummingbird; code not confirmed by the BBL
+WTAT,avibase-D2C4BCF9,exact,White-tailed Trogon; code not confirmed by the BBL
+WTCR,avibase-011EB942,exact,White-throated Crake; code not confirmed by the BBL
+WTDO,avibase-6141E8C8,exact,White-tipped Dove
+WTEA,avibase-5A3D91D3,exact,White-tailed Eagle; code not confirmed by the BBL
+WTEM,avibase-DE53A419,exact,White-tailed Emerald; code not confirmed by the BBL
+WTFL,avibase-5CFE6F0D,exact,White-throated Flycatcher; code not confirmed by the BBL
+WTGF,avibase-BA6FDF30,exact,Wedge-tailed Grass-Finch; code not confirmed by the BBL
+WTGS,avibase-40A08189,exact,White-thighed Swallow; code not confirmed by the BBL
+WTHA,avibase-72A83836,exact,White-tailed Hawk
+WTHH,avibase-A5C2B7FB,exact,Wine-throated Hummingbird; code not confirmed by the BBL
+WTJA,avibase-932A34CA,exact,White-throated Jay; code not confirmed by the BBL
+WTKI,avibase-CAA5E106,exact,White-tailed Kite
+WTMG,avibase-6AED5E06,exact,White-throated Mountain-gem; code not confirmed by the BBL
+WTMJ,avibase-F0B23CDA,exact,White-throated Magpie-Jay; code not confirmed by the BBL
+WTNE,avibase-EA55CA27,exact,White-throated Needletail; code not confirmed by the BBL
+WTNI,avibase-663835A6,exact,White-tailed Nightjar; code not confirmed by the BBL
+WTPT,avibase-C53F4940,exact,White-tailed Ptarmigan
+WTRS,avibase-F0BFC39B,exact,White-throated Spadebill; code not confirmed by the BBL
+WTSA,avibase-A5502452,exact,Wedge-tailed Sabrewing; code not confirmed by the BBL
+WTSH,avibase-E94A7272,exact,Wedge-tailed Shearwater; code not confirmed by the BBL
+WTSI,avibase-656474D9,exact,White-tipped Sicklebill; code not confirmed by the BBL
+WTSP,avibase-39BD9FF2,exact,White-throated Sparrow
+WTST,avibase-B08CF996,exact,White-throated Shrike-Tanager; code not confirmed by the BBL
+WTSW,avibase-B401C2DD,exact,White-throated Swift
+WTTH,avibase-0A8145AC,exact,White-throated Thrush; code not confirmed by the BBL
+WTTO,avibase-55F64B73,exact,White-throated Towhee; code not confirmed by the BBL
+WTTR,avibase-1D07B501,exact,White-tailed Tropicbird; code not confirmed by the BBL
+WVEU,avibase-A243C1D2,exact,White-vented Euphonia; code not confirmed by the BBL
+WVPL,avibase-B9AD5428,exact,White-vented Plumeleteer; code not confirmed by the BBL
+WWBE,avibase-CE997BBD,exact,White-winged Becard; code not confirmed by the BBL
+WWCR,avibase-80C297E6,exact,White-winged Crossbill
+WWDO,avibase-BFBC73AF,exact,White-winged Dove
+WWJU,avibase-281ADD9E,exact,White-winged Junco
+WWPA,avibase-B42BCB40,exact,White-winged Parakeet; code not confirmed by the BBL
+WWPU,avibase-46451CCE,exact,White-whiskered Puffbird; code not confirmed by the BBL
+WWSC,avibase-4800D6B6,exact,White-winged Scoter
+WWTA,avibase-CA0D68AE,exact,White-winged Tanager; code not confirmed by the BBL
+WWTE,avibase-43CAAEE3,exact,White-winged Tern; code not confirmed by the BBL
+WWWA,avibase-1F5D926C,exact,White-winged Warbler; code not confirmed by the BBL
+XAHU,avibase-2A5C6788,exact,Xantus's Hummingbird; code not confirmed by the BBL
+YBCA,avibase-E7AC0F28,exact,Yellow-billed Cardinal; code not confirmed by the BBL
+YBCH,avibase-734C73A9,exact,Yellow-breasted Chat
+YBCO,avibase-1498FEE2,exact,Yellow-billed Cotinga; code not confirmed by the BBL
+YBCR,avibase-B79D2D56,exact,Yellow-breasted Crake; code not confirmed by the BBL
+YBCU,avibase-0CF12F81,exact,Yellow-billed Cuckoo
+YBEL,avibase-B655AA73,exact,Yellow-bellied Elaenia; code not confirmed by the BBL
+YBFL,avibase-7B0669CB,exact,Yellow-bellied Flycatcher
+YBIC,avibase-8DAADD7F,exact,Yellow-billed Cacique; code not confirmed by the BBL
+YBLO,avibase-5349255D,exact,Yellow-billed Loon
+YBMA,avibase-538A9CA7,exact,Yellow-billed Magpie
+YBOR,avibase-379A7116,exact,Yellow-backed Oriole; code not confirmed by the BBL
+YBSA,avibase-9BE68BD3,exact,Yellow-bellied Sapsucker
+YBSB,avibase-7574C0E5,exact,Yellow-breasted Bunting; code not confirmed by the BBL
+YBSE,avibase-52DEFF09,exact,Yellow-bellied Seedeater; code not confirmed by the BBL
+YBSI,avibase-8E56A1C6,exact,Yellow-bellied Siskin; code not confirmed by the BBL
+YBSV,avibase-5482299A,exact,Yellow-browed Shrike-Vireo; code not confirmed by the BBL
+YBTA,avibase-A62F8926,exact,Yellow-backed Tanager; code not confirmed by the BBL
+YBTE,avibase-8B4BBC2A,exact,Yellow-billed Tern; code not confirmed by the BBL
+YBTY,avibase-27D4FC77,exact,Yellow-bellied Tyrannulet; code not confirmed by the BBL
+YBWA,avibase-0C120038,exact,Yellow-browed Warbler; code not confirmed by the BBL
+YBWB,avibase-4A50E265,exact,Yellow-browed Bunting; code not confirmed by the BBL
+YCBI,avibase-4A58452B,exact,Yellow-crowned Bishop; code not confirmed by the BBL
+YCCH,avibase-C6D30C38,exact,Yellow-collared Chlorophonia; code not confirmed by the BBL
+YCEU,avibase-D647F6B4,exact,Yellow-crowned Euphonia; code not confirmed by the BBL
+YCNH,avibase-C6772490,exact,Yellow-crowned Night-Heron
+YCPA,avibase-1FEC3F95,exact,Yellow-chevroned Parakeet; code not confirmed by the BBL
+YCTY,avibase-C28307D6,exact,Yellow-crowned Tyrannulet; code not confirmed by the BBL
+YEBI,avibase-1BFBF5D5,exact,Yellow Bittern; code not confirmed by the BBL
+YEFL,avibase-DEE07215,exact,Yellowish Flycatcher; code not confirmed by the BBL
+YEGR,avibase-F600592A,exact,Yellow Grosbeak; code not confirmed by the BBL
+YEJU,avibase-D552A818,exact,Yellow-eyed Junco
+YEPI,avibase-5CAA1EA8,exact,Yellowish Pipit; code not confirmed by the BBL
+YERA,avibase-2B100B36,exact,Yellow Rail
+YETO,avibase-ABE76F69,exact,Yellow-eared Toucanet; code not confirmed by the BBL
+YETY,avibase-C4D2BEC1,exact,Yellow Tyrannulet; code not confirmed by the BBL
+YEWA,avibase-A6C0C4A9,close,Yellow Warbler; replaced or other code
+YFCA,avibase-169B483C,exact,Yellow-fronted Canary; code not confirmed by the BBL
+YFGR,avibase-A8E1B59A,exact,Yellow-faced Grassquit; code not confirmed by the BBL
+YFGU,avibase-87E74BBF,exact,Yellow-footed Gull; code not confirmed by the BBL
+YGBR,avibase-BCFC9B1D,exact,Yellow-green Brushfinch; code not confirmed by the BBL
+YGGR,avibase-0239BBFC,exact,Yellow-green Grosbeak; code not confirmed by the BBL
+YGTY,avibase-A9D39709,exact,Yellow-green Tyrannulet; code not confirmed by the BBL
+YGVI,avibase-6A7F76A7,exact,Yellow-green Vireo; code not confirmed by the BBL
+YHBL,avibase-3E2D0C9B,exact,Yellow-headed Blackbird
+YHCA,avibase-BA33DDD5,exact,Yellow-headed Caracara; code not confirmed by the BBL
+YHOB,avibase-42826912,exact,Yellow-hooded Blackbird; code not confirmed by the BBL
+YHWA,avibase-C235BE95,exact,Yellow-headed Warbler; code not confirmed by the BBL
+YLGU,avibase-E074D706,exact,Yellow-legged Gull; code not confirmed by the BBL
+YPWA,avibase-90B0892B,exact,Yellow Palm Warbler
+YRCA,avibase-EC71EBAC,exact,Yellow-rumped Cacique; code not confirmed by the BBL
+YRWA,avibase-BC5A9498,exact,Yellow-rumped Warbler; code not confirmed by the BBL
+YSBL,avibase-A349723D,exact,Yellow-shouldered Blackbird; code not confirmed by the BBL
+YSFL,avibase-6B7F47D8,exact,Yellow-shafted Flicker
+YSGR,avibase-68C45443,exact,Yellow-shouldered Grassquit; code not confirmed by the BBL
+YTBR,avibase-4CB9ABDC,exact,Yellow-thighed Brushfinch; code not confirmed by the BBL
+YTBU,avibase-82D1EE00,exact,Yellow-throated Bunting; code not confirmed by the BBL
+YTCH,avibase-3B14D5D6,exact,Yellow-throated Chlorospingus; code not confirmed by the BBL
+YTEU,avibase-3CD68A81,exact,Yellow-throated Euphonia; code not confirmed by the BBL
+YTNT,avibase-17697D12,exact,Yellow-throated Nightingale-Thrush; code not confirmed by the BBL
+YTOR,avibase-2E74AF7D,exact,Yellow-tailed Oriole; code not confirmed by the BBL
+YTTO,avibase-7C99DFAB,exact,Yellow-throated Toucan; code not confirmed by the BBL
+YTVI,avibase-F8DDF6A6,exact,Yellow-throated Vireo
+YTWA,avibase-136451CF,exact,Yellow-throated Warbler
+YUFL,avibase-E920B48D,exact,Yucatan Flycatcher; code not confirmed by the BBL
+YUGN,avibase-B51DD08F,exact,Yucatan Gnatcatcher; code not confirmed by the BBL
+YUJA,avibase-6462D4B8,exact,Yucatan Jay; code not confirmed by the BBL
+YUNI,avibase-0D4BB435,exact,Yucatan Nightjar; code not confirmed by the BBL
+YUPO,avibase-AD1A73F6,exact,Yucatan Poorwill; code not confirmed by the BBL
+YUVI,avibase-A457E9DB,exact,Yucatan Vireo; code not confirmed by the BBL
+YUWO,avibase-3F247BBA,exact,Yucatan Woodpecker; code not confirmed by the BBL
+YUWR,avibase-CD80E82E,exact,Yucatan Wren; code not confirmed by the BBL
+YWAR,avibase-A6C0C4A9,close,Yellow Warbler; the species before it was split
+YWCA,avibase-B966FC72,exact,Yellow-winged Cacique; code not confirmed by the BBL
+YWTA,avibase-26A61AA4,exact,Yellow-winged Tanager; code not confirmed by the BBL
+YWVI,avibase-DDD6C145,exact,Yellow-winged Vireo; code not confirmed by the BBL
+ZARA,avibase-F7E6722E,exact,Zapata Rail; code not confirmed by the BBL
+ZASP,avibase-CFFCE908,exact,Zapata Sparrow; code not confirmed by the BBL
+ZAWR,avibase-4C688475,exact,Zapata Wren; code not confirmed by the BBL
+ZEAN,avibase-7B3A4DDB,exact,Zeledon's Antbird; code not confirmed by the BBL
+ZEBD,avibase-91C3A5E9,exact,Zebra Dove; code not confirmed by the BBL
+ZEND,avibase-85BD24D1,exact,Zenaida Dove; code not confirmed by the BBL
+ZIPE,avibase-A6EA486B,exact,Zino's Petrel; code not confirmed by the BBL
+ZTHA,avibase-597D7DD6,exact,Zone-tailed Hawk

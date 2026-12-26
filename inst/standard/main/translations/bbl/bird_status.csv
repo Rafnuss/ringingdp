@@ -1,5 +1,6 @@
 code,vitality,released,manipulation,catching_method,match,note
 -,dead,false,ringing_accident,,close,Dead bird: banding mortality. Extra info is then --.
+0,dead,false,ringing_accident,,close,"Written 000 in banders' own files (MAPS): not released with a band. In a banding or recapture record, the bird died; unbanded birds are not submitted to the BBL."
 2,alive,true,translocated,,close,Transported to and released in another 10-minute block.
 3,alive,true,,,exact,"Normal wild bird, released in the same 10-minute block, held 24 h or less."
 4,alive,true,hand_reared,,close,"Hand-reared, game-farm or hacked bird: game-farm birds are rather captive_bred."

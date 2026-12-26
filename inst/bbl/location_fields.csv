@@ -1,0 +1,18 @@
+column,names
+location,Bander Location ID|Location ID|Location
+country,Country
+state,State/Province|State
+county,County
+nearest_place,Nearest Place
+latitude,Latitude|Lat Decimal|LAT_DD
+longitude,Longitude|Lon Decimal|LON_DD
+lat_deg,Lat Deg
+lat_min,Lat Min
+lat_sec,Lat Sec
+lat_hem,Lat Hem
+lon_deg,Lon Deg
+lon_min,Lon Min
+lon_sec,Lon Sec
+lon_hem,Lon Hem
+coordinate_precision,Loc Precision|Coordinate Precision|Precision|COORD_PREC
+description,Location Description|Description
