@@ -93,6 +93,8 @@ public data, without any effort. Do not calculate effort from these sessions.
 replaced or when it gets a second one. This needs the record that links both bands.
 \item \code{ring_number} has no hyphen. The number of a hummingbird band has the letter that is on the
 band: \code{720012345} is \code{B12345}. The public data have another number than the band itself.
+\item A recaptured or reported bird with a ring of another country, such as \verb{AR C 04123}, has
+\code{ring_scheme} \code{other}. The remarks give the ring as written in the record.
 \item A bird that gets two bands at once has one capture. \code{capture_remarks} gives the second band.
 \item Bird status and extra information give \code{vitality}, \code{released}, \code{manipulation} and, without
 details of the auxiliary markers, \code{marks}.
@@ -112,8 +114,8 @@ the \code{table} and \code{id} of the row made from it. It is written with the p
 \section{Records left out}{
 
 Some records cannot be a row of the standard: bands that were destroyed or lost, bands reported
-without a bird, rings of another scheme, and records without a year. They stay in \code{bbl}, with the
-reason in \code{left_out}, and a warning gives their number.
+without a bird, band numbers that are not complete, and records without a year. They stay in
+\code{bbl}, with the reason in \code{left_out}, and a warning gives their number.
 }
 
 \section{Places without a location}{
