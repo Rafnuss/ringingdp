@@ -2,7 +2,7 @@
   "$schema": "https://datapackage.org/profiles/2.0/tableschema.json",
   "name": "captures",
   "title": "Captures",
-  "description": "Table with captures: one row per bird caught and handled during a session of the dataset, ringed (`marking`) or recaptured (`recapture`). Encounters outside the sessions (resightings, birds found, reports from other ringers or schemes) go to `reports`. Maps to a Darwin Core Occurrence of the session's Event; measurements and scores go to Extended MeasurementOrFact.",
+  "description": "Table with captures: one row per bird caught and handled during a session of the dataset, ringed (`marking`), recaptured (`recapture`) or released without a ring (`unringed`). Encounters outside the sessions (resightings, birds found, reports from other ringers or schemes) go to `reports`. Maps to a Darwin Core Occurrence of the session's Event; measurements and scores go to Extended MeasurementOrFact.",
   "fields": [
     {
       "name": "capture_id",
@@ -24,20 +24,19 @@
     },
     {
       "name": "bird_id",
-      "description": "Identifier of the individual bird, the same on every encounter, also after a ring change. By default the Ringing DP scheme value and the first ring number, joined by a colon.",
+      "description": "Identifier of the individual bird, the same on every encounter, also after a ring change. By default the Ringing DP scheme value and the first ring number, joined by a colon. Required, except for an `unringed` bird, where it stays empty.",
       "type": "string",
       "example": "eastern_african_ringing:K58415",
-      "constraints": { "required": true, "pattern": "^\\S+$" },
+      "constraints": { "pattern": "^\\S+$" },
       "dwc": "organismID",
       "dwc_rule": "Use the stable `bird_id` across captures, reports and ring changes. Preserve previously assigned IDs."
     },
     {
       "name": "ring_scheme",
-      "description": "Scheme that issued the ring in `ring_number`, using a supported value from the Ringing DP ringing_scheme vocabulary.",
+      "description": "Scheme that issued the ring in `ring_number`, using a supported value from the Ringing DP ringing_scheme vocabulary. Required, except for an `unringed` bird, where it stays empty.",
       "type": "string",
       "example": "eastern_african_ringing",
       "constraints": {
-        "required": true,
         "enum": ["australian_banding", "new_zealand_banding", "southern_african_ringing", "british_irish_ringing", "eastern_african_ringing", "north_american_banding", "albania_tirana", "angola_luanda", "austria_salzburg", "austria_vienna", "belarus_minsk", "belgium_brussels", "belgium_cogels", "belgium_nfbvv", "bosnia_herzegovina_sarajevo", "brazil_brasilia", "bulgaria_sofia", "channel_islands_jersey", "china_beijing", "congo_zaire", "croatia_zagreb", "cyprus_kuskor", "cyprus_nicosia", "czech_republic_brno", "czech_republic_prague", "czech_republic_prague_csp", "czech_republic_prague_lotos", "czech_republic_prague_zoo", "denmark_copenhagen", "denmark_frederikssund", "denmark_hellerup", "denmark_kalo", "denmark_odense", "denmark_viborg_mortensen", "denmark_viborg_skovgaard", "egypt_cairo", "estonia_kielkond", "estonia_matsalu", "estonia_tartu", "finland_helsingfors", "finland_helsinki", "finland_helsinki_riista", "france_paris", "france_strasbourg", "france_versailles", "georgia_tbilisi", "germany_helgoland_zoological_station", "germany_hiddensee", "germany_hiddensee_ddh", "germany_nuremberg_zoo", "germany_radolfzell", "germany_radolfzell_rossitten", "germany_radolfzell_sueddeutsche", "germany_wilhelmshaven", "germany_wilhelmshaven_dfh", "ghana_legon", "greece_athens", "hong_kong", "hungary_budapest", "hungary_budapest_1908_1950", "hungary_budapest_museum", "hungary_private", "iceland_reykjavik", "india_mumbai", "iran_tehran", "iraq_baghdad", "israel_jerusalem", "israel_tel_aviv", "italy_ancona", "italy_bologna", "italy_friuli", "italy_garda", "italy_genoa", "italy_mesola", "italy_pisa", "italy_rome", "italy_sardinia", "italy_sicily", "japan_yamashina", "jordan_zarqa", "kazakhstan_almaty", "latvia_riga", "lebanon_beirut", "lithuania_kaunas", "lithuania_kaunas_lid", "lithuania_kaunas_university", "malaysia_kuala_lumpur", "malta_valletta", "mauritania_wtbirds", "montenegro_podgorica_czip", "montenegro_podgorica_nhm", "morocco_rabat", "netherlands_arnhem", "netherlands_leiden", "nigeria_jos", "north_macedonia_skopje", "norway_as", "norway_kristiania", "norway_oslo_museum", "norway_oslo_university", "norway_stavanger", "norway_tromso", "pakistan_lahore", "palestine_jericho", "poland_gdansk", "poland_tschammendorf", "poland_wolin", "portugal_lisbon", "portugal_porto", "romania_bucharest", "romania_oradea", "romania_sibiu", "russia_moscow", "russia_st_petersburg", "saudi_arabia_riyadh", "serbia_belgrade", "slovakia_bratislava", "slovenia_ljubljana", "south_korea", "spain_aranzadi", "spain_catalan", "spain_forest_institute", "spain_madrid_icona", "spain_madrid_seo", "spain_seo_birdlife", "spain_seville", "sweden_gothenburg", "sweden_larsson", "sweden_ornis", "sweden_skansen", "sweden_stockholm", "sweden_stockholm_jager", "sweden_stockholm_larsson", "sweden_stockholm_pre_1960", "switzerland_sempach", "taiwan_taipei", "tunisia_tunis", "turkey_ankara", "uae_dubai", "uk_aberdeen_grouse", "uk_aberdeen_thomson", "uk_fordingbridge", "uk_oceanography", "uk_orielton", "uk_wagbi", "uk_witherby", "ukraine_kharkiv", "ukraine_kyiv", "ussr_kaunas", "ussr_leningrad", "ussr_matsalu", "ussr_moscow", "ussr_riga", "venezuela_ara_macao", "venezuela_audubon", "venezuela_barquisimeto", "yugoslavia_belgrade", "yugoslavia_ljubljana", "yugoslavia_zagreb", "zambia", "other"]
       },
       "dwc": "eMoF: ring number (MVB000022)",
@@ -209,19 +208,19 @@
     },
     {
       "name": "ring_number",
-      "description": "Ring number as engraved, without spaces, dots or dashes.",
+      "description": "Ring number as engraved, without spaces, dots or dashes. Required, except for an `unringed` bird, where it stays empty.",
       "type": "string",
       "example": "K58415",
-      "constraints": { "required": true, "pattern": "^[A-Z0-9]+$" },
+      "constraints": { "pattern": "^[A-Z0-9]+$" },
       "dwc": "eMoF: ring number (MVB000022)",
       "dwc_rule": "see `ring_scheme`"
     },
     {
       "name": "ring_action",
-      "description": "What happened to the ring at this capture.",
+      "description": "What happened to the ring at this capture. Required, except for an `unringed` bird, where it stays empty.",
       "type": "string",
       "example": "added",
-      "constraints": { "required": true, "enum": ["added", "present", "replaced", "removed", "none", "unknown"] },
+      "constraints": { "enum": ["added", "present", "replaced", "removed", "none", "unknown"] },
       "vocabulary": "ring_action",
       "categories": [
         { "value": "added", "label": "ring added" },
@@ -415,16 +414,17 @@
     },
     {
       "name": "encounter_type",
-      "description": "Kind of capture: `marking` (the bird is ringed for the first time) or `recapture` (the bird already had a ring, put on by this dataset or by anyone else).",
+      "description": "Kind of capture: `marking` (the bird is ringed for the first time), `recapture` (the bird already had a ring, put on by this dataset or by anyone else) or `unringed` (the bird was caught but has no ring and gets none).",
       "type": "string",
       "example": "marking",
-      "constraints": { "required": true, "enum": ["marking", "recapture"] },
+      "constraints": { "required": true, "enum": ["marking", "recapture", "unringed"] },
       "vocabulary": "encounter_type",
       "categories": [
         { "value": "marking", "label": "marking" },
-        { "value": "recapture", "label": "recapture" }
+        { "value": "recapture", "label": "recapture" },
+        { "value": "unringed", "label": "unringed" }
       ],
-      "vocabulary_subset": ["marking", "recapture"],
+      "vocabulary_subset": ["marking", "recapture", "unringed"],
       "dwc": "eMoF: encounter type",
       "dwc_rule": "label also in `occurrenceRemarks`"
     },
@@ -638,7 +638,7 @@
     },
     {
       "name": "p8",
-      "description": "Length of the 8th primary (numbered descendantly) in mm.",
+      "description": "Length of the 8th primary (numbered descendantly) in mm. The same feather is the third primary counted from the outside, as in EURING *Third Primary*.",
       "type": "number",
       "example": "48",
       "constraints": { "minimum": 0 },

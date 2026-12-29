@@ -560,6 +560,8 @@ euring_captures <- function(records, row, version) {
     sex_method = translate("sexing_method"),
     wing = r$wing_length,
     wing_method = scale(r$wing_length, "maximum_chord"),
+    # The third primary from the outside is the eighth from the inside
+    p8 = r$third_primary,
     tarsus = r$tarsus,
     tarsus_method = translate("tarsus_method"),
     bill = r$bill_length,
@@ -592,7 +594,6 @@ euring_measurements <- function(records, capture_id) {
   pullus_age <- suppressWarnings(as.integer(r$pullus_age))
   pullus_age[pullus_age %in% 99] <- NA
   values <- list(
-    third_primary = r$third_primary,
     hind_claw = r$hind_claw,
     tail_difference = r$tail_difference,
     plumage_code = r$plumage_code,
@@ -600,7 +601,7 @@ euring_measurements <- function(records, capture_id) {
     brood_size = brood_size,
     pullus_age = pullus_age
   )
-  units <- c(third_primary = "mm", hind_claw = "mm", tail_difference = "mm", pullus_age = "days")
+  units <- c(hind_claw = "mm", tail_difference = "mm", pullus_age = "days")
   tables <- lapply(names(values), \(type) {
     given <- !is.na(values[[type]])
     tibble::tibble(

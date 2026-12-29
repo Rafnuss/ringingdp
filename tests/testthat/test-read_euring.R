@@ -82,6 +82,12 @@ test_that("a bird without a metal ring keeps the number of the scheme", {
   expect_equal(captures(x)$ring_number, "NMR0000012")
 })
 
+test_that("the third primary is p8", {
+  x <- read_changed(third_primary = "084.5")
+  expect_equal(as.numeric(captures(x)$p8), 84.5)
+  expect_false("measurements" %in% frictionless::resource_names(x))
+})
+
 test_that("primary moult is adapted to the standard", {
   moult <- function(value) {
     captures(read_changed(primary_moult = value, primary_score = ""))$primary_moult

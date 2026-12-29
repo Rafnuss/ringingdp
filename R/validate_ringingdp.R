@@ -317,6 +317,7 @@ load_json_extension <- function(db) {
 
 # One DuckDB table per standard table with all standard columns, as rules.csv expects. Absent tables
 # are empty. Absent columns, and values that break the type or pattern of their column, are null.
+# `unreadable` lists the columns of the latter in each row.
 load_tables <- function(db, tables, schemas, descriptor) {
   json <- jsonlite::toJSON(descriptor, null = "null", auto_unbox = TRUE)
   DBI::dbWriteTable(db, "package", data.frame(descriptor = as.character(json)))
@@ -330,14 +331,19 @@ load_tables <- function(db, tables, schemas, descriptor) {
 
     # `row` is the row in the CSV file, where the header is row 1
     source <- data.frame(row = seq_len(NROW(data)) + 1L)
+    unreadable <- rep("", nrow(source))
     for (field in schema$fields) {
-      value <- data[[field$name]] %||% rep(NA_character_, nrow(source))
+      given <- data[[field$name]] %||% rep(NA_character_, nrow(source))
+      value <- given
       if (!is.null(pattern <- field$constraints$pattern)) {
         value[!grepl(paste0("^(?:", pattern, ")$"), value, perl = TRUE)] <- NA
       }
       value[!fits_type(value, field$type)] <- NA
+      broken <- !is.na(given) & is.na(value)
+      unreadable[broken] <- paste0(unreadable[broken], ",", field$name)
       source[[field$name]] <- value
     }
+    source$unreadable <- unreadable
     duckdb::duckdb_register(db, "source", source)
     casts <- vapply(
       schema$fields,
@@ -347,7 +353,7 @@ load_tables <- function(db, tables, schemas, descriptor) {
       },
       character(1)
     )
-    casts <- paste(casts, collapse = ", ")
+    casts <- paste(c(casts, "string_split(unreadable, ',') AS unreadable"), collapse = ", ")
     DBI::dbExecute(db, paste0("CREATE TABLE ", name, " AS SELECT row, ", casts, " FROM source"))
     duckdb::duckdb_unregister(db, "source")
   }

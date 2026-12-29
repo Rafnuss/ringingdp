@@ -104,3 +104,21 @@ too few birds weighed,captures,3,mass,117,
 too few birds weighed,captures,4,mass,,
 no licence,package,,licenses,,package-licenses-missing
 no contributors,package,,contributors,,package-contributors-missing
+unringed bird,captures,4,encounter_type,unringed,
+unringed bird,captures,4,bird_id,,
+unringed bird,captures,4,ring_scheme,,
+unringed bird,captures,4,ring_number,,
+unringed bird,captures,4,ring_action,,
+ringed bird without ring number,captures,4,ring_number,,ring-missing
+no ring number column,captures,1,ring_number,ring,"extra-column,ring-missing"
+unringed bird with a ring number,captures,4,encounter_type,unringed,unringed-with-ring
+unringed bird with a ring number,captures,4,bird_id,,unringed-with-ring
+unringed bird with a ring number,captures,4,ring_scheme,,unringed-with-ring
+unringed bird with a ring number,captures,4,ring_action,,unringed-with-ring
+unringed bird with a colour ring,captures,4,encounter_type,unringed,unringed-with-ring
+unringed bird with a colour ring,captures,4,bird_id,,unringed-with-ring
+unringed bird with a colour ring,captures,4,ring_scheme,,unringed-with-ring
+unringed bird with a colour ring,captures,4,ring_number,,unringed-with-ring
+unringed bird with a colour ring,captures,4,ring_action,,unringed-with-ring
+unringed bird with a colour ring,captures,4,marks,colour_ring,unringed-with-ring
+unringed bird in reports,reports,2,encounter_type,unringed,schema

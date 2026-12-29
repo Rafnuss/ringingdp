@@ -417,6 +417,7 @@
         { "value": "resighting", "label": "resighting" },
         { "value": "found", "label": "found" }
       ],
+      "vocabulary_subset": ["marking", "recapture", "resighting", "found"],
       "dwc": "eMoF: encounter type",
       "dwc_rule": "label also in `occurrenceRemarks`"
     },
