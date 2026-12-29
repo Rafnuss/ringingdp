@@ -15,6 +15,9 @@
 #'
 #' Tables that are not part of the standard are not checked.
 #'
+#' The summary has one line per check, with the number of problems and three examples. The result has
+#' all problems, for instance to save them with [utils::write.csv()].
+#'
 #' @section JSON extension of DuckDB:
 #' A few rules read JSON, such as the polygon of a site. DuckDB needs an extension for this. It is
 #' downloaded the first time and kept in `tools::R_user_dir("ringingdp", "cache")`. If it cannot be
@@ -22,6 +25,7 @@
 #'
 #' @inheritParams print.ringingdp
 #' @param quiet If `TRUE`, do not print the summary.
+#' @param notes If `TRUE`, also list the notes in the summary. By default, they are only counted.
 #' @returns A [tibble::tibble()] with one row per problem, invisibly. It has no rows when there is
 #'   no problem. Its columns are:
 #'   - `level`: `error` makes the package invalid, `warning` marks valid but suspicious records and
@@ -30,6 +34,9 @@
 #'   - `table`: name of the table, or `package`.
 #'   - `row`: row of the CSV file, where the header is row 1. The first row of the data frame is
 #'     therefore row 2.
+#'   - `id`: identifier of the record, such as its `capture_id`.
+#'   - `fields`: columns to look at, separated by commas.
+#'   - `values`: values of these columns, such as `bill 104.7, head 68.2`.
 #'   - `message`: description of the problem.
 #' @family validation functions
 #' @export
@@ -37,7 +44,7 @@
 #' x <- example_dataset()
 #' problems <- validate_ringingdp(x)
 #' problems
-validate_ringingdp <- function(x, quiet = FALSE) {
+validate_ringingdp <- function(x, quiet = FALSE, notes = FALSE) {
   check_ringingdp(x)
   version <- version(x)
   check_version(version)
@@ -59,23 +66,52 @@ validate_ringingdp <- function(x, quiet = FALSE) {
         validate_rules(tables, schemas, descriptor, version)
       )
     }
+    for (name in names(tables)) {
+      found <- problems$table == name & !is.na(problems$row)
+      ids <- tables[[name]][[field_names(schemas[[name]])[1]]]
+      if (!is.null(ids)) {
+        problems$id[found] <- ids[problems$row[found] - 1]
+      }
+    }
   }
   problems$row <- as.integer(problems$row)
   if (!quiet) {
-    print_problems(problems)
+    print_problems(problems, notes)
   }
   invisible(problems)
 }
 
-problem <- function(rule, table, message, row = NA_integer_, level = "error") {
+problem <- function(
+  rule,
+  table,
+  message,
+  row = NA_integer_,
+  level = "error",
+  fields = "",
+  values = ""
+) {
   n <- if (length(message) == 0) 0 else length(row)
   tibble::tibble(
     level = rep(level, n),
     rule = rep(rule, n),
     table = rep(table, n),
     row = row[seq_len(n)],
+    id = rep(NA_character_, n),
+    fields = rep_len(fields, n),
+    values = rep_len(values, n),
     message = rep_len(message, n)
   )
+}
+
+# The filled cells of one row, as text such as `bill 104.7, head 68.2`
+cells <- function(data, row, fields) {
+  if (fields == "") {
+    return("")
+  }
+  fields <- intersect(strsplit(fields, ",", fixed = TRUE)[[1]], names(data))
+  value <- unlist(data[row - 1, fields])
+  given <- !is.na(value)
+  paste(fields[given], value[given], collapse = ", ")
 }
 
 # The content of datapackage.json once written, without the data
@@ -167,13 +203,25 @@ validate_header <- function(tables, schemas) {
 
 # Checks of single columns and of keys, from the table schemas
 validate_columns <- function(tables, schemas, descriptor) {
-  problems <- list()
+  problems <- list(problem("", "", character()))
   for (name in names(tables)) {
     data <- tables[[name]]
     schema <- schemas[[name]]
-    add <- function(message, failed, rule = "schema", level = "error") {
-      rows <- which(failed) + 1L
-      problems[[length(problems) + 1]] <<- problem(rule, name, message, rows, level)
+    add <- function(message, failed, column = NULL) {
+      rows <- which(failed)
+      if (length(rows) == 0) {
+        return()
+      }
+      value <- if (!is.null(column)) data[[column]][rows]
+      values <- if (!is.null(value)) ifelse(is.na(value), "", paste(column, value))
+      problems[[length(problems) + 1]] <<- problem(
+        "schema",
+        name,
+        message,
+        rows + 1L,
+        fields = column %||% "",
+        values = values %||% ""
+      )
     }
 
     # Extra columns must be described in an inline schema
@@ -192,34 +240,37 @@ validate_columns <- function(tables, schemas, descriptor) {
       }
       present <- !is.na(value)
       fits <- fits_type(value, field$type)
-      add(paste0(field$name, ": not of type ", field$type), !fits)
+      add(paste0(field$name, ": not of type ", field$type), !fits, field$name)
       number <- if (field$type %in% c("integer", "number")) {
         ifelse(fits, suppressWarnings(as.numeric(value)), NA)
       }
       if (identical(field$format, "email")) {
         add(
           paste0(field$name, ": not an email address"),
-          present & !grepl("^[^@ ]+@[^@ ]+$", value)
+          present & !grepl("^[^@ ]+@[^@ ]+$", value),
+          field$name
         )
       }
       for (constraint in names(constraints)) {
         limit <- constraints[[constraint]]
         switch(
           constraint,
-          required = if (limit) add(paste0(field$name, ": is required"), !present),
+          required = if (limit) add(paste0(field$name, ": is required"), !present, field$name),
           unique = if (limit) {
-            add(paste0(field$name, ": is not unique"), present & duplicated(value))
+            add(paste0(field$name, ": is not unique"), present & duplicated(value), field$name)
           },
           enum = add(
             paste0(field$name, ": not a value of its vocabulary"),
-            present & !value %in% as.character(unlist(limit))
+            present & !value %in% as.character(unlist(limit)),
+            field$name
           ),
           pattern = add(
             paste0(field$name, ": does not match the pattern ", limit),
-            present & !grepl(paste0("^(?:", limit, ")$"), value, perl = TRUE)
+            present & !grepl(paste0("^(?:", limit, ")$"), value, perl = TRUE),
+            field$name
           ),
-          minimum = add(paste0(field$name, ": is below ", limit), number < limit),
-          maximum = add(paste0(field$name, ": is above ", limit), number > limit),
+          minimum = add(paste0(field$name, ": is below ", limit), number < limit, field$name),
+          maximum = add(paste0(field$name, ": is above ", limit), number > limit, field$name),
           cli::cli_abort("Constraint {.val {constraint}} is not supported.", .internal = TRUE)
         )
       }
@@ -236,7 +287,7 @@ validate_columns <- function(tables, schemas, descriptor) {
       values <- tables[[reference$resource]][[reference$fields[[1]]]]
       if (column %in% names(data)) {
         message <- paste(column, "missing from", reference$resource)
-        add(message, !is.na(data[[column]]) & !data[[column]] %in% values)
+        add(message, !is.na(data[[column]]) & !data[[column]] %in% values, column)
       }
     }
 
@@ -255,12 +306,13 @@ validate_columns <- function(tables, schemas, descriptor) {
       rows <- rep(seq_along(ids), lengths(ids))
       ids <- unlist(ids)
       missing <- !is.na(ids) & !ids %in% tables[[link$resource]][[link$field]]
-      message <- paste(field$name, ids[missing], "missing from", link$resource)
       problems[[length(problems) + 1]] <- problem(
         "link",
         name,
-        message[seq_len(sum(missing))],
-        rows[missing] + 1L
+        paste0(field$name, ": missing from ", link$resource),
+        rows[missing] + 1L,
+        fields = field$name,
+        values = paste(field$name, ids[missing])
       )
     }
   }
@@ -289,18 +341,43 @@ validate_rules <- function(tables, schemas, descriptor, version) {
     unchecked <- json
   }
 
-  problems <- list()
+  # The released versions do not say which columns to show
+  own_fields <- rules[["fields"]] %||% rep("", nrow(rules))
+  own_fields[is.na(own_fields)] <- ""
+
+  problems <- list(problem("", "", character()))
   for (i in seq_len(nrow(rules))) {
     rule <- rules[i, ]
     for (table in intersect(strsplit(rule$tables, ",")[[1]], c("package", names(tables)))) {
-      problems[[length(problems) + 1]] <- if (unchecked[i]) {
+      if (unchecked[i]) {
         message <- "not checked: the JSON extension of DuckDB could not be downloaded"
-        problem(rule$id, table, message, level = "warning")
-      } else {
-        sql <- paste(gsub("{table}", table, rule$sql, fixed = TRUE), "ORDER BY row")
-        rows <- DBI::dbGetQuery(db, sql)$row
-        problem(rule$id, table, rule$message, rows, rule$level)
+        problems <- c(problems, list(problem(rule$id, table, message, level = "warning")))
+        next
       }
+      sql <- paste(gsub("{table}", table, rule$sql, fixed = TRUE), "ORDER BY row")
+      found <- DBI::dbGetQuery(db, sql)
+      if (nrow(found) == 0) {
+        next
+      }
+      # A query can name the columns at fault in each row, and give a text to compare them with
+      fields <- found[["fields"]] %||% rep(own_fields[i], nrow(found))
+      values <- vapply(
+        seq_len(nrow(found)),
+        \(i) cells(tables[[table]], found$row[i], fields[i]),
+        character(1)
+      )
+      if (!is.null(found$detail)) {
+        values <- paste0(values, " (", found$detail, ")")
+      }
+      problems[[length(problems) + 1]] <- problem(
+        rule$id,
+        table,
+        rule$message,
+        found$row,
+        rule$level,
+        fields = fields,
+        values = values
+      )
     }
   }
   do.call(rbind, problems)
@@ -317,6 +394,7 @@ load_json_extension <- function(db) {
 
 # One DuckDB table per standard table with all standard columns, as rules.csv expects. Absent tables
 # are empty. Absent columns, and values that break the type or pattern of their column, are null.
+# `unreadable` lists the columns of the latter in each row.
 load_tables <- function(db, tables, schemas, descriptor) {
   json <- jsonlite::toJSON(descriptor, null = "null", auto_unbox = TRUE)
   DBI::dbWriteTable(db, "package", data.frame(descriptor = as.character(json)))
@@ -330,14 +408,19 @@ load_tables <- function(db, tables, schemas, descriptor) {
 
     # `row` is the row in the CSV file, where the header is row 1
     source <- data.frame(row = seq_len(NROW(data)) + 1L)
+    unreadable <- rep("", nrow(source))
     for (field in schema$fields) {
-      value <- data[[field$name]] %||% rep(NA_character_, nrow(source))
+      given <- data[[field$name]] %||% rep(NA_character_, nrow(source))
+      value <- given
       if (!is.null(pattern <- field$constraints$pattern)) {
         value[!grepl(paste0("^(?:", pattern, ")$"), value, perl = TRUE)] <- NA
       }
       value[!fits_type(value, field$type)] <- NA
+      broken <- !is.na(given) & is.na(value)
+      unreadable[broken] <- paste0(unreadable[broken], ",", field$name)
       source[[field$name]] <- value
     }
+    source$unreadable <- unreadable
     duckdb::duckdb_register(db, "source", source)
     casts <- vapply(
       schema$fields,
@@ -347,28 +430,49 @@ load_tables <- function(db, tables, schemas, descriptor) {
       },
       character(1)
     )
-    casts <- paste(casts, collapse = ", ")
+    casts <- paste(c(casts, "string_split(unreadable, ',') AS unreadable"), collapse = ", ")
     DBI::dbExecute(db, paste0("CREATE TABLE ", name, " AS SELECT row, ", casts, " FROM source"))
     duckdb::duckdb_unregister(db, "source")
   }
   DBI::dbWriteTable(db, "columns", do.call(rbind, columns))
 }
 
-# Print one line per rule, table and message, with its first rows
-print_problems <- function(problems) {
+# Print a summary, then one line per check with its number of problems and three examples. Errors come
+# first, and the checks with the most problems. Notes are only counted, unless `notes` is TRUE.
+print_problems <- function(problems, notes = FALSE) {
   symbols <- c(error = "x", warning = "!", note = "i")
   for (level in names(symbols)) {
     group <- problems[problems$level == level, ]
-    keys <- interaction(group$rule, group$table, group$message, drop = TRUE)
-    for (key in unique(keys)) {
-      rows <- group[keys == key, ]
-      where <- rows$row[!is.na(rows$row)]
-      where <- if (length(where) > 0) {
-        more <- if (length(where) > 5) paste(" and", length(where) - 5, "more")
-        paste0(" (row", if (length(where) > 1) "s", " ", toString(utils::head(where, 5)), more, ")")
-      }
-      text <- paste0("[", rows$rule[1], "] ", rows$table[1], ": ", rows$message[1], where)
+    if (nrow(group) == 0) {
+      next
+    }
+    keys <- paste(group$rule, group$message)
+    checks <- split(group, factor(keys, unique(keys)))
+    n <- nrow(group)
+    how <- if (level == "note" && !notes) " List them with {.code notes = TRUE}."
+    cli::cli_h3(paste0("{n} {level}{cli::qty(n)}{?s} in {length(checks)} check{?s}.", how))
+    if (level == "note" && !notes) {
+      next
+    }
+    for (check in checks[order(-vapply(checks, nrow, integer(1)))]) {
+      text <- paste0(
+        nrow(check), ": ", check$message[1],
+        " [", check$rule[1], ", ", toString(unique(check$table)), "]"
+      )
       cli::cli_bullets(set_names("{text}", symbols[[level]]))
+      fields <- sort(table(check$fields), decreasing = TRUE)
+      if (length(fields) > 1) {
+        text <- toString(paste(names(fields), fields))
+        cli::cli_bullets(c(" " = "{text}"))
+      }
+      examples <- utils::head(check[!is.na(check$row), ], 3)
+      for (i in seq_len(nrow(examples))) {
+        example <- examples[i, ]
+        id <- if (is.na(example$id)) "no identifier" else example$id
+        values <- if (example$values != "") paste0(": ", example$values)
+        text <- paste0(id, " (row ", example$row, ")", values)
+        cli::cli_bullets(c(" " = "{text}"))
+      }
     }
   }
   n <- sum(problems$level == "error")

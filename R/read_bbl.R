@@ -583,6 +583,7 @@ bbl_captures <- function(records, row, fat_scale) {
   bill_method <- ifelse(is.na(positive("culmen_length")), "unknown", "to_feathers")
   brood_patch <- bbl_number(score("brood_patch", "[0-5]"))
   fat <- bbl_number(score("fat_score", "[0-9]"))
+  body_moult <- score("body_molt", "[0-4]")
   net <- gsub("[, ]+", "-", r$net)
   tibble::tibble(
     capture_id = row$id,
@@ -602,7 +603,8 @@ bbl_captures <- function(records, row, fat_scale) {
     fat_scale = scale(fat, fat_scale),
     brood_patch = brood_patch,
     brood_patch_scale = scale(brood_patch, "maps"),
-    body_moult = score("body_molt", "[0-9]"),
+    body_moult = body_moult,
+    body_moult_scale = scale(body_moult, "maps"),
     net_id = net,
     row[c("colour_marks", "tag_id", "ringer_id")],
     capture_remarks = row$remarks

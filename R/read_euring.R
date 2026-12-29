@@ -27,7 +27,8 @@
 #'   primary of a suspended moult (`V`) is `0`.
 #' * A date with an accuracy of up to 6 months becomes an interval in `reports`. A capture keeps its
 #'   date, and `capture_remarks` gives the accuracy.
-#' * Brood size, pullus age and other measurements without a standard column are in `measurements`.
+#' * Brood size, pullus age, the state of the moult and other values without a standard column are in
+#'   `measurements`.
 #' * Codes that the standard keeps are in the `verbatim_*` columns. See [translate_code()] for the
 #'   translation of the others.
 #'
@@ -557,9 +558,12 @@ euring_captures <- function(records, row, version) {
     capture_id = row$id,
     session_id = row$session_id,
     row[common_columns],
-    sex_method = translate("sexing_method"),
+    # How a sex was determined says nothing when the sex is unknown
+    sex_method = ifelse(row$sex %in% c("male", "female"), translate("sexing_method"), NA),
     wing = r$wing_length,
     wing_method = scale(r$wing_length, "maximum_chord"),
+    # The third primary from the outside is the eighth from the inside
+    p8 = r$third_primary,
     tarsus = r$tarsus,
     tarsus_method = translate("tarsus_method"),
     bill = r$bill_length,
@@ -591,8 +595,15 @@ euring_measurements <- function(records, capture_id) {
   brood_size[brood_size %in% 0 | r$brood_size %in% "99"] <- NA
   pullus_age <- suppressWarnings(as.integer(r$pullus_age))
   pullus_age[pullus_age %in% 99] <- NA
+  moult <- c(
+    J = "juvenile_plumage",
+    P = "partial_post_juvenile",
+    M = "flight_feathers",
+    B = "body",
+    X = "none"
+  )
   values <- list(
-    third_primary = r$third_primary,
+    moult = unname(moult[r$moult]),
     hind_claw = r$hind_claw,
     tail_difference = r$tail_difference,
     plumage_code = r$plumage_code,
@@ -600,7 +611,7 @@ euring_measurements <- function(records, capture_id) {
     brood_size = brood_size,
     pullus_age = pullus_age
   )
-  units <- c(third_primary = "mm", hind_claw = "mm", tail_difference = "mm", pullus_age = "days")
+  units <- c(hind_claw = "mm", tail_difference = "mm", pullus_age = "days")
   tables <- lapply(names(values), \(type) {
     given <- !is.na(values[[type]])
     tibble::tibble(

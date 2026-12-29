@@ -9,7 +9,7 @@ unknown session,captures,3,session_id,S9,schema
 unknown taxon,captures,5,avibase_id,avibase-00000000,link
 unknown net in session,sessions,2,net_ids,"N1,N2,N9",link
 unknown ringer,reports,2,ringer_id,P9,link
-extra column,captures,1,wing,my_wing,extra-column
+extra column,captures,1,mass,my_wing,extra-column
 point geometry,sites,3,geometry,"{""type"":""Point"",""coordinates"":[8.1,47.1]}",site-geometry-type
 site with geometry only,sites,2,latitude,,
 site with geometry only,sites,2,longitude,,
@@ -43,7 +43,7 @@ net length not derivable,nets,3,length,,
 net length not derivable,sessions,2,net_length,23,
 capture net at another site,captures,3,net_id,N3,capture-net-other-site
 standard measurement in both tables,measurements,2,measurement_type,wing,measurement-in-captures
-extra column in both tables,captures,1,wing,eye_colour,"extra-column,measurement-in-captures"
+extra column in both tables,captures,1,mass,eye_colour,"extra-column,measurement-in-captures"
 measurement of an unknown capture,measurements,2,capture_id,C99,schema
 fat without scale,captures,2,fat_scale,,fat-scale-missing
 fat above scale,captures,2,fat_score,9,fat-score-range
@@ -81,26 +81,119 @@ report of another taxon,reports,2,avibase_id,avibase-3846F8A8,bird-several-taxa
 ring on two birds,captures,4,ring_number,T001,ring-several-birds
 report ring on another bird,reports,2,bird_id,british_irish_ringing:X,ring-several-birds
 bird marked twice,captures,12,encounter_type,marking,bird-marked-twice
+bird marked twice,captures,12,ring_action,added,bird-marked-twice
+bird marked twice,captures,12,previous_ring_scheme,,bird-marked-twice
+bird marked twice,captures,12,previous_ring_number,,bird-marked-twice
 bird marked in both tables,reports,3,encounter_type,marking,bird-marked-twice
+bird marked in both tables,reports,3,ring_action,added,bird-marked-twice
 two unreadable ring numbers,captures,3,ring_number,-,schema
 two unreadable ring numbers,captures,4,ring_number,-,schema
 bird without metal ring,captures,3,ring_action,none,
+bird without metal ring,captures,3,marks,colour_ring,
 report before marking,reports,2,datetime,2019-05-03,encounter-before-marking
 report in the month of marking,reports,2,datetime,2020-05,
 alive after death,captures,3,vitality,dead,encounter-after-death
+alive after death,captures,3,released,false,encounter-after-death
 ring found after death,captures,3,vitality,dead,
 ring found after death,reports,2,encounter_type,found,
 ring found after death,reports,2,vitality,dead,
+ring found after death,captures,3,released,false,
+ring found after death,reports,2,released,false,
 female after male,captures,12,sex,female,bird-several-sexes
 young bird a year after marking,reports,2,calendar_year,2,bird-ages-conflict
 young bird a year after marking,reports,2,calendar_year_exact,true,bird-ages-conflict
 known age a year after marking,reports,2,calendar_year,5,
 known age a year after marking,reports,2,calendar_year_exact,true,
-wing typed with an extra digit,captures,3,wing,168,wing-outlier
-mass typed without decimal,captures,3,mass,117,mass-outlier
+wing typed with an extra digit,captures,3,wing,168,measurement-outlier
+mass typed without decimal,captures,3,mass,117,measurement-outlier
 mass within 3 interquartile ranges,captures,3,mass,15,
-low mass,captures,3,mass,8,mass-outlier
+low mass,captures,3,mass,8,measurement-outlier
 too few birds weighed,captures,3,mass,117,
 too few birds weighed,captures,4,mass,,
 no licence,package,,licenses,,package-licenses-missing
 no contributors,package,,contributors,,package-contributors-missing
+unringed bird,captures,4,encounter_type,unringed,
+unringed bird,captures,4,bird_id,,
+unringed bird,captures,4,ring_scheme,,
+unringed bird,captures,4,ring_number,,
+unringed bird,captures,4,ring_action,,
+ringed bird without ring number,captures,4,ring_number,,ring-missing
+no ring number column,captures,1,ring_number,ring,"extra-column,ring-missing"
+unringed bird with a ring number,captures,4,encounter_type,unringed,unringed-with-ring
+unringed bird with a ring number,captures,4,bird_id,,unringed-with-ring
+unringed bird with a ring number,captures,4,ring_scheme,,unringed-with-ring
+unringed bird with a ring number,captures,4,ring_action,,unringed-with-ring
+unringed bird with a colour ring,captures,4,encounter_type,unringed,unringed-with-ring
+unringed bird with a colour ring,captures,4,bird_id,,unringed-with-ring
+unringed bird with a colour ring,captures,4,ring_scheme,,unringed-with-ring
+unringed bird with a colour ring,captures,4,ring_number,,unringed-with-ring
+unringed bird with a colour ring,captures,4,ring_action,,unringed-with-ring
+unringed bird with a colour ring,captures,4,marks,colour_ring,unringed-with-ring
+unringed bird in reports,reports,2,encounter_type,unringed,schema
+body moult without scale,captures,2,body_moult_scale,,body-moult-scale-missing
+one digit on the RSEA scale,captures,2,body_moult,2,body-moult-score-format
+three digits on the MAPS scale,captures,2,body_moult_scale,maps,body-moult-score-format
+body moult on the MAPS scale,captures,2,body_moult,4,
+body moult on the MAPS scale,captures,2,body_moult_scale,maps,
+body moult on another scale,captures,2,body_moult,97,
+body moult on another scale,captures,2,body_moult_scale,other,
+marking with a ring already present,captures,3,ring_action,present,marking-with-old-ring
+resighting with a new ring,reports,2,ring_action,added,resighting-ring-handled
+resighting of a dead bird,reports,2,vitality,dead,resighting-dead
+resighting of a dead bird,reports,2,released,false,resighting-dead
+resighting in a mist net,reports,2,catching_method,mist_net,resighting-caught
+resighting of a bird not caught,reports,2,catching_method,not_caught,
+dead bird released,captures,4,vitality,dead,dead-released
+euthanised bird released,captures,4,manipulation,"sampled,euthanised",dead-released
+euthanised bird not released,captures,4,manipulation,euthanised,
+euthanised bird not released,captures,4,released,false,
+found dead but alive,reports,3,circumstances,found_dead,found-dead-alive
+found dead but alive,reports,3,vitality,alive,found-dead-alive
+previous ring at marking,captures,5,previous_ring_number,T900,previous-ring-unexpected
+ring replaced by itself,captures,12,previous_ring_number,T101,previous-ring-same
+ring replaced by the same number of another scheme,captures,12,previous_ring_number,T101,
+ring replaced by the same number of another scheme,captures,12,previous_ring_scheme,eastern_african_ringing,
+certainty of an unknown sex,captures,2,sex,unknown,sex-missing
+too old for its calendar year,captures,3,calendar_year_exact,true,ages-contradict
+too old for its calendar year,captures,3,age_years_min,2,ages-contradict
+too young for its calendar year,captures,3,calendar_year,5,ages-contradict
+too young for its calendar year,captures,3,age_years_max,2,ages-contradict
+nearly one year old in the second calendar year,captures,3,calendar_year_exact,true,
+nearly one year old in the second calendar year,captures,3,age_years_min,0.9,
+nearly one year old in the second calendar year,captures,3,age_years_max,1,
+mass of zero,captures,3,mass,0,measurement-zero
+bill longer than the head,captures,2,bill,35,bill-not-below-head
+p8 longer than the wing,captures,2,p8,70,p8-not-below-wing
+session in the future,sessions,5,start_datetime,2999-08-01,date-in-future
+session in the future,sessions,5,end_datetime,2999-08-01,date-in-future
+report in a future year,reports,4,datetime,2999,date-in-future
+net length without nets,sessions,3,net_count,0,session-zero-nets
+no nets and no net length,sessions,3,net_count,0,
+no nets and no net length,sessions,3,net_length,,
+no ring and no other mark,captures,3,ring_action,none,mark-missing
+marking with an unknown ring action,captures,3,ring_action,unknown,mark-missing
+method without its value,captures,3,wing,,detail-without-value
+unknown method without its value,captures,3,wing,,
+unknown method without its value,captures,3,wing_method,unknown,
+colour marks without type,reports,2,marks,,mark-type-missing
+male sexed by brood patch,captures,2,sex_method,brood_patch,male-by-brood-patch
+pullus with moulted primaries,captures,13,primary_moult,5500000000,young-moult-or-brood-patch
+juvenile with a brood patch,captures,2,life_stage,juvenile,young-moult-or-brood-patch
+pullus in its second calendar year,captures,13,calendar_year,2,stage-too-old
+juvenile in its second calendar year,captures,3,life_stage,juvenile,
+bird entered twice,captures,4,bird_id,british_irish_ringing:T002,capture-repeated
+bird entered twice,captures,4,ring_number,T002,capture-repeated
+bird entered twice,captures,4,encounter_type,recapture,capture-repeated
+bird entered twice,captures,4,ring_action,present,capture-repeated
+bird caught twice on a day without times,captures,4,bird_id,british_irish_ringing:T002,
+bird caught twice on a day without times,captures,4,ring_number,T002,
+bird caught twice on a day without times,captures,4,encounter_type,recapture,
+bird caught twice on a day without times,captures,4,ring_action,present,
+bird caught twice on a day without times,captures,3,datetime,2020-05-02,
+bird caught twice on a day without times,captures,4,datetime,2020-05-02,
+juvenile a year after adult,captures,3,life_stage,adult,bird-stage-reversed
+juvenile a year after adult,reports,2,life_stage,juvenile,bird-stage-reversed
+juvenile a year after adult,reports,2,calendar_year,,bird-stage-reversed
+juvenile a year after adult,reports,2,calendar_year_exact,,bird-stage-reversed
+wing of a retrap differs,captures,12,wing,78,bird-wing-differs
+wing without method,captures,3,wing_method,,method-missing

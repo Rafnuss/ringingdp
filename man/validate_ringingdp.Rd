@@ -4,13 +4,15 @@
 \alias{validate_ringingdp}
 \title{Validate a Ringing Data Package}
 \usage{
-validate_ringingdp(x, quiet = FALSE)
+validate_ringingdp(x, quiet = FALSE, notes = FALSE)
 }
 \arguments{
 \item{x}{Ringing Data Package object, as returned by \code{\link[=read_ringingdp]{read_ringingdp()}} or
 \code{\link[=create_ringingdp]{create_ringingdp()}}.}
 
 \item{quiet}{If \code{TRUE}, do not print the summary.}
+
+\item{notes}{If \code{TRUE}, also list the notes in the summary. By default, they are only counted.}
 }
 \value{
 A \code{\link[tibble:tibble]{tibble::tibble()}} with one row per problem, invisibly. It has no rows when there is
@@ -22,6 +24,9 @@ no problem. Its columns are:
 \item \code{table}: name of the table, or \code{package}.
 \item \code{row}: row of the CSV file, where the header is row 1. The first row of the data frame is
 therefore row 2.
+\item \code{id}: identifier of the record, such as its \code{capture_id}.
+\item \code{fields}: columns to look at, separated by commas.
+\item \code{values}: values of these columns, such as \verb{bill 104.7, head 68.2}.
 \item \code{message}: description of the problem.
 }
 }
@@ -42,6 +47,9 @@ The checks and their names are those of the validator of the standard, described
 If the metadata have errors or a required column is missing, only these problems are listed.
 
 Tables that are not part of the standard are not checked.
+
+The summary has one line per check, with the number of problems and three examples. The result has
+all problems, for instance to save them with \code{\link[utils:write.csv]{utils::write.csv()}}.
 }
 \section{JSON extension of DuckDB}{
 
