@@ -263,3 +263,9 @@ test_that("validate_bbl() accepts the examples and finds errors", {
   expect_equal(fields("public", LON_DD = "106.5"), "longitude")
   expect_equal(fields("public", EVENT_YEAR = "2010"), "event_date")
 })
+
+test_that("body moult has the MAPS scale", {
+  x <- bbl_changed("banding", `Body Molt` = "2")
+  expect_equal(captures(x)$body_moult, "2")
+  expect_equal(captures(x)$body_moult_scale, "maps")
+})

@@ -81,7 +81,8 @@ scheme gave the bird.
 primary of a suspended moult (\code{V}) is \code{0}.
 \item A date with an accuracy of up to 6 months becomes an interval in \code{reports}. A capture keeps its
 date, and \code{capture_remarks} gives the accuracy.
-\item Brood size, pullus age and other measurements without a standard column are in \code{measurements}.
+\item Brood size, pullus age, the state of the moult and other values without a standard column are in
+\code{measurements}.
 \item Codes that the standard keeps are in the \verb{verbatim_*} columns. See \code{\link[=translate_code]{translate_code()}} for the
 translation of the others.
 }

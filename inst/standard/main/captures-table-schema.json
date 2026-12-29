@@ -826,10 +826,26 @@
     },
     {
       "name": "body_moult",
-      "description": "Body moult as written by the scheme (e.g. RSEA three digits for head, body and wing coverts).",
+      "description": "Body moult score on the scale given in `body_moult_scale`, e.g. `011` for RSEA or `2` for MAPS.",
       "type": "string",
+      "example": "011",
       "constraints": { "pattern": "^[0-9]+$" },
-      "dwc": "eMoF: body moult"
+      "dwc": "eMoF: body moult",
+      "dwc_rule": "method from `body_moult_scale`"
+    },
+    {
+      "name": "body_moult_scale",
+      "description": "Scale of `body_moult`.",
+      "type": "string",
+      "example": "rsea",
+      "vocabulary": "body_moult_scale",
+      "constraints": { "enum": ["rsea", "maps", "other"] },
+      "dwc": "eMoF: measurementMethod of body moult",
+      "categories": [
+        { "value": "rsea", "label": "RSEA (three digits 0–3)" },
+        { "value": "maps", "label": "MAPS (0–4)" },
+        { "value": "other", "label": "other" }
+      ]
     },
     {
       "name": "catching_method",
